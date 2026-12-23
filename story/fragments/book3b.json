@@ -12,7 +12,7 @@
       "title": "星环集团公开曲率飞船计划",
       "summary": "维德执掌星环集团后，借掩体工程使公司扩张十倍，利润大半投入光速飞船的基础研究，并建起星环城与环日加速器。掩体纪元5年，星环集团公开宣布研制曲率驱动飞船，舆论哗然。联邦政府视之为违宪，此后双方摩擦不断，最终演变为接管与独立之争。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "bunker"
       ],
@@ -22,7 +22,9 @@
       "places": [
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "curvature-platform"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -51,7 +53,7 @@
       "title": "程心在亚洲一号苏醒",
       "summary": "冬眠六十二年后，程心作为37813号苏醒者在亚洲一号冬眠中心醒来。这里没有铺天盖地的信息窗口，墙壁是朴素的金属，床要人推，走廊里又能见到男人和忙碌的人群，仿佛回到了公元世纪。第二天，老了许多的曹彬受维德之托来接她，先带她看看这个新世界。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin",
         "bunker"
@@ -63,7 +65,9 @@
       "places": [
         "亚洲一号冬眠中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "asia-one"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -105,7 +109,9 @@
         "亚洲一号太空城",
         "木星背面"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "asia-one"
+      ],
       "candidates": [
         "亚洲一号圆筒太空城",
         "人造核聚变太阳"
@@ -156,7 +162,9 @@
         "欧洲四号",
         "木卫二"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "asia-one"
+      ],
       "candidates": [
         "北美一号球形太空城",
         "欧洲四号椭球太空城"
@@ -355,7 +363,10 @@
       "places": [
         "星环城外围封锁线"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city",
+        "curvature-platform"
+      ],
       "candidates": [
         "恒星级战舰"
       ],
@@ -401,7 +412,10 @@
         "环日加速器",
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city",
+        "curvature-platform"
+      ],
       "candidates": [
         "环日加速器线圈",
         "长剑捞星环雕塑",
@@ -453,7 +467,9 @@
       "places": [
         "星环城工程院基础技术021实验室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "curvature-platform"
+      ],
       "candidates": [
         "曲率驱动实验平台"
       ],
@@ -502,7 +518,9 @@
       "places": [
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city"
+      ],
       "candidates": [
         "反物质子弹",
         "古式机械步枪"
@@ -534,7 +552,7 @@
       "title": "程心叫停：我选择人性",
       "summary": "程心想到潜入其他太空城的枪手只需一发子弹就能撕裂像鸡蛋一样脆弱的城市，眼前又浮现出维德当年咆哮着不择手段地前进的样子。战士宣称要为成为宇宙中的自由人而战，她却只想保护怀中的婴儿，要求维德兑现诺言、停止一切抵抗。维德最后一次乞求无果，眼中的光永远熄灭了。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "bunker",
         "cheng-xin"
@@ -547,7 +565,9 @@
       "places": [
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -598,7 +618,10 @@
         "星环城",
         "太阳系联邦法庭"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city",
+        "curvature-platform"
+      ],
       "candidates": [
         "反物质子弹弹链"
       ],
@@ -686,7 +709,7 @@
       "title": "重返荒芜地球后再度冬眠",
       "summary": "程心唤醒艾AA，乘联邦返还的第三代星环号回到人口只相当于新石器时代晚期的地球。她们飞越森林、骑马漫步，在堪培拉查到弗雷斯已经去世，又到默斯肯岛听大旋涡的声音。为躲开万众崇拜，也想亲眼看到人类熬过打击，两人回到亚洲一号冬眠，约定打击降临时随时唤醒。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin"
       ],
@@ -701,7 +724,8 @@
         "亚洲一号冬眠中心"
       ],
       "exhibits": [
-        "halo"
+        "halo",
+        "asia-one"
       ],
       "candidates": [],
       "source": {
@@ -785,7 +809,9 @@
         "银河系猎户旋臂",
         "歌者的种子"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二向箔（封装态）"
       ],
@@ -835,7 +861,9 @@
       "places": [
         "银河系猎户旋臂"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二向箔"
       ],
@@ -938,7 +966,9 @@
       "places": [
         "启示号实验舱"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二向箔（小纸条）"
       ],
@@ -1082,7 +1112,9 @@
       "places": [
         "太阳系外围"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二维化的太空艇"
       ],
@@ -1113,7 +1145,7 @@
       "title": "逃逸速度：光速",
       "summary": "白Ice向总部作最后的汇报：纸条只是一片被封装的二维空间，封装消失后三维空间开始向二维跌落，整个太阳系将变成一幅厚度为零的画，逃逸速度是光速。人们这才读懂云天明童话里针眼画师的隐喻，也明白敌人早就看穿了掩体。启示号关掉发动机，全体手拉手坠入平面，成为巨画中最先被画入的人。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos",
         "bunker"
@@ -1126,7 +1158,9 @@
       "places": [
         "太阳系外围"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -1232,7 +1266,8 @@
         "星环号"
       ],
       "exhibits": [
-        "halo"
+        "halo",
+        "pluto-monument"
       ],
       "candidates": [],
       "source": {
@@ -1325,7 +1360,9 @@
         "冥王星",
         "地球文明博物馆"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "冥王星黑色方碑",
         "“地球文明”巨字"
@@ -1380,7 +1417,9 @@
       "places": [
         "地球文明博物馆隧洞"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "擎火炬之手的十万年灯",
         "刻字石壁"
@@ -1434,7 +1473,9 @@
       "places": [
         "地球文明博物馆文物大厅"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "《星空》油画",
         "《蒙娜丽莎》"
@@ -1585,7 +1626,9 @@
       "places": [
         "冥王星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "二维太阳"
       ],
@@ -1625,7 +1668,7 @@
       "title": "冥王星的氮雪与告别",
       "summary": "太阳熄灭后，被蒸发的氮和氨在零下二百一十度冻成雪花落满方碑和飞船，艾AA说有回家的感觉，罗辑却说家已经变成一幅画了。木星坠落时，广播里只剩人海般的呐喊与圣歌，联邦政府早已失声。罗辑拒绝同行，用拐杖催她们立刻出发，自己飘回方碑，成为人类最后的守墓人。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "cheng-xin"
@@ -1638,7 +1681,9 @@
       "places": [
         "冥王星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -1685,7 +1730,9 @@
         "冥王星与卡戎之间",
         "星环号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二维太阳系全景"
       ],
@@ -1737,7 +1784,8 @@
         "水星基地"
       ],
       "exhibits": [
-        "halo"
+        "halo",
+        "curvature-platform"
       ],
       "candidates": [
         "空间曲率驱动引擎"
@@ -1873,7 +1921,7 @@
       "title": "罗辑进入画中，巨画完成",
       "summary": "罗辑最后告诉她们去找“他们”——五年前掩体世界收到过蓝色空间号一方的引力波信息，然后说了句要进画里了，信号中断，冥王星在二维中亮起。逃亡飞船雨点般落入平面，断续的告别越来越稀，三十分钟后传来太阳系最后一声人声。名为太阳系的二维巨画完成了。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "bunker"
@@ -1887,7 +1935,9 @@
         "星环号",
         "冥王星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -2142,7 +2192,9 @@
         "蓝星",
         "亨特号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "亨特号四面体飞船"
       ],
@@ -2173,7 +2225,7 @@
       "title": "宇宙规律是最可怕的武器",
       "summary": "3G过载中，关一帆讲起奔向宇宙末日的终极飞船，又说宇宙的真相还是不知道的好。真正的星际战争以宇宙规律为武器：降维用于攻击，降光速用于防御，攻击者先把自己改造成低维生命。宇宙曾是十维、光速近乎无限的田园，一个个维度被禁锢进微观，宇宙正在死去。他劝程心把人生限在十万年、一千光年内。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos"
       ],
@@ -2184,7 +2236,9 @@
       "places": [
         "亨特号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -2234,7 +2288,9 @@
       "places": [
         "灰星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "死线"
       ],
@@ -2274,7 +2330,7 @@
       "title": "云天明来了",
       "summary": "回到蓝星轨道，艾AA急切地呼叫：云天明来了！他的飞船三个多小时前降落，人还像程心一样年轻，还带来一件比星星更大的礼物。关一帆推测三体第一舰队就在百光年内建立了殖民地，收到了星环号的引力波信号。星空忽然像雨后初晴，程心有重生的感觉，两人乘穿梭机准备着陆。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "cheng-xin"
@@ -2289,7 +2345,9 @@
         "蓝星轨道",
         "亨特号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -2340,7 +2398,9 @@
         "蓝星轨道",
         "穿梭机"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "低光速下的光速视野"
       ],
@@ -2388,7 +2448,9 @@
       "places": [
         "穿梭机"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "神经元计算机",
         "指针式气压表氧气瓶"
@@ -2429,7 +2491,7 @@
       "title": "一千八百九十万年后：我们错过了",
       "summary": "十六天后两人醒来，用反物质发动机脱离光速。蓝星已变成紫星，星星在黑域的视界上化作交错的银线。着陆点只剩会逃开的紫色森林，没有星环号，也没有任何人类踪迹。元素衰变测年给出18903729个地球年，在宇宙诞生约一百七十亿年后，关一帆说我们错过了，程心伏在他肩上痛哭，彻底放弃。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin",
         "cosmos"
@@ -2442,7 +2504,9 @@
         "紫星（原蓝星）",
         "DX3906黑域"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -2494,7 +2558,9 @@
       "places": [
         "紫星（原蓝星）"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "刻字巨岩"
       ],
@@ -2631,7 +2697,7 @@
       "title": "宇宙管理者智子",
       "summary": "身着和服的智子走来，自称647号宇宙的管理者。她说这是云天明赠送的定制宇宙，识别权限只有云天明、程心与关一帆三人，希望他们躲过大坍缩，去看新宇宙的田园时代；大宇宙预计十年内坍缩成奇点。机器人在黑土上播下程心当年带给云天明的种子的后代，程心又想起那个不择手段前进的男人。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos",
         "cheng-xin"
@@ -2646,7 +2712,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "sophon"
+      ],
       "candidates": [
         "柱状农业机器人"
       ],
@@ -2779,7 +2847,7 @@
       "title": "回归运动声明与回去的决定",
       "summary": "广播原来是回归运动声明：宇宙总质量已低于临界值，将在永恒膨胀中死去，请各小宇宙归还质量，只把记忆体送往新宇宙。两人目光交汇便作出决定；关一帆不愿在一千米宽的宇宙里度过一生。智子劝他们留下，见程心说若人人都这么想大宇宙必死无疑，只叹她还是在为责任活着。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos",
         "cheng-xin"
@@ -2792,7 +2860,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ecosphere"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -2890,7 +2960,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ecosphere"
+      ],
       "candidates": [
         "三体三人小型曲率飞船",
         "金属球人造太阳"
@@ -2934,7 +3006,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ecosphere"
+      ],
       "candidates": [
         "生态球",
         "漂流瓶"

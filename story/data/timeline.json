@@ -1849,7 +1849,9 @@
       "places": [
         "三体星系"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "trisolar-system"
+      ],
       "candidates": [
         "三体星际舰队"
       ],
@@ -1895,7 +1897,10 @@
       "places": [
         "巨摆纪念碑"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "giant-pendulum",
+        "sophon"
+      ],
       "candidates": [
         "巨摆纪念碑",
         "太空环形粒子加速器"
@@ -2136,7 +2141,10 @@
         "三体世界首都",
         "巨摆纪念碑"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "giant-pendulum",
+        "sophon"
+      ],
       "candidates": [
         "三维展开的镜面几何体"
       ],
@@ -2187,7 +2195,9 @@
         "三体星系",
         "智子控制中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "sophon"
+      ],
       "candidates": [
         "智子（六维质子的镜面球投影）",
         "包裹行星的二维质子平面"
@@ -2228,7 +2238,7 @@
       "title": "降临派、拯救派与幸存派",
       "summary": "地球三体组织成员多为知识与权力精英。伊文斯一系的降临派憎恨人类，只求外星力量降临；拯救派由信奉三体教的信徒组成，想通过解决三体问题拯救他们的主，并借《三体》游戏传教；底层的幸存派只求子孙在终极战争后苟活。两大派势同水火，叶文洁也难以弥合。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "eto"
       ],
@@ -2237,7 +2247,9 @@
         "evans"
       ],
       "places": [],
-      "exhibits": [],
+      "exhibits": [
+        "trisolaran-model"
+      ],
       "candidates": [],
       "source": {
         "book": 1,
@@ -2285,7 +2297,11 @@
       "places": [
         "巨摆纪念碑"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "giant-pendulum",
+        "sophon",
+        "leica-countdown"
+      ],
       "candidates": [],
       "source": {
         "book": 1,
@@ -2374,7 +2390,9 @@
       "places": [
         "地球"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "sophon"
+      ],
       "candidates": [],
       "source": {
         "book": 1,
@@ -2830,7 +2848,9 @@
       "places": [
         "汪淼家暗室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "leica-countdown"
+      ],
       "candidates": [
         "莱卡M2相机与黑白胶卷"
       ],
@@ -2871,7 +2891,7 @@
       "title": "申玉菲：“停下来试试”",
       "summary": "汪淼带着胶卷赶到申玉菲的别墅，撞见她穿着V装具玩一款游戏，还瞥见楼上魏成房间里的小型机。申玉菲对胶卷几乎不看，只问他的纳米项目，反复说“停下来试试”。离开时，汪淼看见环保名人潘寒赶来，警告申玉菲不要逼他们。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "present",
         "eto"
@@ -2885,7 +2905,9 @@
       "places": [
         "申玉菲别墅"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "v-suit"
+      ],
       "candidates": [
         "V装具（全视角头盔与感应服）"
       ],
@@ -2983,7 +3005,9 @@
       "places": [
         "纳米研究中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "cosmic-flicker"
+      ],
       "candidates": [
         "反应黑箱",
         "“飞刃”超强度纳米材料"
@@ -3035,7 +3059,11 @@
       "places": [
         "三体游戏·朝歌"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "v-suit",
+        "trisolar-system",
+        "giant-pendulum"
+      ],
       "candidates": [
         "周文王的木箱沙漏",
         "朝歌巨摆",
@@ -3078,7 +3106,7 @@
       "title": "初访杨冬的母亲叶文洁",
       "summary": "汪淼按丁仪给的地址去看望杨冬的母亲，见到了温和慈祥、帮邻居照看孩子的叶文洁。在杨冬那间铺满树皮的小屋里，他看到母女在巨大天线下的合影和杨冬儿时的桦皮画本。叶文洁自责让女儿太早接触终极理论，并帮他联系学生沙瑞山观测宇宙背景辐射，还送他一盒人参。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "present"
       ],
@@ -3091,7 +3119,9 @@
       "places": [
         "叶文洁家"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "cosmic-flicker"
+      ],
       "candidates": [
         "杨冬的桦皮本",
         "天线下的母女合影"
@@ -3141,7 +3171,9 @@
         "密云射电天文观测基地",
         "北京天文馆"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "cosmic-flicker"
+      ],
       "candidates": [
         "3K眼镜",
         "密云射电望远镜阵列"
@@ -3244,7 +3276,11 @@
       "places": [
         "三体游戏·观星台"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "v-suit",
+        "mozi-sphere",
+        "trisolar-system"
+      ],
       "candidates": [
         "墨子的宇宙机器大铜球"
       ],
@@ -3344,7 +3380,11 @@
       "places": [
         "三体游戏·哥特式金字塔"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "v-suit",
+        "trisolar-system",
+        "giant-pendulum"
+      ],
       "candidates": [
         "火刑架"
       ],
@@ -3508,7 +3548,11 @@
       "places": [
         "三体游戏·秦国"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "v-suit",
+        "trisolar-system",
+        "qin-one"
+      ],
       "candidates": [
         "人列计算机“秦一号”",
         "黑白信号旗"
@@ -3551,7 +3595,7 @@
       "title": "《三体》网友聚会",
       "summary": "七位精英玩家在一家僻静咖啡馆见面，组织者竟是杀害申玉菲的嫌疑人潘寒。他宣布三体世界真实存在，介绍了脱水与人列计算机的原型，问众人若三体文明进入人类世界会持何态度。态度暧昧的两人被请离，汪淼佯装站在激进者一边，潘寒与剩下的人握手称同志。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "present",
         "eto"
@@ -3564,7 +3608,9 @@
       "places": [
         "云河咖啡馆"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "qin-one"
+      ],
       "candidates": [],
       "source": {
         "book": 1,
@@ -3614,7 +3660,11 @@
       "places": [
         "三体游戏·联合国大厦"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "v-suit",
+        "trisolar-system",
+        "giant-pendulum"
+      ],
       "candidates": [
         "巨摆纪念碑"
       ],
@@ -3666,7 +3716,10 @@
       "places": [
         "三体游戏"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "v-suit",
+        "trisolar-system"
+      ],
       "candidates": [
         "千艘飞船组成的正方形舰队阵列"
       ],
@@ -3704,7 +3757,7 @@
       "title": "叛军统帅叶文洁现身",
       "summary": "三百多名精英聚集在废弃化工厂食堂，中央的磁悬浮银球演示着三体运动。潘寒承认杀死申玉菲，鼓动清洗拯救派。地球三体叛军最高统帅出场，竟是叶文洁。她揭露降临派截留主的信息、私发电文，一名美丽少女当众扭断潘寒的脖子。叶文洁向汪淼致意，说红岸的故事才刚开始。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "eto",
         "present"
@@ -3718,7 +3771,9 @@
       "places": [
         "废弃化工厂职工食堂"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "trisolaran-model"
+      ],
       "candidates": [
         "磁悬浮三体运动模型"
       ],
@@ -3760,7 +3815,7 @@
       "title": "叶文洁的讲话：扑灭纳米技术",
       "summary": "讲完红岸往事后，叶文洁当众回答汪淼：主之所以害怕纳米材料，是因为它能让人类建造太空电梯、大规模进入太空并建立防御。她不知道倒计时的尽头是什么。被问到女儿之死时，她眼神黯淡了一瞬，随即说在强大的主面前，组织所做的一切都毫无意义。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "eto",
         "present"
@@ -3773,7 +3828,9 @@
       "places": [
         "废弃化工厂职工食堂"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "space-elevator"
+      ],
       "candidates": [],
       "source": {
         "book": 1,
@@ -3826,7 +3883,9 @@
       "places": [
         "废弃化工厂职工食堂"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "trisolaran-model"
+      ],
       "candidates": [
         "伪装成三体模型银球的核弹"
       ],
@@ -4128,7 +4187,7 @@
       "title": "“你们是虫子！”",
       "summary": "作战中心开会研究三体信息，常伟思提醒众人，会议可能已在智子监视之下。三秒钟后，三体世界第一次直接向叛军之外的人类发信，所有人眼前都闪现出同一行字，不到两秒即消失。此后三体世界中断了与降临派的通讯，在场者有生之年再未收到任何信息。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "present",
         "trisolaris"
@@ -4140,7 +4199,9 @@
       "places": [
         "作战中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "sophon"
+      ],
       "candidates": [],
       "source": {
         "book": 1,
@@ -4468,7 +4529,9 @@
       "places": [
         "PIA"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "staircase-probe"
+      ],
       "candidates": [
         "核弹航线推进示意装置"
       ],
@@ -4548,7 +4611,7 @@
       "title": "三亚冬眠调研",
       "summary": "程心去三亚调研冬眠技术，发现载人所需的质量远超阶梯计划的能力。她在讨论中说出“不一定要送活人”，这句话为后来的“只送大脑”埋下了伏笔。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "cheng-xin"
@@ -4559,7 +4622,9 @@
       "places": [
         "三亚"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hibernation-pod"
+      ],
       "candidates": [
         "冬眠舱"
       ],
@@ -4635,7 +4700,7 @@
       "title": "只送大脑",
       "summary": "面壁计划公布、罗辑遇刺的那一夜，NASA报告说加速到预定速度后有效载荷只剩约半公斤。维德在联合国广场的夜色里背对众人站了片刻，转身说出了改变云天明一生的四个字。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "cheng-xin"
@@ -4648,7 +4713,9 @@
       "places": [
         "纽约联合国广场"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "staircase-probe"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -5619,7 +5686,7 @@
       "title": "雷迪亚兹的超级氢弹与太阳恐惧",
       "summary": "洛斯阿拉莫斯科学家艾伦向雷迪亚兹汇报：在天体物理学家科兹莫帮助下，他们要设计一种模仿恒星内部结构的超大当量氢弹，“一个小太阳”。白沙靶场日出时，艾伦吟出奥本海默的“我正变成死亡”，雷迪亚兹却突然惊恐地躲回车里，从此患上太阳恐惧症。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer"
       ],
@@ -5629,7 +5696,9 @@
       "places": [
         "美国白沙靶场"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "stellar-bomb"
+      ],
       "candidates": [
         "恒星型氢弹"
       ],
@@ -5754,7 +5823,7 @@
       "title": "史强进入冬眠",
       "summary": "罗辑与庄颜驱车前往雪山的路上接到史强的电话：他因当年执行任务受核辐射得了白血病，要“睡长觉”去未来治病。罗辑愧疚自己耽误了他，史强只说都是工作，并嘱咐罗辑好好对待庄颜。庄颜说史叔叔是个好人。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "present",
         "wallfacer"
@@ -5765,7 +5834,9 @@
         "zhuang-yan"
       ],
       "places": [],
-      "exhibits": [],
+      "exhibits": [
+        "hibernation-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -5894,7 +5965,9 @@
       "places": [
         "哈勃二号控制中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hubble-two"
+      ],
       "candidates": [
         "哈勃二号太空望远镜",
         "三体舰队航迹“刷子”"
@@ -6068,7 +6141,9 @@
       "places": [
         "北京远郊"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod"
+      ],
       "candidates": [
         "DX3906星星证书",
         "DX3906星图"
@@ -6117,7 +6192,9 @@
       "places": [
         "卡纳维拉尔角"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "staircase-probe"
+      ],
       "candidates": [
         "洲际导弹集群",
         "DX3906星星证书"
@@ -6368,7 +6445,7 @@
       "title": "手术室外的真相",
       "summary": "脑切除手术进行时，维德不经意地告诉程心：她那颗星星是云天明送的。程心冲进手术室却已来不及，大脑被取出冷冻。她只能追问医生：他到了那边吃什么。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "cheng-xin"
@@ -6381,7 +6458,9 @@
       "places": [
         "手术室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "staircase-probe"
+      ],
       "candidates": [
         "冷冻大脑容器"
       ],
@@ -6412,7 +6491,7 @@
       "title": "种子与去未来",
       "summary": "程心想在飞行器里放几粒种子，被以质量限制拒绝。维德让她作为阶梯计划的联络员去未来，若有一天对方传回消息，她是唯一能读懂云天明的人。程心答应了。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "cheng-xin"
@@ -6422,7 +6501,10 @@
         "thomas-wade"
       ],
       "places": [],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod",
+        "staircase-probe"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -6467,7 +6549,9 @@
       "places": [
         "太阳系外缘航线"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "staircase-probe"
+      ],
       "candidates": [
         "阶梯飞行器",
         "辐射帆",
@@ -6504,7 +6588,7 @@
       "title": "程心第一次冬眠",
       "summary": "阶梯计划失败后，程心以联络员身份进入冬眠，等待一个也许永远不会出现的信号。她这一睡就是二百六十四年。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin"
       ],
@@ -6514,7 +6598,9 @@
       "places": [
         "冬眠中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hibernation-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -6677,7 +6763,7 @@
       "title": "希恩斯与雷迪亚兹冬眠",
       "summary": "第八十九次面壁计划听证会上，希恩斯与雷迪亚兹的计划都卡在计算能力上：前者要模拟大脑，后者要模拟恒星型氢弹，而智子锁死了基础研究，所需的计算机还要二十年。两人决定冬眠等待，与会者松了一口气，几天后他们在绝密地下建筑中入眠。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer"
       ],
@@ -6688,7 +6774,10 @@
       "places": [
         "联合国总部"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "stellar-bomb",
+        "hibernation-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -6815,7 +6904,7 @@
       "title": "光锥之内就是命运",
       "summary": "五年来斐兹罗每天守在哈勃二号旁，等待三体舰队穿越下一片“雪地”。他与林格谈起光的传播：人类只能看到四年前的舰队，一切都被限制在光锥之中。斐兹罗说光锥之内就是命运，林格补充，智子能在光锥之外改变命运。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "trisolaris",
         "cosmos"
@@ -6827,7 +6916,9 @@
       "places": [
         "哈勃二号控制中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hubble-two"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -7006,7 +7097,7 @@
       "title": "基因导弹与罗辑冬眠",
       "summary": "准备冬眠期间，罗辑染上一种看似普通的“轻流感”，实为针对他基因定制的基因导弹，病情急剧恶化。张翔痛悔史强不在，专家组只能立刻让他冬眠。在冰冷的意识中，他看到庄颜抱着孩子走在雪原。两天后，一束电波经太阳放大，把咒语送入宇宙。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "eto"
@@ -7020,7 +7111,9 @@
       "places": [
         "地下掩体"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hibernation-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -7067,7 +7160,8 @@
         "哈勃二号控制中心"
       ],
       "exhibits": [
-        "droplet"
+        "droplet",
+        "hubble-two"
       ],
       "candidates": [
         "三体探测器航迹"
@@ -7120,7 +7214,9 @@
       "places": [
         "北京"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "space-elevator"
+      ],
       "candidates": [
         "天梯三号太空电梯",
         "粮票与工业券"
@@ -7244,7 +7340,9 @@
       "places": [
         "黄河空间站"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "space-elevator"
+      ],
       "candidates": [
         "黄河空间站",
         "陨石弹头"
@@ -7280,7 +7378,7 @@
       "title": "增援未来特遣队告别",
       "summary": "增援未来的政工特遣队启程前往冬眠地，常伟思到机场送行，把一封写给未来继任者的信交给章北海。人人明白这是永别，一向冷峻的章北海也动了感情。常伟思说此生能相聚已很幸运，飞机消失在苍白的天空中。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "fleet"
       ],
@@ -7291,7 +7389,9 @@
       "places": [
         "机场"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hibernation-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -7324,7 +7424,7 @@
       "title": "希恩斯与雷迪亚兹被唤醒",
       "summary": "希恩斯和雷迪亚兹被告知所需的计算机已经出现，提前苏醒。希恩斯走进雾气弥漫的研究中心，与已显老态的山杉惠子重逢。她用性能万倍于从前的超级计算机，把一个人脑模拟成悬浮在雾中的星海全息图，每颗星都是一个神经元——那是她自己的大脑。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer"
       ],
@@ -7336,7 +7436,9 @@
       "places": [
         "大脑模拟研究中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "thought-stamp"
+      ],
       "candidates": [
         "大脑全息星海"
       ],
@@ -7382,7 +7484,9 @@
       "places": [
         "思维研究项目中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "thought-stamp"
+      ],
       "candidates": [
         "解析摄像机"
       ],
@@ -7417,7 +7521,7 @@
       "title": "常伟思拒绝与“信念中心”获批",
       "summary": "工质飞船纷纷亮相之际，希恩斯向常伟思推荐思想钢印，可为太空军植入胜利信念，被常伟思以《发条橙》般的思想控制为由拒绝。PDC听证会上各国激烈反对，希恩斯巧妙辩称钢印只用于唯一命题、完全自愿，最终获准建立“信念中心”。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "fleet"
@@ -7431,7 +7535,9 @@
         "太空军司令部",
         "联合国总部"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "thought-stamp"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -7477,7 +7583,9 @@
       "places": [
         "信念中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "thought-stamp"
+      ],
       "candidates": [
         "思想钢印操作台",
         "信念碑"
@@ -7518,7 +7626,7 @@
       "title": "冬眠那一刻，惠子醒悟",
       "summary": "半年后，山杉惠子进入冬眠。如同当年罗辑坠入冰湖，极寒滤去纷繁思绪，她脑中一条线索突然无比清晰，想喊停冬眠却已失声，眼中透出惊惧与绝望。操作人员以为只是神经反射。两个世纪后人们才知道她看穿了什么。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer"
       ],
@@ -7529,7 +7637,10 @@
       "places": [
         "冬眠中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "thought-stamp",
+        "hibernation-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -7572,7 +7683,9 @@
       "places": [
         "水星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "stellar-bomb"
+      ],
       "candidates": [
         "恒星型氢弹"
       ],
@@ -7607,7 +7720,7 @@
       "title": "雷迪亚兹被破壁：同归于尽",
       "summary": "一个帅气的中年人闯进雷迪亚兹的地下室，自称他的破壁人。他揭穿真相：雷迪亚兹的战略是在水星大量部署恒星型氢弹，炸出巨量物质改变水星轨道使其坠入太阳，引发连锁反应毁灭太阳系，以此要挟三体与人类同归于尽。暴怒的雷迪亚兹命警卫杀他，警卫却拒绝执行。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "eto"
@@ -7619,7 +7732,9 @@
       "places": [
         "雷迪亚兹的地下室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "stellar-bomb"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -7652,7 +7767,7 @@
       "title": "摇篮系统与故国的石头",
       "summary": "听证会要追究雷迪亚兹的反人类罪，他亮出手腕上的“摇篮”反触发系统，声称自己一死，水星核弹即会引爆，借此脱身回到委内瑞拉。机上他坦言根本没有什么装置。在加拉加斯，迎接他的人民向他投掷石块，一位老妇人骂他要杀自己的孙子，雷迪亚兹被乱石砸死。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer"
       ],
@@ -7664,7 +7779,9 @@
         "联合国总部",
         "委内瑞拉加拉加斯"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "cradle"
+      ],
       "candidates": [
         "“摇篮”反触发装置"
       ],
@@ -7977,7 +8094,9 @@
       "places": [
         "北京地下城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "tree-building"
+      ],
       "candidates": [
         "树形建筑",
         "地下城穹顶"
@@ -8017,7 +8136,7 @@
       "title": "面壁计划被取消",
       "summary": "舰队特派员本·乔纳森向罗辑介绍新时代：国家衰落，三大舰队成为独立政治实体。远程听证会上，刚苏醒的希恩斯调侃他诅咒的星球仍在运行，联合国全票通过取消面壁计划，罗辑与希恩斯的面壁者身份就此终结。随后史强出现，接他出院。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer"
       ],
@@ -8031,7 +8150,9 @@
       "places": [
         "北京地下城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "tree-building"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -8064,7 +8185,7 @@
       "title": "山杉惠子当众破壁希恩斯",
       "summary": "听证会结束前，山杉惠子当众揭发丈夫：希恩斯是根深蒂固的失败主义者和逃亡主义者，他在思想钢印的几亿行代码中改了一个正负号，让许多人被植入的不是胜利信念而是失败信念。希恩斯承认，却说自己也打了钢印，坚信所做的一切都是正确的。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "fleet"
@@ -8076,7 +8197,9 @@
       "places": [
         "联合国听证会（全息）"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "thought-stamp"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -8113,7 +8236,7 @@
       "title": "一天六次的追杀",
       "summary": "罗辑发现自己成了有钱人，与史强在地下城闲逛，却接连遭遇坠落的飞车、失控的机器人服务员、被调包的短期冬眠药等“意外”，靠史强一次次救下。数字警察查明这是一个世纪前ETO留下、专门针对他的网络病毒KILLER第5.2版，建议他到地面上暂避。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "eto",
@@ -8126,7 +8249,9 @@
       "places": [
         "北京地下城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "tree-building"
+      ],
       "candidates": [],
       "source": {
         "book": 2,
@@ -8361,7 +8486,8 @@
         "海王星轨道"
       ],
       "exhibits": [
-        "droplet"
+        "droplet",
+        "stellar-bomb"
       ],
       "candidates": [
         "林格-斐兹罗监测站",
@@ -8667,7 +8793,8 @@
         "土星轨道外"
       ],
       "exhibits": [
-        "droplet"
+        "droplet",
+        "bronze-age"
       ],
       "candidates": [
         "金属云团"
@@ -8816,7 +8943,8 @@
       ],
       "exhibits": [
         "natural-selection",
-        "blue-space"
+        "blue-space",
+        "bronze-age"
       ],
       "candidates": [
         "次声波氢弹"
@@ -8866,7 +8994,8 @@
         "太阳系外缘"
       ],
       "exhibits": [
-        "blue-space"
+        "blue-space",
+        "bronze-age"
       ],
       "candidates": [
         "“青铜时代”号",
@@ -9107,7 +9236,10 @@
       "places": [
         "新生活五村"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "cradle",
+        "stellar-bomb"
+      ],
       "candidates": [
         "油膜包裹的恒星型氢弹"
       ],
@@ -9206,7 +9338,10 @@
         "叶文洁与杨冬墓前"
       ],
       "exhibits": [
-        "droplet"
+        "droplet",
+        "cradle",
+        "stellar-bomb",
+        "sophon"
       ],
       "candidates": [
         "摇篮系统生命体征监测仪",
@@ -9257,7 +9392,8 @@
         "太阳系外缘"
       ],
       "exhibits": [
-        "gravity"
+        "gravity",
+        "bronze-age"
       ],
       "candidates": [
         "青铜时代号"
@@ -9304,7 +9440,10 @@
       "places": [
         "华北引力波天线"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "gravity-antenna",
+        "sophon"
+      ],
       "candidates": [
         "引力波天线"
       ],
@@ -9390,7 +9529,9 @@
       "places": [
         "南极引力波发射台"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "gravity-antenna"
+      ],
       "candidates": [
         "引力波发射天线"
       ],
@@ -9420,7 +9561,7 @@
       "title": "欢迎仪式是个圈套",
       "summary": "青铜时代号回到太阳系，船员们以为迎接他们的是英雄的欢迎。太空港的仪式结束后，全体船员被以反人类罪逮捕，末日战役后黑暗战役中的事情被翻了出来。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "fleet"
       ],
@@ -9428,7 +9569,9 @@
       "places": [
         "地球轨道太空港"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "bronze-age"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -9456,7 +9599,7 @@
       "title": "青铜时代号审判",
       "summary": "法庭上，舰长斯科特讲述了舰上如何投票决定攻击量子号，史耐德说太空中极权只需五分钟，洛文斯基供认船员吃过遇难者的遗体。斯科特最后说，真正进入太空的人已经不再是人了。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "fleet"
       ],
@@ -9468,7 +9611,9 @@
       "places": [
         "法庭"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "bronze-age"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -9505,7 +9650,7 @@
       "title": "史耐德的警报",
       "summary": "史耐德在参观舰内设备时抓住机会，向远方的蓝色空间号发出警告，随即被击毙。这条信息让蓝色空间号明白了等待自己的命运。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "fleet"
       ],
@@ -9516,7 +9661,8 @@
         "青铜时代号"
       ],
       "exhibits": [
-        "blue-space"
+        "blue-space",
+        "bronze-age"
       ],
       "candidates": [],
       "source": {
@@ -9681,7 +9827,7 @@
       "title": "执剑人与威慑度",
       "summary": "书中插叙回顾了终极威慑的逻辑：控制权在大众手中时威慑度几乎为零，只有罗辑这样难以预测的个人才能维持平衡。他握着发射开关五十多年，成了人们口中的执剑人。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "deterrence"
       ],
@@ -9689,7 +9835,9 @@
         "luo-ji"
       ],
       "places": [],
-      "exhibits": [],
+      "exhibits": [
+        "swordholder-switch"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -10000,7 +10148,10 @@
       "places": [
         "威慑控制中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "gravity-antenna",
+        "swordholder-switch"
+      ],
       "candidates": [
         "威慑控制中心钢门"
       ],
@@ -10046,7 +10197,9 @@
       "places": [
         "威慑控制中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "swordholder-switch"
+      ],
       "candidates": [
         "红色开关"
       ],
@@ -10088,7 +10241,7 @@
       "title": "最后十分钟",
       "summary": "接手不到一刻钟，警报响起：水滴正冲向地面的引力波发射台。倒计时一秒秒流逝，程心明白自己从来不是守护者而是毁灭者，她无法按下毁灭两个世界的按钮，把开关扔了出去。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "deterrence",
         "cheng-xin"
@@ -10100,7 +10253,9 @@
         "威慑控制中心"
       ],
       "exhibits": [
-        "droplet"
+        "droplet",
+        "gravity-antenna",
+        "swordholder-switch"
       ],
       "candidates": [
         "红色开关",
@@ -10307,7 +10462,9 @@
         "威慑控制中心"
       ],
       "exhibits": [
-        "droplet"
+        "droplet",
+        "gravity-antenna",
+        "swordholder-switch"
       ],
       "candidates": [],
       "source": {
@@ -10469,7 +10626,8 @@
       ],
       "exhibits": [
         "gravity",
-        "blue-space"
+        "blue-space",
+        "magic-ring"
       ],
       "candidates": [
         "四维碎块"
@@ -10520,7 +10678,9 @@
       "places": [
         "四维碎块"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "magic-ring"
+      ],
       "candidates": [
         "魔戒"
       ],
@@ -10565,7 +10725,9 @@
       "places": [
         "魔戒内部"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "magic-ring"
+      ],
       "candidates": [
         "魔戒",
         "生态球"
@@ -10619,7 +10781,8 @@
       ],
       "exhibits": [
         "gravity",
-        "blue-space"
+        "blue-space",
+        "magic-ring"
       ],
       "candidates": [],
       "source": {
@@ -10664,7 +10827,8 @@
       ],
       "exhibits": [
         "gravity",
-        "blue-space"
+        "blue-space",
+        "magic-ring"
       ],
       "candidates": [
         "魔戒的残线"
@@ -10737,7 +10901,7 @@
       "title": "智子宣布迁往澳大利亚",
       "summary": "智子第一次公开露面，宣布第二舰队一年后抵达，全人类必须在一年内解除武装、“裸移民”到澳大利亚保留地。五天后水滴摧毁了三座拒不服从的城市，大移民开始了。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "trisolaris",
         "cheng-xin"
@@ -10749,7 +10913,8 @@
         "澳大利亚"
       ],
       "exhibits": [
-        "droplet"
+        "droplet",
+        "sophon"
       ],
       "candidates": [],
       "source": {
@@ -11399,7 +11564,7 @@
       "title": "胶囊与智子的告别",
       "summary": "程心捏着一粒自杀胶囊，最终因为弗雷斯和AA都没有放弃而活了下来。智子撤离前来告别，带来一句让她无法平静的话：云天明要见她。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin",
         "staircase"
@@ -11411,7 +11576,9 @@
         "fraiss"
       ],
       "places": [],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod"
+      ],
       "candidates": [
         "自杀胶囊"
       ],
@@ -11458,7 +11625,9 @@
         "太空电梯",
         "同步轨道终端站"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "space-elevator"
+      ],
       "candidates": [
         "太空电梯轿厢",
         "三盏信号灯"
@@ -11501,7 +11670,9 @@
       "places": [
         "地日拉格朗日点"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod"
+      ],
       "candidates": [
         "会面舱"
       ],
@@ -11540,7 +11711,7 @@
       "title": "复述五遍",
       "summary": "回到地面，程心被送进智子屏蔽室，凭记忆一字不差地把三个童话复述了五遍。与此同时，智子的别墅燃起大火，智子正式撤离地球。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin",
         "staircase"
@@ -11552,7 +11723,9 @@
       "places": [
         "智子屏蔽室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -11580,7 +11753,7 @@
       "title": "IDC第一次会议",
       "summary": "云天明情报解读委员会（IDC）成立，毕云峰、曹彬和AA都在其中。程心提议向当年提出“只送大脑”的维德致意，无人响应。委员们逐句分析会面对话，然后打开了三个童话。",
       "weight": 1,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "cheng-xin"
@@ -11594,7 +11767,9 @@
       "places": [
         "智子屏蔽室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -11622,7 +11797,7 @@
       "title": "童话一：王国的新画师",
       "summary": "无故事王国里，冰沙王子带来针眼画师，被他画下的人都会从世上消失，国王与群臣都成了画。空灵画师冒死送来一把旋转才能张开的伞，交给露珠公主后自己也消失了，公主在宽姨和卫队长长帆的护卫下逃出王宫。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase"
       ],
@@ -11632,7 +11807,9 @@
       "places": [
         "无故事王国"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod"
+      ],
       "candidates": [
         "渊龙伞",
         "雪浪纸",
@@ -11664,7 +11841,7 @@
       "title": "童话二：饕餮海",
       "summary": "公主一行来到海边。长帆讲起往事：外来的饕餮鱼在海中疯长，啃碎一切船只，把曾经繁华的故事王国封闭成无故事王国。星空下，长帆为她撑伞守夜，说露珠在阳光下会消失。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase"
       ],
@@ -11674,7 +11851,9 @@
       "places": [
         "饕餮海海滩"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod"
+      ],
       "candidates": [
         "赫尔辛根默斯肯香皂"
       ],
@@ -11704,7 +11883,7 @@
       "title": "童话三：深水王子",
       "summary": "墓岛上的深水王子远看是巨人，近看却是常人，他不符合透视原理，因此针眼画不了他。公主用香皂泡沫让饕餮鱼懒散，划船过海接回王子。冰沙死于决斗，长帆烧掉公主的画像，两人带着最后一块半香皂扬帆远去。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase"
       ],
@@ -11715,7 +11894,10 @@
         "墓岛",
         "无故事王国王宫"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "meeting-pod",
+        "soap-boat"
+      ],
       "candidates": [
         "泡沫小船"
       ],
@@ -11793,7 +11975,9 @@
         "天王星",
         "海王星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "asia-one"
+      ],
       "candidates": [
         "掩体太空城模型"
       ],
@@ -11835,7 +12019,9 @@
       "places": [
         "程心的住处"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "soap-boat"
+      ],
       "candidates": [
         "古董香皂",
         "香皂纸船"
@@ -11871,7 +12057,7 @@
       "title": "雪浪纸与曲率驱动",
       "summary": "程心想到雪浪纸被熨平的那一小段，它与卷曲的纸卷正对应飞船前后的空间形态。IDC确认第一条情报：三体光速飞船用曲率驱动；云天明的隐藏手法也被总结为“双层隐喻”与“二维隐喻”。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "bunker"
@@ -11883,7 +12069,9 @@
       "places": [
         "智子屏蔽室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "soap-boat"
+      ],
       "candidates": [
         "雪浪纸"
       ],
@@ -12351,7 +12539,7 @@
       "title": "星环集团公开曲率飞船计划",
       "summary": "维德执掌星环集团后，借掩体工程使公司扩张十倍，利润大半投入光速飞船的基础研究，并建起星环城与环日加速器。掩体纪元5年，星环集团公开宣布研制曲率驱动飞船，舆论哗然。联邦政府视之为违宪，此后双方摩擦不断，最终演变为接管与独立之争。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "bunker"
       ],
@@ -12361,7 +12549,9 @@
       "places": [
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "curvature-platform"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -12390,7 +12580,7 @@
       "title": "程心在亚洲一号苏醒",
       "summary": "冬眠六十二年后，程心作为37813号苏醒者在亚洲一号冬眠中心醒来。这里没有铺天盖地的信息窗口，墙壁是朴素的金属，床要人推，走廊里又能见到男人和忙碌的人群，仿佛回到了公元世纪。第二天，老了许多的曹彬受维德之托来接她，先带她看看这个新世界。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin",
         "bunker"
@@ -12402,7 +12592,9 @@
       "places": [
         "亚洲一号冬眠中心"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "asia-one"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -12444,7 +12636,9 @@
         "亚洲一号太空城",
         "木星背面"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "asia-one"
+      ],
       "candidates": [
         "亚洲一号圆筒太空城",
         "人造核聚变太阳"
@@ -12495,7 +12689,9 @@
         "欧洲四号",
         "木卫二"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "asia-one"
+      ],
       "candidates": [
         "北美一号球形太空城",
         "欧洲四号椭球太空城"
@@ -12694,7 +12890,10 @@
       "places": [
         "星环城外围封锁线"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city",
+        "curvature-platform"
+      ],
       "candidates": [
         "恒星级战舰"
       ],
@@ -12740,7 +12939,10 @@
         "环日加速器",
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city",
+        "curvature-platform"
+      ],
       "candidates": [
         "环日加速器线圈",
         "长剑捞星环雕塑",
@@ -12792,7 +12994,9 @@
       "places": [
         "星环城工程院基础技术021实验室"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "curvature-platform"
+      ],
       "candidates": [
         "曲率驱动实验平台"
       ],
@@ -12841,7 +13045,9 @@
       "places": [
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city"
+      ],
       "candidates": [
         "反物质子弹",
         "古式机械步枪"
@@ -12873,7 +13079,7 @@
       "title": "程心叫停：我选择人性",
       "summary": "程心想到潜入其他太空城的枪手只需一发子弹就能撕裂像鸡蛋一样脆弱的城市，眼前又浮现出维德当年咆哮着不择手段地前进的样子。战士宣称要为成为宇宙中的自由人而战，她却只想保护怀中的婴儿，要求维德兑现诺言、停止一切抵抗。维德最后一次乞求无果，眼中的光永远熄灭了。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "bunker",
         "cheng-xin"
@@ -12886,7 +13092,9 @@
       "places": [
         "星环城"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -12937,7 +13145,10 @@
         "星环城",
         "太阳系联邦法庭"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ring-city",
+        "curvature-platform"
+      ],
       "candidates": [
         "反物质子弹弹链"
       ],
@@ -13025,7 +13236,7 @@
       "title": "重返荒芜地球后再度冬眠",
       "summary": "程心唤醒艾AA，乘联邦返还的第三代星环号回到人口只相当于新石器时代晚期的地球。她们飞越森林、骑马漫步，在堪培拉查到弗雷斯已经去世，又到默斯肯岛听大旋涡的声音。为躲开万众崇拜，也想亲眼看到人类熬过打击，两人回到亚洲一号冬眠，约定打击降临时随时唤醒。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin"
       ],
@@ -13040,7 +13251,8 @@
         "亚洲一号冬眠中心"
       ],
       "exhibits": [
-        "halo"
+        "halo",
+        "asia-one"
       ],
       "candidates": [],
       "source": {
@@ -13124,7 +13336,9 @@
         "银河系猎户旋臂",
         "歌者的种子"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二向箔（封装态）"
       ],
@@ -13174,7 +13388,9 @@
       "places": [
         "银河系猎户旋臂"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二向箔"
       ],
@@ -13277,7 +13493,9 @@
       "places": [
         "启示号实验舱"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二向箔（小纸条）"
       ],
@@ -13421,7 +13639,9 @@
       "places": [
         "太阳系外围"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二维化的太空艇"
       ],
@@ -13452,7 +13672,7 @@
       "title": "逃逸速度：光速",
       "summary": "白Ice向总部作最后的汇报：纸条只是一片被封装的二维空间，封装消失后三维空间开始向二维跌落，整个太阳系将变成一幅厚度为零的画，逃逸速度是光速。人们这才读懂云天明童话里针眼画师的隐喻，也明白敌人早就看穿了掩体。启示号关掉发动机，全体手拉手坠入平面，成为巨画中最先被画入的人。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos",
         "bunker"
@@ -13465,7 +13685,9 @@
       "places": [
         "太阳系外围"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -13571,7 +13793,8 @@
         "星环号"
       ],
       "exhibits": [
-        "halo"
+        "halo",
+        "pluto-monument"
       ],
       "candidates": [],
       "source": {
@@ -13664,7 +13887,9 @@
         "冥王星",
         "地球文明博物馆"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "冥王星黑色方碑",
         "“地球文明”巨字"
@@ -13719,7 +13944,9 @@
       "places": [
         "地球文明博物馆隧洞"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "擎火炬之手的十万年灯",
         "刻字石壁"
@@ -13773,7 +14000,9 @@
       "places": [
         "地球文明博物馆文物大厅"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "《星空》油画",
         "《蒙娜丽莎》"
@@ -13924,7 +14153,9 @@
       "places": [
         "冥王星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [
         "二维太阳"
       ],
@@ -13964,7 +14195,7 @@
       "title": "冥王星的氮雪与告别",
       "summary": "太阳熄灭后，被蒸发的氮和氨在零下二百一十度冻成雪花落满方碑和飞船，艾AA说有回家的感觉，罗辑却说家已经变成一幅画了。木星坠落时，广播里只剩人海般的呐喊与圣歌，联邦政府早已失声。罗辑拒绝同行，用拐杖催她们立刻出发，自己飘回方碑，成为人类最后的守墓人。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "cheng-xin"
@@ -13977,7 +14208,9 @@
       "places": [
         "冥王星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -14024,7 +14257,9 @@
         "冥王星与卡戎之间",
         "星环号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "dual-vector-foil"
+      ],
       "candidates": [
         "二维太阳系全景"
       ],
@@ -14076,7 +14311,8 @@
         "水星基地"
       ],
       "exhibits": [
-        "halo"
+        "halo",
+        "curvature-platform"
       ],
       "candidates": [
         "空间曲率驱动引擎"
@@ -14212,7 +14448,7 @@
       "title": "罗辑进入画中，巨画完成",
       "summary": "罗辑最后告诉她们去找“他们”——五年前掩体世界收到过蓝色空间号一方的引力波信息，然后说了句要进画里了，信号中断，冥王星在二维中亮起。逃亡飞船雨点般落入平面，断续的告别越来越稀，三十分钟后传来太阳系最后一声人声。名为太阳系的二维巨画完成了。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "wallfacer",
         "bunker"
@@ -14226,7 +14462,9 @@
         "星环号",
         "冥王星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "pluto-monument"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -14481,7 +14719,9 @@
         "蓝星",
         "亨特号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "亨特号四面体飞船"
       ],
@@ -14512,7 +14752,7 @@
       "title": "宇宙规律是最可怕的武器",
       "summary": "3G过载中，关一帆讲起奔向宇宙末日的终极飞船，又说宇宙的真相还是不知道的好。真正的星际战争以宇宙规律为武器：降维用于攻击，降光速用于防御，攻击者先把自己改造成低维生命。宇宙曾是十维、光速近乎无限的田园，一个个维度被禁锢进微观，宇宙正在死去。他劝程心把人生限在十万年、一千光年内。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos"
       ],
@@ -14523,7 +14763,9 @@
       "places": [
         "亨特号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -14573,7 +14815,9 @@
       "places": [
         "灰星"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "死线"
       ],
@@ -14613,7 +14857,7 @@
       "title": "云天明来了",
       "summary": "回到蓝星轨道，艾AA急切地呼叫：云天明来了！他的飞船三个多小时前降落，人还像程心一样年轻，还带来一件比星星更大的礼物。关一帆推测三体第一舰队就在百光年内建立了殖民地，收到了星环号的引力波信号。星空忽然像雨后初晴，程心有重生的感觉，两人乘穿梭机准备着陆。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "staircase",
         "cheng-xin"
@@ -14628,7 +14872,9 @@
         "蓝星轨道",
         "亨特号"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -14679,7 +14925,9 @@
         "蓝星轨道",
         "穿梭机"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "低光速下的光速视野"
       ],
@@ -14727,7 +14975,9 @@
       "places": [
         "穿梭机"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "神经元计算机",
         "指针式气压表氧气瓶"
@@ -14768,7 +15018,7 @@
       "title": "一千八百九十万年后：我们错过了",
       "summary": "十六天后两人醒来，用反物质发动机脱离光速。蓝星已变成紫星，星星在黑域的视界上化作交错的银线。着陆点只剩会逃开的紫色森林，没有星环号，也没有任何人类踪迹。元素衰变测年给出18903729个地球年，在宇宙诞生约一百七十亿年后，关一帆说我们错过了，程心伏在他肩上痛哭，彻底放弃。",
       "weight": 3,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cheng-xin",
         "cosmos"
@@ -14781,7 +15031,9 @@
         "紫星（原蓝星）",
         "DX3906黑域"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -14833,7 +15085,9 @@
       "places": [
         "紫星（原蓝星）"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "hunter-ship"
+      ],
       "candidates": [
         "刻字巨岩"
       ],
@@ -14970,7 +15224,7 @@
       "title": "宇宙管理者智子",
       "summary": "身着和服的智子走来，自称647号宇宙的管理者。她说这是云天明赠送的定制宇宙，识别权限只有云天明、程心与关一帆三人，希望他们躲过大坍缩，去看新宇宙的田园时代；大宇宙预计十年内坍缩成奇点。机器人在黑土上播下程心当年带给云天明的种子的后代，程心又想起那个不择手段前进的男人。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos",
         "cheng-xin"
@@ -14985,7 +15239,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "sophon"
+      ],
       "candidates": [
         "柱状农业机器人"
       ],
@@ -15118,7 +15374,7 @@
       "title": "回归运动声明与回去的决定",
       "summary": "广播原来是回归运动声明：宇宙总质量已低于临界值，将在永恒膨胀中死去，请各小宇宙归还质量，只把记忆体送往新宇宙。两人目光交汇便作出决定；关一帆不愿在一千米宽的宇宙里度过一生。智子劝他们留下，见程心说若人人都这么想大宇宙必死无疑，只叹她还是在为责任活着。",
       "weight": 2,
-      "form": "wallpaper",
+      "form": "both",
       "storylines": [
         "cosmos",
         "cheng-xin"
@@ -15131,7 +15387,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ecosphere"
+      ],
       "candidates": [],
       "source": {
         "book": 3,
@@ -15229,7 +15487,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ecosphere"
+      ],
       "candidates": [
         "三体三人小型曲率飞船",
         "金属球人造太阳"
@@ -15273,7 +15533,9 @@
       "places": [
         "647号宇宙"
       ],
-      "exhibits": [],
+      "exhibits": [
+        "ecosphere"
+      ],
       "candidates": [
         "生态球",
         "漂流瓶"
