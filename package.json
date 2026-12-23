@@ -2,9 +2,13 @@
   "name": "three-body-museum",
   "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "shared",
+    "exhibits/*"
+  ],
   "scripts": {
-    "build": "npm --prefix exhibits/droplet run build && npm --prefix exhibits/gravity run build && npm --prefix exhibits/red-coast run build",
-    "test": "npm --prefix exhibits/droplet test && npm --prefix exhibits/gravity test && npm --prefix exhibits/red-coast test",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm test --workspaces --if-present",
     "serve": "python3 -m http.server 8790"
   }
 }

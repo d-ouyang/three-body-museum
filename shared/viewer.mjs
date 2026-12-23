@@ -1,5 +1,4 @@
 import { createScene } from './scene.mjs';
-import { catalog } from './model.mjs';
 import { markers } from './markers.mjs';
 
 const $ = id => document.getElementById(id);
@@ -20,7 +19,10 @@ function notify(text) {
   messageTimer = setTimeout(() => $('message').classList.remove('present'), 2800);
 }
 
-let sound, volume;
+let sound, volume, recipe;
+const DEFAULT_SOUND = { tones: [[48, .54], [72, .26], [96.2, .14], [144.3, .07], [192.5, .04]], chime: [293.66, 392, 440, 493.88, 587.33, 659.25] };
+
+// Opt-in, locally synthesized sound bed: drones plus optional filtered wind.
 async function audio() {
   try {
     if (!sound) {
@@ -28,7 +30,7 @@ async function audio() {
       volume = sound.createGain();
       volume.gain.value = 0;
       volume.connect(sound.destination);
-      for (const [hz, amp] of [[41, .5], [61.5, .22], [82, .12], [123, .05]]) {
+      for (const [hz, amp] of recipe.tones) {
         const wave = sound.createOscillator();
         wave.frequency.value = hz;
         const gain = sound.createGain();
@@ -36,25 +38,27 @@ async function audio() {
         wave.connect(gain).connect(volume);
         wave.start();
       }
-      const noise = sound.createBuffer(1, sound.sampleRate * 4, sound.sampleRate);
-      const data = noise.getChannelData(0);
-      for (let i = 0, last = 0; i < data.length; i++) data[i] = last = last * .985 + (Math.random() * 2 - 1) * .06;
-      const wind = sound.createBufferSource();
-      wind.buffer = noise;
-      wind.loop = true;
-      const band = sound.createBiquadFilter();
-      band.type = 'bandpass';
-      band.frequency.value = 420;
-      band.Q.value = .6;
-      const gust = sound.createGain();
-      gust.gain.value = .9;
-      const sway = sound.createOscillator(), depth = sound.createGain();
-      sway.frequency.value = .11;
-      depth.gain.value = .5;
-      sway.connect(depth).connect(gust.gain);
-      wind.connect(band).connect(gust).connect(volume);
-      wind.start();
-      sway.start();
+      if (recipe.wind) {
+        const noise = sound.createBuffer(1, sound.sampleRate * 4, sound.sampleRate);
+        const data = noise.getChannelData(0);
+        for (let i = 0, last = 0; i < data.length; i++) data[i] = last = last * .985 + (Math.random() * 2 - 1) * .06;
+        const wind = sound.createBufferSource();
+        wind.buffer = noise;
+        wind.loop = true;
+        const band = sound.createBiquadFilter();
+        band.type = 'bandpass';
+        band.frequency.value = recipe.wind.freq ?? 420;
+        band.Q.value = recipe.wind.q ?? .6;
+        const gust = sound.createGain();
+        gust.gain.value = recipe.wind.gain ?? .9;
+        const sway = sound.createOscillator(), depth = sound.createGain();
+        sway.frequency.value = .11;
+        depth.gain.value = (recipe.wind.gain ?? .9) * .55;
+        sway.connect(depth).connect(gust.gain);
+        wind.connect(band).connect(gust).connect(volume);
+        wind.start();
+        sway.start();
+      }
     }
     const on = $('sound').getAttribute('aria-pressed') === 'false';
     if (on) await sound.resume();
@@ -69,7 +73,7 @@ function chime(index) {
   if (!sound || $('sound').getAttribute('aria-pressed') !== 'true') return;
   const osc = sound.createOscillator(), gain = sound.createGain();
   const now = sound.currentTime;
-  osc.frequency.value = [293.66, 392, 440, 493.88, 587.33, 659.25][index % 6];
+  osc.frequency.value = recipe.chime[index % recipe.chime.length];
   gain.gain.setValueAtTime(.0001, now);
   gain.gain.exponentialRampToValueAtTime(.18, now + .021);
   gain.gain.exponentialRampToValueAtTime(.0001, now + .72);
@@ -78,9 +82,11 @@ function chime(index) {
   osc.stop(now + .73);
 }
 
-function start() {
-  const hud = markers(choose, highlight, () => ({ mode, labels, solo, selected, hover, emission: state.emission, dragging: state.dragging }));
-  const world = createScene(canvas, hud, () => { $('failure').hidden = false; });
+function run(exhibit) {
+  const { catalog, text } = exhibit;
+  const words = text.hint;
+  const hud = markers(exhibit, choose, highlight, () => ({ mode, labels, solo, selected, hover, effect: state.effect, dragging: state.dragging }));
+  const world = createScene(canvas, exhibit, hud, () => { $('failure').hidden = false; });
   const state = world.state;
   const buttons = all('.modes button');
 
@@ -140,7 +146,7 @@ function start() {
     $('depth').hidden = solo || mode === 'whole';
     $('depth').querySelector('label').textContent = mode === 'cut' ? '剖切深度' : '拆解间距';
     $('mode-name').textContent = mode === 'cut' ? '四维剖视' : '结构拆解';
-    $('hint-action').textContent = mode === 'whole' ? '点击峰顶拆解' : solo ? '点击返回结构' : '点击部件查看';
+    $('hint-action').textContent = mode === 'whole' ? words.whole : solo ? '点击返回结构' : words.inside;
     $('labels').disabled = solo;
     $('hud').classList.toggle('quiet', !labels || solo);
     buttons.forEach(button => button.setAttribute('aria-pressed', String(mode === button.dataset.view)));
@@ -155,8 +161,8 @@ function start() {
       icon('solo', solo ? 'layers' : 'focus');
       $('back').querySelector('span').textContent = solo && !portrait.matches ? '返回结构' : '返回目录';
     }
-    canvas.setAttribute('aria-label', mode === 'whole' ? '红岸基地雷达峰三维模型，拖动旋转，点击或按回车拆解' :
-      solo ? `${catalog[selected].title}，拖动旋转，点击返回` : '红岸基地内部结构，点击选择部件');
+    canvas.setAttribute('aria-label', mode === 'whole' ? text.canvas.whole :
+      solo ? `${catalog[selected].title}，拖动旋转，点击返回` : text.canvas.inside);
     updateRange();
     layout(reset);
   }
@@ -245,11 +251,16 @@ function start() {
     world.request();
   };
   $('field').onclick = () => {
-    const active = state.emission = !state.emission;
+    const active = state.effect = !state.effect;
+    const fx = text.effect;
     $('field').setAttribute('aria-checked', String(active));
-    $('field').dataset.tip = active ? '停止微波发射' : '开启 25 MW 微波发射';
-    $('emission-state').innerHTML = active ? '<span style="color:var(--signal)">发射中</span>' : '<span>监听待命</span>';
-    notify(active ? '25 MW 微波发射开始，天线上的红灯急剧闪烁。' : '发射结束，红岸系统恢复监听。');
+    $('field').dataset.tip = active ? fx.tipOn : fx.tipOff;
+    const status = $('effect-state');
+    if (status) {
+      status.replaceChildren(Object.assign(document.createElement('span'), { textContent: active ? fx.stateOn : fx.stateOff }));
+      if (active) status.firstChild.style.color = 'var(--signal)';
+    }
+    notify(active ? fx.notifyOn : fx.notifyOff);
     chime(active ? 5 : 0);
     world.request();
   };
@@ -343,7 +354,7 @@ function start() {
     else if (e.key === '-') zoom(state.zoom / 1.2);
     else if (e.key === 'Enter' && e.target === canvas) {
       if (mode === 'whole') change('apart');
-      else activate(selected >= 0 ? selected : 2);
+      else activate(selected >= 0 ? selected : exhibit.enterPart ?? 2);
     } else if (e.key.startsWith('Arrow')) {
       spin(false);
       world.rotate(e.key === 'ArrowRight' ? .17 : e.key === 'ArrowLeft' ? -.17 : 0,
@@ -364,11 +375,14 @@ function start() {
   display(true);
 }
 
-$('retry').onclick = () => location.reload();
-canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); $('failure').hidden = false; });
-canvas.addEventListener('webglcontextrestored', () => location.reload());
-try { start(); }
-catch (error) {
-  console.error(error);
-  $('failure').hidden = false;
+export function start(exhibit) {
+  recipe = { ...DEFAULT_SOUND, ...exhibit.sound };
+  $('retry').onclick = () => location.reload();
+  canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); $('failure').hidden = false; });
+  canvas.addEventListener('webglcontextrestored', () => location.reload());
+  try { run(exhibit); }
+  catch (error) {
+    console.error(error);
+    $('failure').hidden = false;
+  }
 }

@@ -99,11 +99,11 @@ export function createProbe() {
   let capZ = NaN;
 
   function pose({
-    spread = 0, slice = 0, emission = 0, time = 0, steady = false,
+    spread = 0, slice = 0, effect = 0, time = 0, steady = false,
     selected = -1, hover = -1, isolated = -1, isolation = 0
   } = {}) {
     finishes.clock.value = time;
-    finishes.emission.value = emission;
+    finishes.emission.value = effect;
     finishes.steady.value = steady ? 1 : 0;
     const z = finishes.cutZ.value = cutFor(slice);
     cap.visible = z > BLOCK.zMin && z < BLOCK.zMax;

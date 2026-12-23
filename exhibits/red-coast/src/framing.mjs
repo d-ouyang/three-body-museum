@@ -1,4 +1,5 @@
-import { Box3, Euler, Quaternion, Vector3 } from 'three';
+import { Euler, Quaternion, Vector3 } from 'three';
+import { fitBoxes } from '@three-body/shell/framing.mjs';
 import { bounds, catalog } from './model.mjs';
 import { ROOF_LIFT } from './layout.mjs';
 
@@ -31,23 +32,7 @@ export function orientationFor(mode, tall, solo = -1) {
   return new Quaternion().setFromEuler(new Euler(tilt, yaw, 0, 'XYZ'));
 }
 
-const corner = new Vector3();
-export function frame({ left, right, top, bottom }, mode, tall, solo = -1, orientation) {
-  const width = Math.max(right - left, 1), height = Math.max(bottom - top, 1);
+export function frame(area, mode, tall, solo = -1, orientation) {
   const q = orientation ?? orientationFor(mode, tall, solo);
-  const pivot = pivotFor(solo);
-  const span = new Box3();
-  for (const box of extents(mode, solo)) {
-    for (let i = 0; i < 8; i++) {
-      corner.set(i & 1 ? box.max.x : box.min.x, i & 2 ? box.max.y : box.min.y, i & 4 ? box.max.z : box.min.z);
-      span.expandByPoint(corner.sub(pivot).applyQuaternion(q));
-    }
-  }
-  const fit = solo >= 0 ? 0.86 : 0.94;
-  const scale = fit * Math.min(width / (span.max.x - span.min.x), height / (span.max.y - span.min.y));
-  return {
-    q, scale, pivot,
-    cx: (left + right) / 2 - (span.max.x + span.min.x) / 2 * scale,
-    cy: (top + bottom) / 2 + (span.max.y + span.min.y) / 2 * scale
-  };
+  return fitBoxes(area, extents(mode, solo), q, pivotFor(solo), solo >= 0 ? 0.86 : 0.94);
 }

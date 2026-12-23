@@ -1,27 +1,9 @@
 import { Vector3 } from 'three';
-import { catalog } from './model.mjs';
-import { dishPoint } from './components.mjs';
-import { DISH, SITES } from './layout.mjs';
-
-// Model-space anchors for each part's number marker, chosen on surfaces that
-// stay visible in the section view (z below the 50 % cut at z = 0).
-const anchors = [
-  new Vector3(1.5, -0.2, -0.3),
-  dishPoint(DISH.radius * 0.62, Math.PI * 0.75),
-  new Vector3(SITES.pedestal.x, 0.3, SITES.pedestal.z),
-  new Vector3(SITES.control.x, SITES.control.size[1] * 0.6, -0.05),
-  new Vector3(SITES.yard.x, 0.09, SITES.yard.z),
-  new Vector3(SITES.listening.x, SITES.listening.size[1] * 0.6, -0.04)
-];
-const outside = [
-  dishPoint(DISH.radius * 0.9, -Math.PI * 0.6),
-  new Vector3(SITES.control.x + 0.1, SITES.control.size[1], SITES.control.size[2] / 2)
-];
 
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const $ = id => document.getElementById(id);
 
-function makeMarker(label, id, exterior, select, highlight) {
+function makeMarker(label, id, exterior, select, highlight, title = label) {
   const line = document.createElementNS('http://www.w3.org/2000/svg', 'g');
   line.innerHTML = '<path/><circle class="halo" r="7"/><circle class="dot" r="2.6"/>';
   const [path, circle, point] = line.children;
@@ -29,7 +11,7 @@ function makeMarker(label, id, exterior, select, highlight) {
   button.className = 'pin' + (exterior ? ' exterior' : '');
   button.innerHTML = `<span>${label}</span>` + (exterior ?
     '<span class="more"><svg class="icon"><use href="#i-plus"/></svg></span>' : '');
-  button.setAttribute('aria-label', `查看${exterior ? label : catalog[id].title}`);
+  button.setAttribute('aria-label', `查看${exterior ? label : title}`);
   button.addEventListener('click', () => select(id));
   button.addEventListener('pointerenter', () => highlight(id));
   button.addEventListener('pointerleave', () => highlight(-1));
@@ -56,12 +38,12 @@ function makeMarker(label, id, exterior, select, highlight) {
   return { button, id, place, hide };
 }
 
-export function markers(select, highlight, getState) {
-  const exterior = [
-    makeMarker('巨型抛物面天线', 1, true, select, highlight),
-    makeMarker('发射主控室', 3, true, select, highlight)
-  ];
-  const parts = catalog.map((item, id) => makeMarker(item.digit, id, false, select, highlight));
+// Leader-line labels. Exterior labels (whole view) and per-part anchors come
+// from the exhibit adapter: anchors.exterior and anchors.part(id, groups).
+export function markers({ catalog, anchors }, select, highlight, getState) {
+  const outside = anchors.exterior ?? [];
+  const exterior = outside.map(({ label, id }) => makeMarker(label, id, true, select, highlight));
+  const parts = catalog.map((item, id) => makeMarker(item.digit, id, false, select, highlight, item.title));
   const axes = ['x', 'y', 'z'].map((name, i) => ({
     v: new Vector3(i === 0 ? 1 : 0, i === 1 ? 1 : 0, i === 2 ? 1 : 0),
     glyph: $('axis-' + name),
@@ -83,7 +65,7 @@ export function markers(select, highlight, getState) {
   }
 
   return function draw({ q, unit, cx, cy, width, height, tall, area, pivot, parts: groups, transitioning, spread, slice }) {
-    const { mode, labels, solo, selected, hover, emission, dragging } = getState();
+    const { mode, labels, solo, selected, hover, effect, dragging } = getState();
     if (!tall) gizmo(q);
     const whole = mode === 'whole';
     const visible = labels && !solo && !dragging && !transitioning &&
@@ -100,19 +82,20 @@ export function markers(select, highlight, getState) {
     for (const marker of whole ? parts : exterior) marker.hide(true);
 
     if (whole) {
-      exterior[0].button.firstChild.textContent = emission ? '发射中的抛物面天线' : '巨型抛物面天线';
       exterior.forEach(({ button, id, hide, place }, i) => {
-        const [px, py] = project(outside[i].clone());
+        const spec = outside[i];
+        button.firstChild.textContent = effect && spec.labelOn ? spec.labelOn : spec.label;
+        const [px, py] = project(spec.point.clone());
         if (offscreen(px, py)) { hide(true); return; }
         hide(false);
         button.classList.toggle('active', hover === id);
         const w = button.offsetWidth, h = button.offsetHeight;
-        const rightwards = i === 1;
+        const rightwards = spec.side === 'right';
         const reach = tall ? 22 : clamp(width * 0.045, 32, 80);
         const leftEdge = tall ? 14 : area.left - 14;
         const rightEdge = tall ? width - 14 : area.right + 5;
         const end = clamp(rightwards ? px + reach : px - reach - w, leftEdge, rightEdge - w);
-        const base = clamp(py + (i === 0 ? -reach * 0.6 : reach * 0.8), area.top + h - 14, area.bottom + 3);
+        const base = clamp(py + (rightwards ? reach * 0.8 : -reach * 0.6), area.top + h - 14, area.bottom + 3);
         const start = rightwards ? end : end + w;
         const last = rightwards ? end + w : end;
         place(end, base - h - 2, px, py, `M${px} ${py}L${start} ${base}H${last}`);
@@ -120,10 +103,10 @@ export function markers(select, highlight, getState) {
       return;
     }
 
-    const [ox, oy] = project(new Vector3(0.1, 0.25, 0));
+    const [ox, oy] = project((anchors.center ?? new Vector3()).clone());
     const taken = [];
     parts.forEach(({ button, id, hide, place }) => {
-      const anchor = anchors[id].clone().add(groups[id].position);
+      const anchor = anchors.part(id, groups).clone().add(groups[id].position);
       const [px, py] = project(anchor);
         if (offscreen(px, py)) { hide(true); return; }
       hide(false);

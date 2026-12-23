@@ -39,7 +39,7 @@ test('拆解：竖直抬升 travel × spread，屋顶额外抬升，往复 4 次
     assert.ok(Math.abs(roof.position.y - ROOF_LIFT) < 1e-9);
   }
   for (let round = 0; round < 4; round++) {
-    probe.pose({ spread: 1, slice: 0.5, time: round, emission: 1 });
+    probe.pose({ spread: 1, slice: 0.5, time: round, effect: 1 });
     probe.pose({ spread: 0.37, isolated: round + 1, isolation: 0.6 });
     probe.pose();
   }
