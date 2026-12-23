@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "aa",
+    "name": "艾AA",
+    "aliases": [
+      "AA"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [
+      {
+        "from": {
+          "era": "broadcast",
+          "year": 8
+        },
+        "to": {
+          "era": "bunker"
+        }
+      },
+      {
+        "from": {
+          "era": "broadcast",
+          "year": 8
+        },
+        "to": {
+          "era": "bunker",
+          "year": 11
+        }
+      },
+      {
+        "from": {
+          "era": "bunker",
+          "year": 11
+        },
+        "to": {
+          "era": "bunker",
+          "year": 67
+        }
+      }
+    ],
+    "summary": "天文学博士，发现DX3906的行星，成为程心的挚友和星环公司CEO。"
+  },
+  {
+    "id": "akihara-reiko",
+    "name": "秋原玲子",
+    "aliases": [],
+    "faction": "人类·万有引力号",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "万有引力号上的领航员，亨特暗恋的人。"
+  },
+  {
+    "id": "akira-inoue",
+    "name": "井上明",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 205
+    },
+    "hibernations": [],
+    "summary": "“自然选择”号副舰长之一，参与星舰地球的生死推演，死于黑暗战役。"
+  },
+  {
+    "id": "antonov",
+    "name": "伊万·安东诺夫",
+    "aliases": [
+      "安东诺夫"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "公元人，原海军中将，执剑人候选人，后在抵抗运动中坚持战斗。"
+  },
+  {
+    "id": "bai-ice",
+    "name": "白Ice",
+    "aliases": [
+      "白艾思"
+    ],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "bunker",
+      "year": 66
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 205
+        },
+        "to": {
+          "era": "bunker",
+          "year": 44
+        }
+      }
+    ],
+    "summary": "丁仪的博士生，理论物理学家；第一个识破二向箔本质并算出逃逸速度为光速，随启示号最先被二维化。"
+  },
+  {
+    "id": "bai-mulin",
+    "name": "白沐霖",
+    "aliases": [],
+    "faction": "人类",
+    "died": {
+      "era": "golden",
+      "year": 1991
+    },
+    "hibernations": [],
+    "summary": "兵团《大生产报》记者，借叶文洁《寂静的春天》并为自保陷害她，晚年病逝于渥太华。"
+  },
+  {
+    "id": "bai-rong",
+    "name": "白蓉",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "罗辑大学时代的女友，文学青年，劝他为想象中的女孩写小说，并看出他爱上了自己的创造物。"
+  },
+  {
+    "id": "bi-yunfeng",
+    "name": "毕云峰",
+    "aliases": [],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": {
+      "era": "bunker",
+      "year": 55
+    },
+    "hibernations": [],
+    "summary": "公元人，加速器设计师，执剑人候选人，曾报警救了程心，后为抵抗运动指挥官和IDC成员。"
+  },
+  {
+    "id": "cao-bin",
+    "name": "曹彬",
+    "aliases": [],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": {
+      "era": "bunker",
+      "year": 67
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "broadcast",
+          "year": 8
+        },
+        "to": {
+          "era": "broadcast",
+          "year": 25
+        }
+      },
+      {
+        "from": {
+          "era": "broadcast",
+          "year": 40
+        },
+        "to": {
+          "era": "bunker",
+          "year": 9
+        }
+      }
+    ],
+    "summary": "公元人物理学家，执剑人候选人，后加入IDC，想通了低光速黑域。"
+  },
+  {
+    "id": "chang-weisi",
+    "name": "常伟思",
+    "aliases": [],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "陆军少将，主持应对三体危机的作战中心。",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "approx": true
+    }
+  },
+  {
+    "id": "cheng-lihua",
+    "name": "程丽华",
+    "aliases": [
+      "程代表"
+    ],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "中级法院军管会军代表，诱逼叶文洁作伪证未遂，在严冬把冷水泼在她身上。"
+  },
+  {
+    "id": "cheng-xin",
+    "name": "程心",
+    "aliases": [
+      "执剑人",
+      "圣母"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": null,
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 7
+        },
+        "to": {
+          "era": "deterrence",
+          "year": 61
+        }
+      },
+      {
+        "from": {
+          "era": "broadcast",
+          "year": 2
+        },
+        "to": {
+          "era": "broadcast",
+          "year": 7
+        }
+      },
+      {
+        "from": {
+          "era": "broadcast",
+          "year": 8
+        },
+        "to": {
+          "era": "bunker",
+          "year": 11
+        }
+      },
+      {
+        "from": {
+          "era": "bunker",
+          "year": 11
+        },
+        "to": {
+          "era": "bunker",
+          "year": 67
+        }
+      },
+      {
+        "from": {
+          "era": "black-domain",
+          "year": 0
+        },
+        "to": {
+          "era": "black-domain",
+          "year": 18903729
+        }
+      }
+    ],
+    "summary": "航天工程师，阶梯计划的提出者之一，后来成为第二任执剑人，在最后十分钟放弃了威慑。"
+  },
+  {
+    "id": "chu-yan",
+    "name": "褚岩",
+    "aliases": [],
+    "faction": "人类·蓝色空间号",
+    "born": {
+      "era": "crisis"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "蓝色空间号舰长，在四维碎块中夺取万有引力号，主持了引力波广播的公决。"
+  },
+  {
+    "id": "constantine-xi",
+    "name": "君士坦丁十一世",
+    "aliases": [
+      "拜占庭皇帝"
+    ],
+    "faction": "拜占庭",
+    "born": {
+      "era": "magic"
+    },
+    "died": {
+      "era": "magic",
+      "year": 1453
+    },
+    "hibernations": [],
+    "summary": "拜占庭帝国末代皇帝，城破之日冲入敌阵战死。"
+  },
+  {
+    "id": "da-feng",
+    "name": "大凤",
+    "aliases": [],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "齐家屯齐猎头儿的儿媳，用奶水喂养婴儿杨冬，陪叶文洁度过温暖的农家岁月。"
+  },
+  {
+    "id": "devin",
+    "name": "戴文",
+    "aliases": [],
+    "faction": "人类·万有引力号",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "万有引力号上的士兵，第一个看到朴义君“穿墙而出”。"
+  },
+  {
+    "id": "ding-yi",
+    "name": "丁仪",
+    "aliases": [],
+    "faction": "人类",
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "approx": true
+        },
+        "to": {
+          "era": "crisis",
+          "year": 198
+        }
+      }
+    ],
+    "summary": "理论物理学家，因发现宏原子闻名，杨冬的男友。",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 205
+    }
+  },
+  {
+    "id": "dioenna",
+    "name": "狄奥伦娜",
+    "aliases": [
+      "魔法师"
+    ],
+    "faction": "拜占庭",
+    "born": {
+      "era": "magic"
+    },
+    "died": {
+      "era": "magic",
+      "year": 1453
+    },
+    "hibernations": [],
+    "summary": "君士坦丁堡的妓女，在高维碎块扫过地球时意外获得“魔法”，也许是人类历史上唯一真正的魔法师。"
+  },
+  {
+    "id": "dongfang-yanxu",
+    "name": "东方延绪",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 205
+    },
+    "hibernations": [],
+    "summary": "“自然选择”号舰长，太空新人类，被章北海劫持后成为星舰地球一员，死于黑暗战役。"
+  },
+  {
+    "id": "evans",
+    "name": "迈克·伊文斯",
+    "aliases": [
+      "麦克·伊文斯",
+      "伊文斯",
+      "白求恩"
+    ],
+    "faction": "地球三体组织",
+    "died": {
+      "era": "golden",
+      "year": 2007
+    },
+    "hibernations": [],
+    "summary": "石油大亨之子，物种共产主义者，建立第二红岸基地审判日号，降临派领袖，死于古筝行动。",
+    "born": null
+  },
+  {
+    "id": "fazaran",
+    "name": "法扎兰",
+    "aliases": [],
+    "faction": "拜占庭",
+    "born": {
+      "era": "magic"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "拜占庭大臣，把狄奥伦娜带到皇帝面前，最后又下令杀死了她。"
+  },
+  {
+    "id": "fitzroy",
+    "name": "斐兹罗",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "美军将领，主管地球防御观测，与林格一起用哈勃二号发现三体舰队与十个探测器。"
+  },
+  {
+    "id": "fraiss",
+    "name": "弗雷斯",
+    "aliases": [],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": null,
+    "hibernations": [
+      {
+        "from": {
+          "era": "golden"
+        },
+        "to": {
+          "era": "deterrence"
+        }
+      }
+    ],
+    "summary": "澳大利亚原住民后裔，公元人医生，在移民苦难中收留并开导程心。"
+  },
+  {
+    "id": "gao-way",
+    "name": "高Way",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "黑洞项目首席物理学家，孤僻自闭，飘入光速二号的微型黑洞，在外界参照系中永远停在视界上，生死无法判定。"
+  },
+  {
+    "id": "garanin",
+    "name": "伽尔宁",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "行星防御理事会轮值主席，为罗辑寻找梦想之地，退休后隐居北欧庄园。"
+  },
+  {
+    "id": "guan-yifan",
+    "name": "关一帆",
+    "aliases": [],
+    "faction": "人类·万有引力号",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [
+      {
+        "from": {
+          "era": "post-deterrence",
+          "year": 0
+        },
+        "to": {
+          "era": "galaxy",
+          "year": 404
+        }
+      },
+      {
+        "from": {
+          "era": "black-domain",
+          "year": 0
+        },
+        "to": {
+          "era": "black-domain",
+          "year": 18903729
+        }
+      }
+    ],
+    "summary": "万有引力号上的宇宙学家，提出“宇宙截瘫”的说法，带队与“魔戒”对话。"
+  },
+  {
+    "id": "hines",
+    "name": "比尔·希恩斯",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 8
+        },
+        "to": {
+          "era": "crisis",
+          "year": 20
+        }
+      },
+      {
+        "from": {
+          "era": "crisis",
+          "year": 20,
+          "approx": true
+        },
+        "to": {
+          "era": "crisis",
+          "year": 205
+        }
+      }
+    ],
+    "summary": "英国脑科学家出身的政治家，第三位面壁者，发明思想钢印，暗中为失败主义者打上钢印，被妻子破壁。"
+  },
+  {
+    "id": "hu-wen",
+    "name": "胡文",
+    "aliases": [],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "云天明的大学同学，靠云天明的一个点子发财，送来三百万元。"
+  },
+  {
+    "id": "hunter",
+    "name": "詹姆斯·亨特",
+    "aliases": [
+      "亨特"
+    ],
+    "faction": "人类·万有引力号",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": {
+      "era": "deterrence",
+      "year": 62
+    },
+    "hibernations": [],
+    "summary": "潜伏在万有引力号上的“反执剑人”，负责在必要时销毁发射系统，心脏被从四维空间摘出。"
+  },
+  {
+    "id": "jonathan",
+    "name": "本·乔纳森",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "舰队联席会议特派员，向苏醒的罗辑介绍新时代，后通知面壁计划恢复。"
+  },
+  {
+    "id": "keiko-yamasuki",
+    "name": "山杉惠子",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 205
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 20,
+          "approx": true
+        },
+        "to": {
+          "era": "crisis",
+          "year": 205
+        }
+      }
+    ],
+    "summary": "日本脑科学权威、希恩斯之妻，冬眠时醒悟丈夫的真实意图，205年当众破壁后在默思室剖腹自杀。"
+  },
+  {
+    "id": "kent",
+    "name": "坎特",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "PDC派给罗辑的联络员，老练的外交官，退休后与伽尔宁隐居罗辑住过的北欧庄园，活过百岁。"
+  },
+  {
+    "id": "lei-zhicheng",
+    "name": "雷志成",
+    "aliases": [
+      "雷政委"
+    ],
+    "faction": "人类",
+    "died": {
+      "era": "golden",
+      "year": 1979
+    },
+    "hibernations": [],
+    "summary": "红岸基地政委，天体物理出身，截获外星信息欲独占功劳，被叶文洁设计坠崖杀死。"
+  },
+  {
+    "id": "levine",
+    "name": "列文",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 205
+    },
+    "hibernations": [],
+    "summary": "“自然选择”号副舰长之一，参与星舰地球的生死推演，死于黑暗战役。"
+  },
+  {
+    "id": "lowinski",
+    "name": "鲍里斯·洛文斯基",
+    "aliases": [
+      "洛文斯基"
+    ],
+    "faction": "人类·青铜时代号",
+    "born": {
+      "era": "crisis"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "青铜时代号副舰长，在法庭上供认船员吃过遇难者的遗体。"
+  },
+  {
+    "id": "luo-ji",
+    "name": "罗辑",
+    "aliases": [
+      "执剑人",
+      "面壁者"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": {
+      "era": "bunker",
+      "year": 67
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 8
+        },
+        "to": {
+          "era": "crisis",
+          "year": 205
+        }
+      }
+    ],
+    "summary": "天文学出身的社会学教授，因叶文洁的启示成为第四位面壁者，悟出黑暗森林法则并建立对三体的威慑。"
+  },
+  {
+    "id": "miao-fuquan",
+    "name": "苗福全",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "张援朝的邻居，靠开矿发家的老板，七十五岁去世，葬于深矿井中。"
+  },
+  {
+    "id": "morovich",
+    "name": "约瑟夫·莫沃维奇",
+    "aliases": [
+      "莫沃维奇"
+    ],
+    "faction": "人类·万有引力号",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "万有引力号舰长，率舰追击蓝色空间号。"
+  },
+  {
+    "id": "pan-han",
+    "name": "潘寒",
+    "aliases": [],
+    "faction": "地球三体组织",
+    "died": {
+      "era": "golden",
+      "year": 2007
+    },
+    "hibernations": [],
+    "summary": "著名生物学家与环保名人，降临派骨干，杀害申玉菲后在聚会上被处决。"
+  },
+  {
+    "id": "park-yijun",
+    "name": "朴义君",
+    "aliases": [],
+    "faction": "人类·万有引力号",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "万有引力号军官，舰被夺时中了两枪。"
+  },
+  {
+    "id": "pobiren-erhao",
+    "name": "破壁人二号",
+    "aliases": [
+      "墨子"
+    ],
+    "faction": "ETO",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "ETO残部成员，三体游戏中化身墨子，奉命谋杀罗辑，后亲自破壁雷迪亚兹。"
+  },
+  {
+    "id": "rey-diaz",
+    "name": "曼努尔·雷迪亚兹",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 20,
+      "approx": true
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 8
+        },
+        "to": {
+          "era": "crisis",
+          "year": 20
+        }
+      }
+    ],
+    "summary": "委内瑞拉总统，第二位面壁者，以水星恒星型氢弹要挟同归于尽，被破壁后回国遭民众乱石砸死。"
+  },
+  {
+    "id": "ringier",
+    "name": "艾伯特·林格",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "天文学家，哈勃二号的科学负责人，为罗辑确定187J3X1的坐标信息。"
+  },
+  {
+    "id": "ruan-wen",
+    "name": "阮雯",
+    "aliases": [],
+    "faction": "人类",
+    "died": {
+      "era": "golden",
+      "year": 1967
+    },
+    "hibernations": [],
+    "summary": "留学剑桥的大学教师，叶文洁的班主任与挚友，文革中受迫害后服药自尽。"
+  },
+  {
+    "id": "say",
+    "name": "萨伊",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "菲律宾籍联合国秘书长，主持面壁计划并选中罗辑，连任两届，离任后发起人类纪念工程。"
+  },
+  {
+    "id": "scott",
+    "name": "尼尔·斯科特",
+    "aliases": [
+      "斯科特"
+    ],
+    "faction": "人类·青铜时代号",
+    "born": {
+      "era": "crisis"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "青铜时代号舰长，在审判中陈述了黑暗战役中的投票与攻击。"
+  },
+  {
+    "id": "sha-ruishan",
+    "name": "沙瑞山",
+    "aliases": [
+      "小沙"
+    ],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "叶文洁的学生，密云射电天文基地研究员，与汪淼一同目睹宇宙闪烁。"
+  },
+  {
+    "id": "shao-lin",
+    "name": "绍琳",
+    "aliases": [
+      "绍林"
+    ],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "物理学教授，叶哲泰之妻，曾上台揭发丈夫，后改嫁高干并青云直上。"
+  },
+  {
+    "id": "shen-yufei",
+    "name": "申玉菲",
+    "aliases": [
+      "女海明威"
+    ],
+    "faction": "地球三体组织",
+    "died": {
+      "era": "golden",
+      "year": 2007
+    },
+    "hibernations": [],
+    "summary": "日籍华裔物理学家，科学边界核心人物，暗中属于拯救派，被潘寒枪杀。"
+  },
+  {
+    "id": "shi-qiang",
+    "name": "史强",
+    "aliases": [
+      "大史",
+      "史队"
+    ],
+    "faction": "人类",
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 3
+        },
+        "to": {
+          "era": "crisis",
+          "year": 205
+        }
+      }
+    ],
+    "summary": "粗中有细的刑警，常伟思的老部下，识破三体组织的阴谋并想出古筝行动。",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "shi-xiaoming",
+    "name": "史晓明",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "approx": true
+        },
+        "to": {
+          "era": "crisis",
+          "year": 205,
+          "approx": true
+        }
+      }
+    ],
+    "summary": "史强之子，曾因诈骗逃亡基金入狱，危机19年出狱后冬眠，在新生活五村与父亲重逢。"
+  },
+  {
+    "id": "singer",
+    "name": "歌者",
+    "aliases": [],
+    "faction": "歌者文明（母世界）",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "高级文明种子上的清理员，爱吟古歌谣，凭直觉判断坐标诚意，随手向太阳系掷出二向箔。"
+  },
+  {
+    "id": "snyder",
+    "name": "赛巴斯蒂安·史耐德",
+    "aliases": [
+      "史耐德"
+    ],
+    "faction": "人类·青铜时代号",
+    "born": {
+      "era": "crisis"
+    },
+    "died": {
+      "era": "deterrence",
+      "year": 13
+    },
+    "hibernations": [],
+    "summary": "青铜时代号上校，说出“极权只需五分钟”，向蓝色空间号发出警告后被击毙。"
+  },
+  {
+    "id": "sophon",
+    "name": "智子",
+    "aliases": [
+      "智子一号",
+      "智子二号",
+      "智子机器人"
+    ],
+    "faction": "三体世界",
+    "hibernations": [],
+    "summary": "由质子改造而成的超级智能计算机，潜伏地球干扰加速器、制造神迹并实时监视人类。",
+    "born": {
+      "era": "golden"
+    },
+    "died": null
+  },
+  {
+    "id": "stanton",
+    "name": "斯坦顿",
+    "aliases": [],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "美国海军陆战队上校，资深特种作战专家，在巴拿马指挥古筝行动现场。"
+  },
+  {
+    "id": "tang-hongjing",
+    "name": "唐红静",
+    "aliases": [],
+    "faction": "人类",
+    "died": {
+      "era": "golden"
+    },
+    "hibernations": [],
+    "summary": "打死叶哲泰的四名附中女红卫兵之一，下乡后在黄河凌汛中为捞羊淹死。"
+  },
+  {
+    "id": "thomas-wade",
+    "name": "托马斯·维德",
+    "aliases": [
+      "维德"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": {
+      "era": "bunker",
+      "year": 11
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis"
+        },
+        "to": {
+          "era": "deterrence"
+        }
+      }
+    ],
+    "summary": "PIA局长，提出“只送大脑”，为竞选执剑人向程心开枪，刑满后接手星环公司研制光速飞船。"
+  },
+  {
+    "id": "trisolaris-leader",
+    "name": "三体世界元首",
+    "aliases": [
+      "元首"
+    ],
+    "faction": "三体世界",
+    "hibernations": [],
+    "summary": "三体世界最高统治者，决定舰队远征并推动智子工程。"
+  },
+  {
+    "id": "trisolaris-monitor",
+    "name": "1379号监听员",
+    "aliases": [
+      "监听员"
+    ],
+    "faction": "三体世界",
+    "hibernations": [],
+    "summary": "三体世界偏僻监听站的孤独值守者，向地球发出“不要回答”的警告，被元首赦免。",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "tyler",
+    "name": "弗里德里克·泰勒",
+    "aliases": [
+      "弗雷德里克·泰勒"
+    ],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 8
+    },
+    "hibernations": [],
+    "summary": "美国前国防部长，第一位面壁者，计划以球状闪电组建量子幽灵舰队，被破壁后自杀。"
+  },
+  {
+    "id": "vadim",
+    "name": "米哈伊尔·瓦季姆",
+    "aliases": [
+      "瓦季姆"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": {
+      "era": "crisis",
+      "year": 5
+    },
+    "hibernations": [],
+    "summary": "阶梯计划的PIA成员，自荐前往三体舰队，后坠河身亡，维德多年后承认是他所杀。"
+  },
+  {
+    "id": "vasily",
+    "name": "阿历克赛·瓦西里",
+    "aliases": [
+      "瓦西里"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": {
+      "era": "bunker",
+      "year": 66
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "broadcast",
+          "year": 8
+        },
+        "to": {
+          "era": "bunker",
+          "year": 9
+        }
+      }
+    ],
+    "summary": "预警观测员，发现曲率航迹的报告引发了第一次误报，事后被开除军籍并冬眠。"
+  },
+  {
+    "id": "wang-miao",
+    "name": "汪淼",
+    "aliases": [
+      "海人",
+      "哥白尼"
+    ],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "纳米材料科学家，被幽灵倒计时与宇宙闪烁卷入三体危机，深入《三体》游戏与地球三体组织。"
+  },
+  {
+    "id": "wei-cheng",
+    "name": "魏成",
+    "aliases": [],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "懒散的数学天才，申玉菲之夫，用进化算法研究三体问题。"
+  },
+  {
+    "id": "weiner",
+    "name": "威纳尔",
+    "aliases": [],
+    "faction": "人类",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "太阳系预警系统一号观测单元的天文学家，与瓦西里一起发现曲率驱动航迹。"
+  },
+  {
+    "id": "west",
+    "name": "韦斯特",
+    "aliases": [],
+    "faction": "人类·蓝色空间号",
+    "born": {
+      "era": "deterrence"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "心理医生，参加了“魔戒”探险队。"
+  },
+  {
+    "id": "wu-yue",
+    "name": "吴岳",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "approx": true
+    },
+    "hibernations": [],
+    "summary": "“唐”号航母舰长，太空军初创军官，被章北海揭发为失败主义者后退役，七十七岁孤独离世。"
+  },
+  {
+    "id": "xi-zi",
+    "name": "西子",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 205
+    },
+    "hibernations": [],
+    "summary": "“量子”号上的年轻女少校，称水滴像“圣母的眼泪”，随丁仪考察水滴时牺牲。"
+  },
+  {
+    "id": "xu-bingbing",
+    "name": "徐冰冰",
+    "aliases": [
+      "小徐"
+    ],
+    "faction": "人类",
+    "hibernations": [],
+    "summary": "信息安全部门的计算机专家，负责监视追踪《三体》游戏。"
+  },
+  {
+    "id": "yang-dong",
+    "name": "杨冬",
+    "aliases": [
+      "冬冬"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "golden",
+      "year": 1980
+    },
+    "died": {
+      "era": "golden",
+      "year": 2007
+    },
+    "hibernations": [],
+    "summary": "叶文洁与杨卫宁的遗腹女，天才理论物理学家，因物理学大厦崩塌而自杀。"
+  },
+  {
+    "id": "yang-jinwen",
+    "name": "杨晋文",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "张援朝的邻居、退休中学教师，活到九十二岁，骨灰被送出太阳系。"
+  },
+  {
+    "id": "yang-weining",
+    "name": "杨卫宁",
+    "aliases": [
+      "杨总"
+    ],
+    "faction": "人类",
+    "died": {
+      "era": "golden",
+      "year": 1979
+    },
+    "hibernations": [],
+    "summary": "叶哲泰的研究生，红岸基地总工程师，把叶文洁带进红岸并与她结婚，被她锯断绳索坠崖身亡。"
+  },
+  {
+    "id": "ye-wenjie",
+    "name": "叶文洁",
+    "aliases": [
+      "杨母",
+      "叶老师",
+      "统帅"
+    ],
+    "faction": "地球三体组织",
+    "born": {
+      "era": "golden",
+      "year": 1947
+    },
+    "died": {
+      "era": "golden",
+      "year": 2007
+    },
+    "hibernations": [],
+    "summary": "天体物理学家，在红岸基地借太阳放大电波向宇宙发声并回复三体世界，后成为地球三体组织最高统帅。"
+  },
+  {
+    "id": "ye-wenxue",
+    "name": "叶文雪",
+    "aliases": [],
+    "faction": "人类",
+    "born": {
+      "era": "golden",
+      "year": 1952
+    },
+    "died": {
+      "era": "golden",
+      "year": 1967
+    },
+    "hibernations": [],
+    "summary": "叶文洁之妹，激进红卫兵，揭发父亲，死于武斗。"
+  },
+  {
+    "id": "ye-zhetai",
+    "name": "叶哲泰",
+    "aliases": [],
+    "faction": "人类",
+    "died": {
+      "era": "golden",
+      "year": 1967
+    },
+    "hibernations": [],
+    "summary": "物理学教授，叶文洁之父，文革批斗会上坚持科学立场，被红卫兵活活打死。"
+  },
+  {
+    "id": "yun-tianming",
+    "name": "云天明",
+    "aliases": [
+      "天明"
+    ],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "程心的大学同学，身患绝症时送她一颗星星，大脑被阶梯计划送往三体舰队，后在拉格朗日点用三个童话传回情报。"
+  },
+  {
+    "id": "zhang-beihai",
+    "name": "章北海",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": {
+      "era": "crisis",
+      "year": 205
+    },
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 12,
+          "approx": true
+        },
+        "to": {
+          "era": "crisis",
+          "year": 205
+        }
+      }
+    ],
+    "summary": "海军政委出身的太空军军官，暗中坚信人类必败，暗杀工质派专家、劫持“自然选择”号，死于黑暗战役。"
+  },
+  {
+    "id": "zhang-xiang",
+    "name": "张翔",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "史强的下属，危机初年参与护送罗辑，后负责罗辑在地下掩体中的安保。"
+  },
+  {
+    "id": "zhang-yuanchao",
+    "name": "张援朝",
+    "aliases": [],
+    "faction": "人类",
+    "born": null,
+    "died": null,
+    "hibernations": [],
+    "summary": "北京退休化工厂工人，危机初年普通人生活的见证者，八十岁时病逝。"
+  },
+  {
+    "id": "zhuang-yan",
+    "name": "庄颜",
+    "aliases": [],
+    "faction": "人类",
+    "born": {
+      "era": "golden"
+    },
+    "died": null,
+    "hibernations": [
+      {
+        "from": {
+          "era": "crisis",
+          "year": 8
+        },
+        "to": {
+          "era": "crisis",
+          "year": 208,
+          "approx": true
+        }
+      }
+    ],
+    "summary": "中央美院国画系毕业生，被PDC按罗辑的想象找到，后成为他的妻子，危机8年带着孩子冬眠。"
+  },
+  {
+    "id": "zhuo-wen",
+    "name": "卓文",
+    "aliases": [],
+    "faction": "人类·蓝色空间号",
+    "born": {
+      "era": "crisis"
+    },
+    "died": null,
+    "hibernations": [],
+    "summary": "蓝色空间号军官，“魔戒”探险队成员。"
+  }
+]

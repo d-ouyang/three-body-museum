@@ -1,0 +1,1002 @@
+[
+  {
+    "a": "ye-zhetai",
+    "b": "ye-wenjie",
+    "type": "family",
+    "label": "父女",
+    "until": {
+      "node": "b1-ye-zhetai-struggle"
+    }
+  },
+  {
+    "a": "ye-zhetai",
+    "b": "ye-wenxue",
+    "type": "family",
+    "label": "父女",
+    "until": {
+      "node": "b1-ye-zhetai-struggle"
+    },
+    "note": "叶文雪写过大量揭发父亲的材料"
+  },
+  {
+    "a": "ye-zhetai",
+    "b": "shao-lin",
+    "type": "family",
+    "label": "夫妻",
+    "until": {
+      "node": "b1-ye-zhetai-struggle"
+    },
+    "note": "绍琳在批斗会上揭发丈夫"
+  },
+  {
+    "a": "shao-lin",
+    "b": "ye-wenjie",
+    "type": "family",
+    "label": "母女",
+    "note": "叶文洁探望后再未回去"
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "ye-wenxue",
+    "type": "family",
+    "label": "姐妹",
+    "until": {
+      "node": "b1-ye-wenxue-death"
+    }
+  },
+  {
+    "a": "ye-zhetai",
+    "b": "yang-weining",
+    "type": "mentor",
+    "label": "师生",
+    "note": "杨卫宁曾是叶哲泰的研究生，二人敬而远之"
+  },
+  {
+    "a": "ruan-wen",
+    "b": "ye-wenjie",
+    "type": "mentor",
+    "label": "师生、挚友",
+    "until": {
+      "node": "b1-ruan-wen-suicide"
+    }
+  },
+  {
+    "a": "tang-hongjing",
+    "b": "ye-zhetai",
+    "type": "rival",
+    "label": "加害者",
+    "until": {
+      "node": "b1-ye-zhetai-struggle"
+    }
+  },
+  {
+    "a": "bai-mulin",
+    "b": "ye-wenjie",
+    "type": "rival",
+    "label": "陷害者",
+    "since": {
+      "node": "b1-silent-spring"
+    },
+    "until": {
+      "node": "b1-bai-mulin-betrayal"
+    }
+  },
+  {
+    "a": "cheng-lihua",
+    "b": "ye-wenjie",
+    "type": "rival",
+    "label": "迫害者",
+    "since": {
+      "node": "b1-cheng-lihua"
+    },
+    "until": {
+      "node": "b1-cheng-lihua"
+    }
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "yang-weining",
+    "type": "love",
+    "label": "夫妻",
+    "since": {
+      "node": "b1-marriage"
+    },
+    "until": {
+      "node": "b1-cliff-murder"
+    },
+    "note": "叶文洁亲手锯断了丈夫所攀的绳索"
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "lei-zhicheng",
+    "type": "colleague",
+    "label": "上下级",
+    "since": {
+      "node": "b1-enter-red-coast"
+    },
+    "until": {
+      "node": "b1-cliff-murder"
+    },
+    "note": "雷志成长期占用叶文洁的研究成果"
+  },
+  {
+    "a": "yang-weining",
+    "b": "lei-zhicheng",
+    "type": "colleague",
+    "label": "红岸战友",
+    "since": {
+      "node": "b1-enter-red-coast"
+    },
+    "until": {
+      "node": "b1-cliff-murder"
+    }
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "yang-dong",
+    "type": "family",
+    "label": "母女",
+    "since": {
+      "node": "b1-qijiatun"
+    },
+    "until": {
+      "node": "b1-yang-dong-suicide"
+    }
+  },
+  {
+    "a": "yang-weining",
+    "b": "yang-dong",
+    "type": "family",
+    "label": "父女",
+    "note": "杨冬是遗腹子"
+  },
+  {
+    "a": "da-feng",
+    "b": "yang-dong",
+    "type": "other",
+    "label": "奶娘",
+    "since": {
+      "node": "b1-qijiatun"
+    }
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "evans",
+    "type": "ally",
+    "label": "同志",
+    "since": {
+      "node": "b1-evans-comrade"
+    },
+    "until": {
+      "node": "b1-eto-factions"
+    }
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "evans",
+    "type": "rival",
+    "label": "派系对立",
+    "since": {
+      "node": "b1-eto-factions"
+    },
+    "until": {
+      "node": "b1-guzheng"
+    },
+    "note": "伊文斯隐瞒了毁灭人类的真实目标"
+  },
+  {
+    "a": "evans",
+    "b": "pan-han",
+    "type": "ally",
+    "label": "降临派同党"
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "pan-han",
+    "type": "rival",
+    "label": "统帅与叛逆者",
+    "until": {
+      "node": "b1-eto-meeting"
+    }
+  },
+  {
+    "a": "shen-yufei",
+    "b": "pan-han",
+    "type": "rival",
+    "label": "拯救派与降临派",
+    "until": {
+      "node": "b1-shen-yufei-killed"
+    }
+  },
+  {
+    "a": "shen-yufei",
+    "b": "wei-cheng",
+    "type": "family",
+    "label": "夫妻",
+    "until": {
+      "node": "b1-shen-yufei-killed"
+    }
+  },
+  {
+    "a": "ding-yi",
+    "b": "yang-dong",
+    "type": "love",
+    "label": "恋人",
+    "until": {
+      "node": "b1-yang-dong-suicide"
+    }
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "sha-ruishan",
+    "type": "mentor",
+    "label": "师生"
+  },
+  {
+    "a": "wang-miao",
+    "b": "shi-qiang",
+    "type": "ally",
+    "label": "搭档",
+    "since": {
+      "node": "b1-shi-qiang-visit"
+    },
+    "note": "从互相厌恶到并肩作战"
+  },
+  {
+    "a": "shi-qiang",
+    "b": "chang-weisi",
+    "type": "colleague",
+    "label": "老连长与老部下"
+  },
+  {
+    "a": "wang-miao",
+    "b": "ding-yi",
+    "type": "ally",
+    "label": "朋友",
+    "since": {
+      "node": "b1-billiards"
+    }
+  },
+  {
+    "a": "wang-miao",
+    "b": "ye-wenjie",
+    "type": "other",
+    "label": "忘年交，后为敌",
+    "since": {
+      "node": "b1-visit-ye-wenjie"
+    },
+    "until": {
+      "node": "b1-eto-meeting"
+    }
+  },
+  {
+    "a": "wang-miao",
+    "b": "shen-yufei",
+    "type": "other",
+    "label": "学术之交",
+    "until": {
+      "node": "b1-shen-yufei-killed"
+    }
+  },
+  {
+    "a": "shi-qiang",
+    "b": "stanton",
+    "type": "colleague",
+    "label": "从互相轻视到惺惺相惜",
+    "since": {
+      "node": "b1-guzheng-plan"
+    }
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "trisolaris-monitor",
+    "type": "other",
+    "label": "跨越四光年的通讯者",
+    "since": {
+      "node": "b1-dont-answer"
+    }
+  },
+  {
+    "a": "trisolaris-monitor",
+    "b": "trisolaris-leader",
+    "type": "rival",
+    "label": "罪犯与元首",
+    "since": {
+      "node": "b1-princeps-monitor"
+    }
+  },
+  {
+    "a": "ye-wenjie",
+    "b": "luo-ji",
+    "type": "mentor",
+    "label": "宇宙社会学的启蒙者",
+    "since": {
+      "node": "b2-cosmic-sociology"
+    },
+    "note": "叶文洁仅在墓前与罗辑交谈一次，但这段话决定了罗辑与人类的命运"
+  },
+  {
+    "a": "luo-ji",
+    "b": "yang-dong",
+    "type": "other",
+    "label": "高中同学",
+    "since": {
+      "node": "b2-cosmic-sociology"
+    }
+  },
+  {
+    "a": "luo-ji",
+    "b": "bai-rong",
+    "type": "love",
+    "label": "大学时代的恋人",
+    "since": {
+      "node": "b2-dream-lover"
+    },
+    "until": {
+      "node": "b2-dream-lover"
+    }
+  },
+  {
+    "a": "luo-ji",
+    "b": "zhuang-yan",
+    "type": "love",
+    "label": "夫妻",
+    "since": {
+      "node": "b2-zhuang-yan-arrives"
+    },
+    "note": "危机8年庄颜携女冬眠，威慑建立后团聚"
+  },
+  {
+    "a": "luo-ji",
+    "b": "shi-qiang",
+    "type": "ally",
+    "label": "保护者与挚友",
+    "since": {
+      "node": "b2-shi-qiang-meets-luo-ji"
+    },
+    "note": "跨越两个世纪多次救罗辑性命"
+  },
+  {
+    "a": "shi-qiang",
+    "b": "shi-xiaoming",
+    "type": "family",
+    "label": "父子",
+    "since": {
+      "node": "b2-shi-xiaoming-prison"
+    }
+  },
+  {
+    "a": "say",
+    "b": "luo-ji",
+    "type": "other",
+    "label": "面壁者的选定者",
+    "since": {
+      "node": "b2-wallfacers-named"
+    }
+  },
+  {
+    "a": "kent",
+    "b": "luo-ji",
+    "type": "colleague",
+    "label": "PDC联络员",
+    "since": {
+      "node": "b2-wallfacers-named"
+    },
+    "until": {
+      "node": "b2-luo-ji-hibernates"
+    }
+  },
+  {
+    "a": "garanin",
+    "b": "luo-ji",
+    "type": "colleague",
+    "label": "PDC轮值主席与面壁者",
+    "since": {
+      "node": "b2-dream-place"
+    }
+  },
+  {
+    "a": "luo-ji",
+    "b": "tyler",
+    "type": "colleague",
+    "label": "面壁者同僚",
+    "since": {
+      "node": "b2-wallfacers-named"
+    },
+    "until": {
+      "node": "b2-taylor-suicide"
+    }
+  },
+  {
+    "a": "luo-ji",
+    "b": "hines",
+    "type": "colleague",
+    "label": "面壁者同僚",
+    "since": {
+      "node": "b2-wallfacers-named"
+    },
+    "until": {
+      "node": "b2-wallfacer-restored"
+    }
+  },
+  {
+    "a": "tyler",
+    "b": "rey-diaz",
+    "type": "rival",
+    "label": "面壁者间的互相敌视",
+    "since": {
+      "node": "b2-wallfacers-named"
+    },
+    "until": {
+      "node": "b2-taylor-suicide"
+    }
+  },
+  {
+    "a": "hines",
+    "b": "keiko-yamasuki",
+    "type": "love",
+    "label": "夫妻",
+    "since": {
+      "node": "b2-wallfacers-named"
+    },
+    "until": {
+      "node": "b2-fleet-sets-out"
+    }
+  },
+  {
+    "a": "keiko-yamasuki",
+    "b": "hines",
+    "type": "rival",
+    "label": "破壁人与面壁者",
+    "since": {
+      "node": "b2-keiko-realizes"
+    },
+    "until": {
+      "node": "b2-hines-exposed"
+    },
+    "note": "惠子在冬眠时识破希恩斯，205年当众揭发"
+  },
+  {
+    "a": "pobiren-erhao",
+    "b": "rey-diaz",
+    "type": "rival",
+    "label": "破壁人与面壁者",
+    "since": {
+      "node": "b2-wallbreakers-appointed"
+    },
+    "until": {
+      "node": "b2-rey-diaz-broken"
+    }
+  },
+  {
+    "a": "pobiren-erhao",
+    "b": "luo-ji",
+    "type": "rival",
+    "label": "奉命谋杀的目标",
+    "since": {
+      "node": "b2-pobiren-lord-order"
+    }
+  },
+  {
+    "a": "zhang-beihai",
+    "b": "wu-yue",
+    "type": "colleague",
+    "label": "“唐”号政委与舰长",
+    "since": {
+      "node": "b2-tang-carrier-recall"
+    },
+    "until": {
+      "node": "b2-defeatism-report"
+    },
+    "note": "章北海揭发吴岳的失败主义后两人分道扬镳"
+  },
+  {
+    "a": "chang-weisi",
+    "b": "zhang-beihai",
+    "type": "mentor",
+    "label": "太空军司令员与爱将",
+    "since": {
+      "node": "b2-space-force-founded"
+    },
+    "until": {
+      "node": "b2-reinforce-future-depart"
+    }
+  },
+  {
+    "a": "chang-weisi",
+    "b": "wu-yue",
+    "type": "colleague",
+    "label": "太空军上下级",
+    "since": {
+      "node": "b2-space-force-founded"
+    },
+    "until": {
+      "node": "b2-defeatism-report"
+    }
+  },
+  {
+    "a": "zhang-beihai",
+    "b": "ding-yi",
+    "type": "other",
+    "label": "推进路线的讨论者",
+    "since": {
+      "node": "b2-high-frontier"
+    },
+    "until": {
+      "node": "b2-fusion-debate"
+    }
+  },
+  {
+    "a": "zhang-beihai",
+    "b": "dongfang-yanxu",
+    "type": "colleague",
+    "label": "执行舰长与舰长",
+    "since": {
+      "node": "b2-natural-selection-command"
+    },
+    "until": {
+      "node": "b2-dark-battle"
+    },
+    "note": "东方延绪称章北海为“前辈”"
+  },
+  {
+    "a": "dongfang-yanxu",
+    "b": "akira-inoue",
+    "type": "colleague",
+    "label": "舰长与副舰长",
+    "since": {
+      "node": "b2-forward-four"
+    },
+    "until": {
+      "node": "b2-dark-battle"
+    }
+  },
+  {
+    "a": "dongfang-yanxu",
+    "b": "levine",
+    "type": "colleague",
+    "label": "舰长与副舰长",
+    "since": {
+      "node": "b2-forward-four"
+    },
+    "until": {
+      "node": "b2-dark-battle"
+    }
+  },
+  {
+    "a": "fitzroy",
+    "b": "ringier",
+    "type": "colleague",
+    "label": "哈勃二号的军方与科学搭档",
+    "since": {
+      "node": "b2-hubble-sees-fleet"
+    }
+  },
+  {
+    "a": "ringier",
+    "b": "luo-ji",
+    "type": "colleague",
+    "label": "咒语坐标的制作者",
+    "since": {
+      "node": "b2-bunker-coordinates"
+    }
+  },
+  {
+    "a": "zhang-xiang",
+    "b": "shi-qiang",
+    "type": "colleague",
+    "label": "上下级",
+    "since": {
+      "node": "b2-shi-qiang-leukemia"
+    }
+  },
+  {
+    "a": "ding-yi",
+    "b": "xi-zi",
+    "type": "colleague",
+    "label": "水滴考察队队友",
+    "since": {
+      "node": "b2-ding-yi-droplet"
+    },
+    "until": {
+      "node": "b2-doomsday-battle"
+    }
+  },
+  {
+    "a": "zhang-yuanchao",
+    "b": "yang-jinwen",
+    "type": "other",
+    "label": "老邻居",
+    "since": {
+      "node": "b2-zhang-yuanchao-retires"
+    }
+  },
+  {
+    "a": "zhang-yuanchao",
+    "b": "miao-fuquan",
+    "type": "other",
+    "label": "老邻居",
+    "since": {
+      "node": "b2-zhang-yuanchao-retires"
+    }
+  },
+  {
+    "a": "hines",
+    "b": "wu-yue",
+    "type": "other",
+    "label": "拒绝为他打上信仰钢印",
+    "since": {
+      "node": "b2-belief-center"
+    },
+    "until": {
+      "node": "b2-belief-center"
+    }
+  },
+  {
+    "a": "luo-ji",
+    "b": "trisolaris-monitor",
+    "type": "other",
+    "label": "威慑后探讨爱的对话者",
+    "since": {
+      "node": "b2-epilogue-monitor"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "yun-tianming",
+    "type": "love",
+    "label": "云天明暗恋并赠星，三百年后在拉格朗日点相约",
+    "since": {
+      "node": "b3a-star-gift"
+    },
+    "note": "程心在手术那天才得知星星是他送的"
+  },
+  {
+    "a": "cheng-xin",
+    "b": "thomas-wade",
+    "type": "colleague",
+    "label": "PIA上下级",
+    "since": {
+      "node": "b3a-pia-meets-wade"
+    },
+    "until": {
+      "node": "b3a-first-hibernation"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "thomas-wade",
+    "type": "rival",
+    "label": "执剑人竞争对手，维德向她开枪",
+    "since": {
+      "node": "b3a-wade-shoots"
+    },
+    "until": {
+      "node": "b3a-halo-to-wade"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "thomas-wade",
+    "type": "ally",
+    "label": "托付星环公司与光速飞船事业",
+    "since": {
+      "node": "b3a-halo-to-wade"
+    },
+    "note": "以危及人类生命时须唤醒程心为条件"
+  },
+  {
+    "a": "cheng-xin",
+    "b": "aa",
+    "type": "ally",
+    "label": "挚友，AA任星环公司CEO",
+    "since": {
+      "node": "b3a-cheng-xin-revived"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "fraiss",
+    "type": "mentor",
+    "label": "澳大利亚的收留者与开导者",
+    "since": {
+      "node": "b3a-fraisse-house"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "luo-ji",
+    "type": "other",
+    "label": "前后两任执剑人",
+    "since": {
+      "node": "b3a-sword-handover"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "sophon",
+    "type": "rival",
+    "label": "茶友般的敌人",
+    "since": {
+      "node": "b3a-sophon-tea"
+    },
+    "until": {
+      "node": "b3a-recite-five-times"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "bi-yunfeng",
+    "type": "colleague",
+    "label": "执剑人候选人，后同在IDC",
+    "since": {
+      "node": "b3a-six-candidates"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "cao-bin",
+    "type": "colleague",
+    "label": "执剑人候选人，后同在IDC",
+    "since": {
+      "node": "b3a-six-candidates"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "vadim",
+    "type": "colleague",
+    "label": "阶梯计划同事",
+    "since": {
+      "node": "b3a-cape-launch"
+    },
+    "until": {
+      "node": "b3a-vadim-dies"
+    }
+  },
+  {
+    "a": "thomas-wade",
+    "b": "vadim",
+    "type": "other",
+    "label": "维德暗中除掉了瓦季姆",
+    "until": {
+      "node": "b3a-vadim-dies"
+    }
+  },
+  {
+    "a": "yun-tianming",
+    "b": "hu-wen",
+    "type": "ally",
+    "label": "大学同学",
+    "since": {
+      "node": "b3a-hu-wen-money"
+    }
+  },
+  {
+    "a": "luo-ji",
+    "b": "zhuang-yan",
+    "type": "family",
+    "label": "夫妻",
+    "until": {
+      "node": "b3a-zhuang-yan-leaves"
+    }
+  },
+  {
+    "a": "dioenna",
+    "b": "constantine-xi",
+    "type": "other",
+    "label": "魔法师与委托她的皇帝",
+    "since": {
+      "node": "b3a-dioenna-summoned"
+    },
+    "until": {
+      "node": "b3a-dioenna-death"
+    }
+  },
+  {
+    "a": "fazaran",
+    "b": "dioenna",
+    "type": "other",
+    "label": "引荐者，最终下令杀死她",
+    "since": {
+      "node": "b3a-dioenna-summoned"
+    },
+    "until": {
+      "node": "b3a-dioenna-death"
+    }
+  },
+  {
+    "a": "scott",
+    "b": "snyder",
+    "type": "colleague",
+    "label": "青铜时代号同舰受审",
+    "since": {
+      "node": "b3a-bronze-arrested"
+    }
+  },
+  {
+    "a": "scott",
+    "b": "lowinski",
+    "type": "colleague",
+    "label": "青铜时代号舰长与副舰长",
+    "since": {
+      "node": "b3a-bronze-arrested"
+    }
+  },
+  {
+    "a": "chu-yan",
+    "b": "guan-yifan",
+    "type": "ally",
+    "label": "两舰合流后的同伴",
+    "since": {
+      "node": "b3a-gravity-seized"
+    }
+  },
+  {
+    "a": "guan-yifan",
+    "b": "zhuo-wen",
+    "type": "colleague",
+    "label": "魔戒探险队",
+    "since": {
+      "node": "b3a-magic-ring-found"
+    }
+  },
+  {
+    "a": "guan-yifan",
+    "b": "west",
+    "type": "colleague",
+    "label": "魔戒探险队",
+    "since": {
+      "node": "b3a-magic-ring-found"
+    }
+  },
+  {
+    "a": "hunter",
+    "b": "akihara-reiko",
+    "type": "love",
+    "label": "亨特的暗恋",
+    "until": {
+      "node": "b3a-gravity-seized"
+    }
+  },
+  {
+    "a": "weiner",
+    "b": "vasily",
+    "type": "colleague",
+    "label": "观测站搭档",
+    "since": {
+      "node": "b3a-curvature-trails-found"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "guan-yifan",
+    "type": "love",
+    "label": "相爱相伴",
+    "since": {
+      "node": "b3b-meet-guan-yifan"
+    },
+    "note": "在黑域与647号宇宙中结为宇宙中仅有的一对。"
+  },
+  {
+    "a": "cheng-xin",
+    "b": "luo-ji",
+    "type": "colleague",
+    "label": "前后两任执剑人",
+    "since": {
+      "node": "b3b-meet-luo-ji"
+    },
+    "until": {
+      "node": "b3b-luo-ji-into-painting"
+    }
+  },
+  {
+    "a": "aa",
+    "b": "yun-tianming",
+    "type": "love",
+    "label": "在蓝星共度一生",
+    "since": {
+      "node": "b3b-yun-tianming-arrives"
+    },
+    "until": {
+      "node": "b3b-words-in-stone"
+    },
+    "note": "据岩刻“我们度过了幸福的一生”推断。"
+  },
+  {
+    "a": "aa",
+    "b": "guan-yifan",
+    "type": "other",
+    "label": "艾AA心生爱慕",
+    "since": {
+      "node": "b3b-hunter-light-tomb"
+    },
+    "until": {
+      "node": "b3b-death-line-rupture"
+    }
+  },
+  {
+    "a": "thomas-wade",
+    "b": "bi-yunfeng",
+    "type": "ally",
+    "label": "光速飞船事业的同道",
+    "since": {
+      "node": "b3b-sun-ring-accelerator"
+    },
+    "until": {
+      "node": "b3b-ring-city-surrender"
+    }
+  },
+  {
+    "a": "bai-ice",
+    "b": "ding-yi",
+    "type": "mentor",
+    "label": "师生",
+    "since": {
+      "node": "b3b-bai-ice-wakes"
+    },
+    "until": {
+      "node": "b3b-ding-yi-memory"
+    }
+  },
+  {
+    "a": "bai-ice",
+    "b": "vasily",
+    "type": "colleague",
+    "label": "启示号探测分队搭档",
+    "since": {
+      "node": "b3b-alien-ship-expedition"
+    },
+    "until": {
+      "node": "b3b-escape-velocity-light"
+    }
+  },
+  {
+    "a": "singer",
+    "b": "bai-ice",
+    "type": "other",
+    "label": "二向箔的投掷者与首位接触者",
+    "since": {
+      "node": "b3b-singer-throws-foil"
+    },
+    "until": {
+      "node": "b3b-escape-velocity-light"
+    }
+  },
+  {
+    "a": "singer",
+    "b": "cheng-xin",
+    "type": "other",
+    "label": "太阳系的清理者与幸存者",
+    "since": {
+      "node": "b3b-singer-throws-foil"
+    },
+    "until": {
+      "node": "b3b-to-our-star"
+    }
+  },
+  {
+    "a": "cheng-xin",
+    "b": "sophon",
+    "type": "other",
+    "label": "故人重逢、宇宙管理者",
+    "since": {
+      "node": "b3b-sophon-administrator"
+    },
+    "until": {
+      "node": "b3b-ecosphere"
+    }
+  },
+  {
+    "a": "guan-yifan",
+    "b": "sophon",
+    "type": "ally",
+    "label": "647号宇宙中的同伴",
+    "since": {
+      "node": "b3b-sophon-administrator"
+    },
+    "until": {
+      "node": "b3b-ecosphere"
+    }
+  }
+]

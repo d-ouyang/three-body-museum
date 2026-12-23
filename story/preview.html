@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>三体时间线数据预览 · 三体博物馆</title>
+<style>
+  :root {
+    --bg: #050b16;
+    --panel: rgba(13, 24, 44, .78);
+    --line: rgba(127, 211, 255, .18);
+    --glow: #7fd3ff;
+    --warm: #ffc46b;
+    --text: #e8f2ff;
+    --muted: #93acc7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--text);
+    background: radial-gradient(circle at 20% 0%, #0e1d38 0%, var(--bg) 60%);
+    font: 14px/1.65 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 10;
+    backdrop-filter: blur(14px); background: rgba(5, 11, 22, .82);
+    border-bottom: 1px solid var(--line); padding: 14px 24px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px;
+  }
+  header h1 { margin: 0; font-size: 18px; letter-spacing: .08em; }
+  header a.back { color: var(--glow); text-decoration: none; font-size: 13px; }
+  .stats { color: var(--muted); font-size: 13px; margin-left: auto; }
+  .tabs { display: flex; gap: 8px; }
+  .tabs button, .chip {
+    background: rgba(127, 211, 255, .08); color: var(--text);
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 5px 13px; font-size: 13px; cursor: pointer;
+  }
+  .tabs button.active, .chip.active {
+    background: rgba(127, 211, 255, .24); border-color: var(--glow); color: #fff;
+  }
+  main { max-width: 1120px; margin: 0 auto; padding: 20px 24px 64px; }
+  .filters {
+    display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px;
+    padding: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  }
+  .filters select, .filters input {
+    background: #081224; color: var(--text); border: 1px solid var(--line);
+    border-radius: 8px; padding: 6px 10px; font-size: 13px;
+  }
+  .filters input { flex: 1; min-width: 200px; }
+  .empty {
+    text-align: center; padding: 64px 20px; color: var(--muted);
+    background: var(--panel); border: 1px dashed var(--line); border-radius: 14px;
+  }
+  .timeline { position: relative; padding-left: 24px; border-left: 2px solid var(--line); }
+  .era-head {
+    margin: 28px 0 14px -33px; display: flex; align-items: center; gap: 10px;
+  }
+  .era-head::before {
+    content: ""; width: 16px; height: 16px; border-radius: 50%;
+    background: var(--bg); border: 2px solid var(--glow); box-shadow: 0 0 10px var(--glow);
+  }
+  .era-head h2 { margin: 0; font-size: 16px; color: var(--glow); letter-spacing: .12em; }
+  .card {
+    position: relative; margin-bottom: 14px; padding: 16px 18px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  }
+  .card.w3 { border-color: rgba(255, 196, 107, .45); }
+  .card::before {
+    content: ""; position: absolute; left: -31px; top: 22px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--glow);
+  }
+  .card.w3::before { background: var(--warm); box-shadow: 0 0 10px var(--warm); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+  .time { color: var(--glow); font-weight: 600; }
+  .badge {
+    padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line);
+    background: rgba(127, 211, 255, .08); color: var(--text); font-size: 11px;
+  }
+  .badge.warm { border-color: rgba(255, 196, 107, .5); color: var(--warm); }
+  .badge.exhibit {
+    border-color: var(--glow); background: rgba(127, 211, 255, .18);
+    color: #fff; text-decoration: none;
+  }
+  .card h3 { margin: 6px 0 8px; font-size: 16px; }
+  .summary { margin: 0 0 10px; color: #d6e6f7; }
+  blockquote {
+    margin: 6px 0; padding: 6px 12px; border-left: 2px solid var(--warm);
+    background: rgba(255, 196, 107, .06); color: #f6e7c8; font-size: 13px;
+  }
+  .foot {
+    margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px 10px;
+    font-size: 12px; color: var(--muted);
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .char-card {
+    padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  }
+  .char-card h3 { margin: 0 0 4px; font-size: 15px; }
+  .rel-list { display: flex; flex-direction: column; gap: 10px; }
+  .rel-row {
+    padding: 12px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center;
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="../index.html">← 返回大厅</a>
+  <h1>三体时间线数据预览</h1>
+  <div class="tabs">
+    <button class="active" data-tab="timeline">时间线</button>
+    <button data-tab="characters">人物与冬眠</button>
+    <button data-tab="relations">人物关系</button>
+  </div>
+  <div class="stats" id="stats">加载中…</div>
+</header>
+
+<main>
+  <div id="view-timeline">
+    <div class="filters">
+      <select id="f-era"><option value="">全部纪元</option></select>
+      <select id="f-line"><option value="">全部叙事线</option></select>
+      <select id="f-weight">
+        <option value="0">全部分量</option>
+        <option value="3">仅名场面 (weight=3)</option>
+        <option value="2">重要及以上 (weight≥2)</option>
+      </select>
+      <select id="f-form">
+        <option value="">全部形态</option>
+        <option value="3d">仅 3D</option>
+        <option value="wallpaper">仅壁纸</option>
+        <option value="both">3D + 壁纸</option>
+      </select>
+      <input id="f-q" type="search" placeholder="搜索标题、概述、原句、人物…" />
+    </div>
+    <div id="timeline-root"></div>
+  </div>
+  <div id="view-characters" hidden></div>
+  <div id="view-relations" hidden></div>
+</main>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+const BOOK_NAMES = { 1: '《三体》', 2: '《黑暗森林》', 3: '《死神永生》' };
+const FORM_NAMES = { '3d': '3D', wallpaper: '壁纸', both: '3D + 壁纸' };
+const EXHIBIT_NAMES = {
+  'red-coast': '红岸基地', 'judgment-day': '审判日号', droplet: '水滴探测器',
+  'natural-selection': '自然选择号', gravity: '万有引力号', 'blue-space': '蓝色空间号', halo: '星环号'
+};
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+let timeline, characters, relations, charMap, eraMap, lineMap;
+
+async function load() {
+  try {
+    const [t, c, r] = await Promise.all([
+      fetch('./data/timeline.json').then(res => { if (!res.ok) throw new Error('missing'); return res.json(); }),
+      fetch('./data/characters.json').then(res => res.json()),
+      fetch('./data/relations.json').then(res => res.json())
+    ]);
+    timeline = t; characters = c; relations = r;
+  } catch {
+    $('stats').textContent = '等待数据生成';
+    $('timeline-root').innerHTML = '<div class="empty"><h3>剧情数据尚未合并</h3><p>4 个子 agent 正在分头精读《三体》全集，整理完合并后会生成 <code>story/data/timeline.json</code>，届时刷新本页即可查看。</p></div>';
+    return;
+  }
+  charMap = Object.fromEntries(characters.map(c => [c.id, c]));
+  eraMap = Object.fromEntries(timeline.eras.map(e => [e.id, e.name]));
+  lineMap = Object.fromEntries(timeline.storylines.map(s => [s.id, s.name]));
+
+  for (const e of timeline.eras) $('f-era').insertAdjacentHTML('beforeend', `<option value="${e.id}">${esc(e.name)}</option>`);
+  for (const s of timeline.storylines) $('f-line').insertAdjacentHTML('beforeend', `<option value="${s.id}">${esc(s.name)}</option>`);
+
+  $('stats').textContent = `${timeline.nodes.length} 个节点 · ${characters.length} 位人物 · ${relations.length} 条关系`;
+  renderTimeline();
+  renderCharacters();
+  renderRelations();
+}
+
+function renderTimeline() {
+  const era = $('f-era').value;
+  const line = $('f-line').value;
+  const weight = Number($('f-weight').value);
+  const form = $('f-form').value;
+  const q = $('f-q').value.trim().toLowerCase();
+
+  const list = timeline.nodes.filter(n => {
+    if (era && n.era !== era) return false;
+    if (line && !(n.storylines || []).includes(line)) return false;
+    if (weight && n.weight < weight) return false;
+    if (form && n.form !== form) return false;
+    if (q) {
+      const hay = [n.title, n.summary, n.time?.label, ...(n.quotes || []).map(x => x.text),
+        ...(n.characters || []).map(id => charMap[id]?.name || id)].join(' ').toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (!list.length) {
+    $('timeline-root').innerHTML = '<div class="empty">没有匹配的节点</div>';
+    return;
+  }
+  let html = '<div class="timeline">', lastEra = null;
+  for (const n of list) {
+    if (n.era !== lastEra) {
+      lastEra = n.era;
+      html += `<div class="era-head"><h2>${esc(eraMap[n.era] || n.era)}</h2></div>`;
+    }
+    const quotes = (n.quotes || []).map(q => `<blockquote>“${esc(q.text)}” <span style="opacity:.6">（第 ${q.line} 行）</span></blockquote>`).join('');
+    const exhibits = (n.exhibits || []).map(e => `<a class="badge exhibit" href="../exhibits/${esc(e)}/index.html">3D 展品：${esc(EXHIBIT_NAMES[e] || e)} →</a>`).join('');
+    const people = (n.characters || []).map(id => `<span class="badge">${esc(charMap[id]?.name || id)}</span>`).join('');
+    const lines = (n.storylines || []).map(id => `#${esc(lineMap[id] || id)}`).join(' ');
+    const src = n.source ? `${BOOK_NAMES[n.source.book] || ''} ${esc(n.source.chapter)}（第 ${n.source.lines?.[0]}–${n.source.lines?.[1]} 行）` : '';
+    html += `<article class="card w${n.weight}">
+      <div class="meta">
+        <span class="time">${esc(n.time?.label)}</span>
+        <span class="badge ${n.weight === 3 ? 'warm' : ''}">${'★'.repeat(n.weight)}</span>
+        <span class="badge">${esc(FORM_NAMES[n.form] || n.form)}</span>
+        ${n.appendix ? '<span class="badge">附录</span>' : ''}
+        ${exhibits}
+      </div>
+      <h3>${esc(n.title)}</h3>
+      <p class="summary">${esc(n.summary)}</p>
+      ${quotes}
+      <div class="foot">${people}<span>${lines}</span><span style="margin-left:auto">${src}</span></div>
+    </article>`;
+  }
+  html += '</div>';
+  $('timeline-root').innerHTML = html;
+}
+
+function renderCharacters() {
+  const html = '<div class="grid">' + characters.map(c => {
+    const hib = (c.hibernations || []).map(h => `${eraMap[h.from?.era] || h.from?.era} ${h.from?.year ?? ''} → ${eraMap[h.to?.era] || h.to?.era} ${h.to?.year ?? ''}`).join('；');
+    return `<div class="char-card">
+      <h3>${esc(c.name)} <span style="font-size:12px;color:var(--muted)">${esc(c.faction || '')}</span></h3>
+      <p style="margin:6px 0;color:#d6e6f7">${esc(c.summary || '')}</p>
+      ${hib ? `<div style="font-size:12px;color:var(--glow)">冬眠：${esc(hib)}</div>` : ''}
+    </div>`;
+  }).join('') + '</div>';
+  $('view-characters').innerHTML = html;
+}
+
+function renderRelations() {
+  const html = '<div class="rel-list">' + relations.map(r => `<div class="rel-row">
+    <strong>${esc(charMap[r.a]?.name || r.a)}</strong>
+    <span class="badge warm">${esc(r.label)}</span>
+    <strong>${esc(charMap[r.b]?.name || r.b)}</strong>
+    <span style="color:var(--muted);font-size:12px">${esc(r.note || '')}</span>
+  </div>`).join('') + '</div>';
+  $('view-relations').innerHTML = html;
+}
+
+document.querySelectorAll('.tabs button').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('active', b === btn));
+  const tab = btn.dataset.tab;
+  $('view-timeline').hidden = tab !== 'timeline';
+  $('view-characters').hidden = tab !== 'characters';
+  $('view-relations').hidden = tab !== 'relations';
+});
+for (const id of ['f-era', 'f-line', 'f-weight', 'f-form', 'f-q']) $(id).addEventListener('input', renderTimeline);
+load();
+</script>
+</body>
+</html>

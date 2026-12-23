@@ -4,7 +4,8 @@
   "private": true,
   "workspaces": [
     "shared",
-    "exhibits/*"
+    "exhibits/*",
+    "story"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",

@@ -1,0 +1,3485 @@
+{
+  "nodes": [
+    {
+      "id": "b3b-curvature-plan-announced",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元5年",
+        "year": 5,
+        "approx": false
+      },
+      "seq": 5,
+      "title": "星环集团公开曲率飞船计划",
+      "summary": "维德执掌星环集团后，借掩体工程使公司扩张十倍，利润大半投入光速飞船的基础研究，并建起星环城与环日加速器。掩体纪元5年，星环集团公开宣布研制曲率驱动飞船，舆论哗然。联邦政府视之为违宪，此后双方摩擦不断，最终演变为接管与独立之争。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "bunker"
+      ],
+      "characters": [
+        "thomas-wade"
+      ],
+      "places": [
+        "星环城"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23459,
+          23466
+        ]
+      },
+      "quotes": [],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-cheng-xin-wakes",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年5月9日14时17分",
+        "year": 11,
+        "approx": false
+      },
+      "seq": 10,
+      "title": "程心在亚洲一号苏醒",
+      "summary": "冬眠六十二年后，程心作为37813号苏醒者在亚洲一号冬眠中心醒来。这里没有铺天盖地的信息窗口，墙壁是朴素的金属，床要人推，走廊里又能见到男人和忙碌的人群，仿佛回到了公元世纪。第二天，老了许多的曹彬受维德之托来接她，先带她看看这个新世界。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cheng-xin",
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin"
+      ],
+      "places": [
+        "亚洲一号冬眠中心"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，掩体世界",
+        "lines": [
+          23054,
+          23109
+        ]
+      },
+      "quotes": [],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-asia-one",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 20,
+      "title": "天空中的大地：亚洲一号",
+      "summary": "云层散开，程心看到的天空竟是另一片城市——她身处木星背面一座长四十五千米、直径八千米的圆筒形太空城。三个人造太阳悬在中轴线上，公交车里飘着菜价和家常话，城市推进器不时进行位置维持。从中轴的出入口俯瞰环绕自己的灯海，她在八亿千米外找到了回家的感觉。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "bunker",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin"
+      ],
+      "places": [
+        "亚洲一号太空城",
+        "木星背面"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "亚洲一号圆筒太空城",
+        "人造核聚变太阳"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，掩体世界",
+        "lines": [
+          23110,
+          23189
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这是亚洲一号太空城，在木星的背面。",
+          "line": 23123
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-bunker-cities",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 30,
+      "title": "木星城市群落与木卫二掠过",
+      "summary": "在亚洲一号顶端的太空港，程心看到二十六座太空城像避开激流的鱼群藏在木星阴影里。木卫二以每秒十几千米的相对速度从一百五十千米外擦过，引力扯动空气与城市骨架。随后她游览了球形的北美一号与它的赤道环海，以及别墅林立、最富裕的欧洲四号。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin"
+      ],
+      "places": [
+        "木星城市群落",
+        "北美一号",
+        "欧洲四号",
+        "木卫二"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "北美一号球形太空城",
+        "欧洲四号椭球太空城"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，掩体世界",
+        "lines": [
+          23190,
+          23261
+        ]
+      },
+      "quotes": [
+        {
+          "text": "程心感到，太空城群落像是河水中一队静静地悬浮在岩石后面避开激流的鱼群。",
+          "line": 23209
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-pacific-one",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 40,
+      "title": "永夜失重之城太平洋一号",
+      "summary": "最早建成又被废弃的太平洋一号不自转、没有太阳，成为失业者、流浪者和潦倒艺术家的永夜之城。建筑与货物都在失重中飘浮，人们像长臂猿般蹬着房屋穿行，球壁上满是狂野涂鸦。程心在飘浮的集市里买下一盒据说是古代哈瓦那的雪茄，它后来成了她与维德诀别的礼物。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin"
+      ],
+      "places": [
+        "太平洋一号"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "太平洋一号失重城市",
+        "哈瓦那雪茄木盒"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，掩体世界",
+        "lines": [
+          23262,
+          23289
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这是贫穷和流浪的城市，却也拥有色彩万千的生活，像一幅失重状态下的《清明上河图》。",
+          "line": 23287
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-bunker-federation",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 50,
+      "title": "九亿人的掩体世界",
+      "summary": "四颗巨行星背面共有六十四座大型太空城和众多中小城市，九亿人几乎就是现存人类的全部。每座城市地位相当于一个国家，组成太阳系联邦，城邦时代在太阳系边缘重现；地球只剩不到五百万人，正被森林和草原重新占领。望着巨大木星旁渺小的城市灯火，程心想起一首民国小诗。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin"
+      ],
+      "places": [
+        "木星城市群落",
+        "海王星城市群落",
+        "土星城市群落"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，掩体世界",
+        "lines": [
+          23290,
+          23329
+        ]
+      },
+      "quotes": [
+        {
+          "text": "人类很有趣地点了他们的小灯：",
+          "line": 23322
+        },
+        {
+          "text": "希望找着他们所要的。",
+          "line": 23326
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-light-speed-two",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 60,
+      "title": "鬼城光速二号与高Way",
+      "summary": "前往星环城途中，程心探访了废弃的科学城光速二号。它是为研究降低光速而围绕一个微型黑洞建造的空城，黑洞由木卫十三被吸尽而成，幽幽眨着蓝光。曹彬讲起孤僻的物理学家高Way：他飘进防护网坠向黑洞，在外界看来永远停在视界上，保险公司因此拒赔，一个爱他的女人仍在向黑洞发送情书。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "bunker",
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin",
+        "gao-way"
+      ],
+      "places": [
+        "光速二号",
+        "木星-太阳第二拉格朗日点"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "光速二号废墟与微型黑洞"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，光速二号",
+        "lines": [
+          23333,
+          23428
+        ]
+      },
+      "quotes": [
+        {
+          "text": "如果真有造物主，他在创造宇宙时只焊死了一样东西：光速。",
+          "line": 23387
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-ring-city-blockade",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 70,
+      "title": "联邦舰队封锁星环城",
+      "summary": "联邦政府决定接管星环城与环日加速器，星环集团随即宣布星环城独立，二十多艘恒星级战舰已将其封锁两周。总统特使布莱尔亲自登艇，请程心运用影响力劝说城市放弃；总统也在视频中坦言，维德曾说最后的决定权在她手里。曹彬则不解，深谋远虑的维德为何贸然宣布独立。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "bunker",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin",
+        "thomas-wade"
+      ],
+      "places": [
+        "星环城外围封锁线"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "恒星级战舰"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23436,
+          23469
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-sun-ring-accelerator",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 80,
+      "title": "环日加速器与百岁维德",
+      "summary": "太空艇掠过环日加速器的一个线圈：三千二百个这样的金属环沿木星轨道绕日一周，粒子在真空中从一个环飞向下一个环，被加速到创世能量。轮辐形的星环城里人们骑自行车出行，草坪上立着长剑捞起星环的雕塑。程心在实验室门前见到一百一十岁、一只袖管空着的维德和总设计师毕云峰。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "bunker",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "cao-bin",
+        "thomas-wade",
+        "bi-yunfeng"
+      ],
+      "places": [
+        "环日加速器",
+        "星环城"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "环日加速器线圈",
+        "长剑捞星环雕塑",
+        "轮辐形星环城"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23470,
+          23510
+        ]
+      },
+      "quotes": [
+        {
+          "text": "你好，小女孩儿，我说过这时你仍年轻，我的岁数已经是你的三倍了。",
+          "line": 23508
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-curvature-hair",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 90,
+      "title": "三毫米头发移动两厘米",
+      "summary": "在智子屏蔽室中央的机器上，维德剪下程心一截不到三毫米的头发放到小平台上。机器启动，头发无声地越过红线，移动了两厘米——这是空间曲率驱动首次让物体动起来。毕云峰说照此持续加速，十米内就能达到光速；维德则宣称五十年内能造出曲率驱动的光速飞船。",
+      "weight": 3,
+      "form": "3d",
+      "storylines": [
+        "bunker",
+        "starships"
+      ],
+      "characters": [
+        "cheng-xin",
+        "thomas-wade",
+        "bi-yunfeng",
+        "cao-bin"
+      ],
+      "places": [
+        "星环城工程院基础技术021实验室"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "曲率驱动实验平台"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23511,
+          23540
+        ]
+      },
+      "quotes": [
+        {
+          "text": "你们用了半个世纪的时间，让一截三毫米的头发移动了两厘米。",
+          "line": 23530
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-antimatter-bullets",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 100,
+      "title": "城市自卫队与反物质子弹",
+      "summary": "维德召进一队身穿黑色太空迷彩、背着古式步枪的城市自卫队。看似原始的子弹，弹头却是悬浮着反物质小球的超导真空容器，环日加速器四年全功率运转造出了一万五千发。维德说只等舰队靠近便从城市射击，还有人带着手枪潜入了其他太空城，希望借此逼联邦放弃威胁。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "bunker"
+      ],
+      "characters": [
+        "thomas-wade",
+        "bi-yunfeng",
+        "cao-bin",
+        "cheng-xin"
+      ],
+      "places": [
+        "星环城"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "反物质子弹",
+        "古式机械步枪"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23541,
+          23559
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-choose-humanity",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 110,
+      "title": "程心叫停：我选择人性",
+      "summary": "程心想到潜入其他太空城的枪手只需一发子弹就能撕裂像鸡蛋一样脆弱的城市，眼前又浮现出维德当年咆哮着不择手段地前进的样子。战士宣称要为成为宇宙中的自由人而战，她却只想保护怀中的婴儿，要求维德兑现诺言、停止一切抵抗。维德最后一次乞求无果，眼中的光永远熄灭了。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "bunker",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "thomas-wade",
+        "bi-yunfeng"
+      ],
+      "places": [
+        "星环城"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23560,
+          23599
+        ]
+      },
+      "quotes": [
+        {
+          "text": "前进！前进！！不择手段地前进！！！",
+          "line": 23566
+        },
+        {
+          "text": "失去人性，失去很多；失去兽性，失去一切。",
+          "line": 23594
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-ring-city-surrender",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 120,
+      "title": "交出反物质，星环城投降",
+      "summary": "战士们把一条条金黄的弹链放上曲率驱动平台，堆成死神之山；维德命令所有星环武装放下武器向联邦投降，然后吹走平台上程心的头发，说自己遵守了诺言。一周后联邦展示缴获的反物质子弹，举世震惊：星环集团被宣布非法、资产充公，维德等三百余人被捕，维德被判处死刑。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "bunker",
+        "cheng-xin"
+      ],
+      "characters": [
+        "thomas-wade",
+        "cheng-xin"
+      ],
+      "places": [
+        "星环城",
+        "太阳系联邦法庭"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "反物质子弹弹链"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23600,
+          23620
+        ]
+      },
+      "quotes": [
+        {
+          "text": "小女孩，你看，我遵守了诺言。",
+          "line": 23610
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-wade-cigars",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 130,
+      "title": "三支雪茄：维德之死",
+      "summary": "在联邦首都地球一号的羁押室，程心隔着透明屏递给维德那盒雪茄。他只取了三支，说多的用不着了；问他有什么话要说，他只答谢谢你的雪茄。程心走出门，点燃了平生第一支烟，泪眼中烟雾像三个世纪的岁月一样消散。三天后，维德在一道强激光中被气化。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "cheng-xin",
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "thomas-wade"
+      ],
+      "places": [
+        "地球一号太空城羁押室"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "雪茄木盒"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23622,
+          23646
+        ]
+      },
+      "quotes": [
+        {
+          "text": "谢谢你的雪茄。",
+          "line": 23638
+        },
+        {
+          "text": "三天后，在一道强激光中，托马斯·维德在万分之一秒内被气化。",
+          "line": 23646
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-earth-wandering",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元11年",
+        "year": 11,
+        "approx": true
+      },
+      "seq": 140,
+      "title": "重返荒芜地球后再度冬眠",
+      "summary": "程心唤醒艾AA，乘联邦返还的第三代星环号回到人口只相当于新石器时代晚期的地球。她们飞越森林、骑马漫步，在堪培拉查到弗雷斯已经去世，又到默斯肯岛听大旋涡的声音。为躲开万众崇拜，也想亲眼看到人类熬过打击，两人回到亚洲一号冬眠，约定打击降临时随时唤醒。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "地球",
+        "堪培拉",
+        "默斯肯岛",
+        "亚洲一号冬眠中心"
+      ],
+      "exhibits": [
+        "halo"
+      ],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第四部 掩体纪元11年，星环城",
+        "lines": [
+          23650,
+          23670
+        ]
+      },
+      "quotes": [
+        {
+          "text": "在地球上待的时间越长，越感觉到整个人类文明史像是一场大梦。",
+          "line": 23656
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-bai-ice-wakes",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元44年",
+        "year": 44,
+        "approx": true
+      },
+      "seq": 145,
+      "title": "丁仪的学生白Ice苏醒",
+      "summary": "丁仪的博士生白艾思在危机纪元末冬眠，掩体纪元44年苏醒后改名白Ice。环日加速器让超弦理论大半被推翻，连三体传来的理论也被证伪，物理学界重回同一起跑线，而他早年的模型恰是少数被部分证实的成果，他由此脱颖而出，十多年后重回物理学前沿。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "bunker"
+      ],
+      "characters": [
+        "bai-ice",
+        "ding-yi"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元66年，太阳系外围",
+        "lines": [
+          23936,
+          23938
+        ]
+      },
+      "quotes": [],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-singer-coordinates",
+      "era": "bunker",
+      "time": {
+        "label": "原文标注掩体纪元67年，银河系猎户旋臂（投掷早于二向箔抵达）",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 150,
+      "title": "歌者发现弹星者的坐标",
+      "summary": "种子上的清理员歌者一边吟唱古歌谣，一边凭直觉判断坐标的诚意。他发现一颗已被清理的恒星，又从它的遗物里读到与另一个世界的三次原始膜通信，相距极近，那个拨弹恒星广播的弹星者的坐标由此暴露。长老随手给了他一块二向箔，他隐约猜到母世界或许已在准备二向化。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "cosmos"
+      ],
+      "characters": [
+        "singer"
+      ],
+      "places": [
+        "银河系猎户旋臂",
+        "歌者的种子"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二向箔（封装态）"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，银河系猎户旋臂",
+        "lines": [
+          23686,
+          23820
+        ]
+      },
+      "quotes": [
+        {
+          "text": "藏好自己，做好清理。",
+          "line": 23724
+        },
+        {
+          "text": "他喜欢二向箔所体现出来的这种最硬的柔软，这种能把死亡唱成一首歌的唯美",
+          "line": 23800
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-singer-throws-foil",
+      "era": "bunker",
+      "time": {
+        "label": "原文标注掩体纪元67年，银河系猎户旋臂（投掷早于二向箔抵达）",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 160,
+      "title": "歌者掷出二向箔",
+      "summary": "歌者判断弹星者的星系有死角，用质量点清理不干净，必须用二向箔。他把母世界与边缘世界战争的忧虑从思想体中删去，接着唱那首关于凝固时间与灵态飞行的古歌，在歌声里用力场触角拿起二向箔，漫不经心地把它掷向太阳系——一次清理，像一首歌。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "cosmos"
+      ],
+      "characters": [
+        "singer"
+      ],
+      "places": [
+        "银河系猎户旋臂"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二向箔"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，银河系猎户旋臂",
+        "lines": [
+          23822,
+          23850
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我们眼中的星星像幽灵",
+          "line": 23839
+        },
+        {
+          "text": "歌声中，歌者用力场触角拿起二向箔，漫不经心地把它掷向弹星者。",
+          "line": 23848
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-alien-ship-expedition",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元66年，太阳系外围",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 170,
+      "title": "外星飞船掠过与启示号出航",
+      "summary": "预警系统首次看到三体之外的外星飞船以近光速掠过奥尔特云外侧，它没有发射光粒，而是射来一个只发出恒定引力波的物体，并在一百五十个天文单位处急剧减速。启示号与阿拉斯加号从海王星出发拦截，总指挥瓦西里与技术负责人白Ice在天线上散步，看着拾回的末日战役战舰零件。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "bunker",
+        "cosmos"
+      ],
+      "characters": [
+        "bai-ice",
+        "vasily"
+      ],
+      "places": [
+        "奥尔特星云外侧",
+        "太阳系外围",
+        "末日战役古战场"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "启示号引力波天线飞船",
+        "末日战役战舰零件"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元66年，太阳系外围",
+        "lines": [
+          23914,
+          23961
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这是太阳系中的人类第一次亲眼见到三体之外的外星文明。",
+          "line": 23918
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-paper-strip",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元66年，太阳系外围",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 180,
+      "title": "一张小纸条",
+      "summary": "引力波源处只有一张信用卡大小、没有厚度、自发白光的透明膜。机械臂抓不住它，太空艇从它身上穿过也毫发无损，它像宇宙基准面一样纹丝不动。瓦西里用手穿过它，众人渐渐放松戒心，启示号干脆开过去把它罩进实验舱；但它的光与引力波正在悄悄减弱。",
+      "weight": 3,
+      "form": "3d",
+      "storylines": [
+        "cosmos",
+        "bunker"
+      ],
+      "characters": [
+        "bai-ice",
+        "vasily"
+      ],
+      "places": [
+        "启示号实验舱"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二向箔（小纸条）"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元66年，太阳系外围",
+        "lines": [
+          23962,
+          24030
+        ]
+      },
+      "quotes": [
+        {
+          "text": "一张小纸条。",
+          "line": 23970
+        },
+        {
+          "text": "它好像是另一个宇宙的投影，与我们的世界全无关系。",
+          "line": 24012
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-ding-yi-memory",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元66年（回忆危机纪元205年）",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 190,
+      "title": "白Ice梦回丁仪的沙漠",
+      "summary": "看到同伴让纸条穿过眼睛取乐，白Ice烦躁地回到舱室，想起一百九十二年前与导师丁仪的最后一个黄昏。丁仪在华北沙漠里怀疑宇宙规律并非永恒，嘱咐他冬眠去看物理学的结局。回忆化作噩梦：沙坑吞没整片沙漠形成环形沙瀑，丁仪狂笑着说根本逃不掉，没有没被动过的宴席。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos"
+      ],
+      "characters": [
+        "bai-ice",
+        "ding-yi"
+      ],
+      "places": [
+        "启示号",
+        "华北沙漠"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元66年，太阳系外围",
+        "lines": [
+          24031,
+          24099
+        ]
+      },
+      "quotes": [
+        {
+          "text": "没有没被动过的宴席",
+          "line": 24096
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-dont-be-arrogant",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元66年，太阳系外围",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 200,
+      "title": "别傲慢",
+      "summary": "白Ice满身冷汗地闯进瓦西里的舱室，凭直觉要求启示号立刻远离纸条。瓦西里起初认为那东西什么都不是、应当无害，白Ice抓住他的双肩，以水滴的教训警告人类不要再傲慢。瓦西里最终让飞船退到两千千米外，只留一艘太空艇在旁监视。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos",
+        "bunker"
+      ],
+      "characters": [
+        "bai-ice",
+        "vasily"
+      ],
+      "places": [
+        "启示号"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元66年，太阳系外围",
+        "lines": [
+          24100,
+          24119
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我说别傲慢，弱小和无知不是生存的障碍，傲慢才是，想想水滴吧！",
+          "line": 24114
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-2d-falling-begins",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元66年，太阳系外围",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 210,
+      "title": "监视艇熔入无形平面",
+      "summary": "纸条的光与引力波消失一小时后，留守的太空艇底部突然熔开，像冰激凌摊在看不见的玻璃上，化作发出彩光的薄层；逃出的监视员也被拉向平面，摊成巨大的人形。瓦西里下令全速逃离，启示号却有过载无位移——周围的空间正流向那个没有厚度的平面。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "cosmos",
+        "bunker"
+      ],
+      "characters": [
+        "bai-ice",
+        "vasily"
+      ],
+      "places": [
+        "太阳系外围"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二维化的太空艇"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元66年，太阳系外围",
+        "lines": [
+          24120,
+          24160
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-escape-velocity-light",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元66年，太阳系外围",
+        "year": 66,
+        "approx": true
+      },
+      "seq": 220,
+      "title": "逃逸速度：光速",
+      "summary": "白Ice向总部作最后的汇报：纸条只是一片被封装的二维空间，封装消失后三维空间开始向二维跌落，整个太阳系将变成一幅厚度为零的画，逃逸速度是光速。人们这才读懂云天明童话里针眼画师的隐喻，也明白敌人早就看穿了掩体。启示号关掉发动机，全体手拉手坠入平面，成为巨画中最先被画入的人。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos",
+        "bunker"
+      ],
+      "characters": [
+        "bai-ice",
+        "vasily",
+        "yun-tianming"
+      ],
+      "places": [
+        "太阳系外围"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元66年，太阳系外围",
+        "lines": [
+          24161,
+          24239
+        ]
+      },
+      "quotes": [
+        {
+          "text": "最终，整个太阳系将跌落到二维，也就是说，太阳系将变成一幅厚度为零的画。",
+          "line": 24182
+        },
+        {
+          "text": "也谢谢所有的人，我们曾一同生活在太阳系。",
+          "line": 24234
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-wake-on-halo",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年5月19日",
+        "year": 67,
+        "approx": false
+      },
+      "seq": 230,
+      "title": "程心在星环号上苏醒",
+      "summary": "程心与艾AA在最新一代星环号的白色球舱中醒来，窗外是木星和由八座太空城组成的组合体。已经一百一十二岁的曹彬告诉她们，五十六年过去，毕云峰早已去世，黑暗森林打击终于降临；但城市没有进入掩体，预警中心里人人麻木绝望，因为人们发现的不是光粒，而是一张小纸条。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "cheng-xin",
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa",
+        "cao-bin",
+        "bi-yunfeng"
+      ],
+      "places": [
+        "星环号",
+        "木星二号组合体",
+        "太阳系预警中心"
+      ],
+      "exhibits": [
+        "halo"
+      ],
+      "candidates": [
+        "木星太空城组合体"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，星环号",
+        "lines": [
+          23855,
+          23909
+        ]
+      },
+      "quotes": [
+        {
+          "text": "一张小纸条。",
+          "line": 23907
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-voyage-to-pluto",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 240,
+      "title": "星环号驶向冥王星",
+      "summary": "柯伊伯带以内将在八到十天内全部二维化。曹彬请她们去冥王星，把地球文明博物馆的文物运出地下、散落太空，让它们单独跌入二维以保存结构，并说罗辑也在那里。星环号是能直接在行星降落的流线型小型恒星际飞船，生态系统冗余极大，还有六个小庭院，像一串地球的珍珠。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "cheng-xin",
+        "starships"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa",
+        "cao-bin"
+      ],
+      "places": [
+        "星环号"
+      ],
+      "exhibits": [
+        "halo"
+      ],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，冥王星",
+        "lines": [
+          24243,
+          24294
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-last-alert",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 250,
+      "title": "人类最后一份重要文献",
+      "summary": "起航两小时后，太阳系联邦总统宣读了只有两百多字的黑暗森林打击警报：这是一次维度打击，逃逸速度为光速，有关逃亡主义的一切法律被废止，但逃亡成功的可能性为零，政府与舰队将行使职责到最后一刻。程心与艾AA不忍再看正在崩溃的天堂，在睡眠器中度过余下航程。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "星环号"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，冥王星",
+        "lines": [
+          24295,
+          24319
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这是一次维度打击，将把太阳系所在空间的维度由三维降至二维",
+          "line": 24304
+        },
+        {
+          "text": "已经证实，脱离跌落区域的逃逸速度为光速。",
+          "line": 24308
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-meet-luo-ji",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 260,
+      "title": "冥王星上的守墓人罗辑",
+      "summary": "冥王星大地上刻着每字能容下一座城市的“地球文明”，没有“博物馆”三个字。黑色方碑上只有手动转轮和不配文字的箭头，仿佛不是给人看的。坡道尽头，白发白须、快两百岁的罗辑拄杖等候，笑说两任执剑人都白忙活了，并告诉她们这里不是博物馆，而是人类的墓碑。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "wallfacer",
+        "cheng-xin"
+      ],
+      "characters": [
+        "luo-ji",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "冥王星",
+        "地球文明博物馆"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "冥王星黑色方碑",
+        "“地球文明”巨字"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，冥王星",
+        "lines": [
+          24321,
+          24399
+        ]
+      },
+      "quotes": [
+        {
+          "text": "孩子，你看，我们俩都白忙活了。",
+          "line": 24383
+        },
+        {
+          "text": "这一切，只是一块墓碑，人类的墓碑。",
+          "line": 24395
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-carve-in-stone",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 270,
+      "title": "把字刻在石头上",
+      "summary": "罗辑讲起萨伊最早的设想与博物馆研究：量子存储器只能保存两千年，最好的印刷品也不过二十万年，要保存一亿年，唯一可行的方法竟是把字刻在石头上。隧洞壁上从亚当夏娃式浮雕、楔形文字、《诗经》一路刻下去，擎火炬之手形状的灯能亮十万年。程心明白，文明的尽头只能做婴儿时代做过的事。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "wallfacer",
+        "cheng-xin"
+      ],
+      "characters": [
+        "luo-ji",
+        "cheng-xin",
+        "aa",
+        "say"
+      ],
+      "places": [
+        "地球文明博物馆隧洞"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "擎火炬之手的十万年灯",
+        "刻字石壁"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，冥王星",
+        "lines": [
+          24400,
+          24470
+        ]
+      },
+      "quotes": [
+        {
+          "text": "把字刻在石头上！",
+          "line": 24417
+        },
+        {
+          "text": "博物馆是给人看的，墓碑是给自己建的。",
+          "line": 24465
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-starry-night-mona-lisa",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 280,
+      "title": "拆下《星空》，留下《蒙娜丽莎》",
+      "summary": "在存放文物的大厅里，罗辑递来改锥让她们拆掉画框多装些油画。第一幅竟是凡·高的《星空》，程心四个世纪前在纽约见过它，觉得凡·高画出了空间的弦。罗辑独独留下《蒙娜丽莎》，抚着画框喃喃自语，眼里似有泪光；那微笑在十万年灯下若隐若现，像逼近的死神。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "wallfacer",
+        "cheng-xin"
+      ],
+      "characters": [
+        "luo-ji",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "地球文明博物馆文物大厅"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "《星空》油画",
+        "《蒙娜丽莎》"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，冥王星",
+        "lines": [
+          24480,
+          24524
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我不知道你在这儿，知道的话我会常来看你的。",
+          "line": 24519
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-europe-six-falls",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 290,
+      "title": "欧洲六号沉入二维",
+      "summary": "搬运文物时，二维化的海王星与土星像一双巨眼悬在天上。星环号收到海王星群落欧洲六号的画面：城市停电停转，三百万人悬在中轴线上等待；二维平面从赤道一点亮起，像水漫进破船般上升，建筑发出玻璃碎裂声被逐层切入，母亲高举着婴儿跌入平面。不到十分钟，掩体中的城市成了一张原子级的死图纸。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "bunker",
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "冥王星",
+        "欧洲六号太空城",
+        "海王星城市群落"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二维海王星",
+        "二维化的欧洲六号"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24532,
+          24599
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这是一个死的世界，一张死的画。",
+          "line": 24596
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-2d-earth-snowflakes",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 300,
+      "title": "二维地球的雪花花环",
+      "summary": "小行星带化作一条光的项链后，地球成为第一颗跌入二维的固态行星。它的年轮从黄色地幔过渡到深红地核，看不见蓝色；随后外缘出现一圈白环，望远镜头里竟是平行排列、绝不重叠的巨型雪花，直径四五千千米，比月球还大。罗辑说只有地球才配得上这样的花环，悲伤终于降临。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "bunker",
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa",
+        "luo-ji"
+      ],
+      "places": [
+        "冥王星",
+        "星环号"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二维地球与巨型雪花"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24600,
+          24680
+        ]
+      },
+      "quotes": [
+        {
+          "text": "海变成这个样子也不错嘛，只有地球才配得上这样的花环。",
+          "line": 24674
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-last-sunset",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 310,
+      "title": "最后一次日落：太阳二维化",
+      "summary": "三人站在冥王星上等待太阳坠落。二维太阳以每秒两万多千米的速度在平面上铺展成血色火海，三维太阳在中央缓缓沉没，正如叶文洁临终所见的人类落日。二维平面里第一次有了阳光：核心、辐射区、对流环和日珥舞者清晰可见，但它很快暗淡熄灭，没有什么能活在厚度为零的画中。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "cosmos",
+        "bunker"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa",
+        "luo-ji"
+      ],
+      "places": [
+        "冥王星"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二维太阳"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24681,
+          24738
+        ]
+      },
+      "quotes": [
+        {
+          "text": "现在，太阳真的在融化，把它的血铺展在二维平面中，这是最后一次日落。",
+          "line": 24718
+        },
+        {
+          "text": "三维世界的一切跌入二维后都将死去，没有什么能够活在厚度为零的画中。",
+          "line": 24736
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-pluto-snow-farewell",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 320,
+      "title": "冥王星的氮雪与告别",
+      "summary": "太阳熄灭后，被蒸发的氮和氨在零下二百一十度冻成雪花落满方碑和飞船，艾AA说有回家的感觉，罗辑却说家已经变成一幅画了。木星坠落时，广播里只剩人海般的呐喊与圣歌，联邦政府早已失声。罗辑拒绝同行，用拐杖催她们立刻出发，自己飘回方碑，成为人类最后的守墓人。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "cheng-xin"
+      ],
+      "characters": [
+        "luo-ji",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "冥王星"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24740,
+          24779
+        ]
+      },
+      "quotes": [
+        {
+          "text": "孩子们，没有家了，家已经变成一幅画了。",
+          "line": 24756
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-starry-night-2d",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 330,
+      "title": "二维太阳系就是《星空》",
+      "summary": "星环号穿过冥王星与卡戎之间的峡谷，二维太阳系的全貌展现在眼前：巨大的星体像时空旋涡，空间的每一处都在惊惧中流动翻滚，与凡·高的《星空》几乎完美重叠。程心终于明白那幅画上方的星空为何毫无纵深，并怀疑精神崩溃的凡·高是否早已看见了这最后审判日。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "冥王星与卡戎之间",
+        "星环号"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "二维太阳系全景"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24780,
+          24799
+        ]
+      },
+      "quotes": [
+        {
+          "text": "因为星空是二维的。",
+          "line": 24796
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-curvature-engine-reveal",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 340,
+      "title": "星环号上唯一的曲率引擎",
+      "summary": "罗辑在通信中揭开秘密：维德死后，星环余部在水星上雷迪亚兹炸出的大坑里秘密建起基地，从驱动头发的阶段重新开始，半个世纪后造出三套曲率引擎，星环号装的正是试航过的一号引擎。他是唯一有最高权限的人，拒绝她们回头接他，直接下令启动空间曲率驱动，没有任何过载。",
+      "weight": 3,
+      "form": "3d",
+      "storylines": [
+        "starships",
+        "cheng-xin"
+      ],
+      "characters": [
+        "luo-ji",
+        "cheng-xin",
+        "aa",
+        "thomas-wade"
+      ],
+      "places": [
+        "星环号",
+        "水星基地"
+      ],
+      "exhibits": [
+        "halo"
+      ],
+      "candidates": [
+        "空间曲率驱动引擎"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24800,
+          24850
+        ]
+      },
+      "quotes": [
+        {
+          "text": "它安装了世界上唯一一套空间曲率驱动引擎",
+          "line": 24808
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-wake-is-black-domain",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 350,
+      "title": "两个冥王星：航迹就是黑域",
+      "summary": "逃亡飞船里有人尖叫着要拦截光速飞船。艾AA发现冥王星变成了两个，罗辑解释这是航迹中光速变慢所致：就像肥皂小船第二次不会再动，曲率航迹里的真空光速会降低，一千多艘光速飞船向四面八方出发，航迹就能连成笼罩太阳系的黑域。联邦正是发现这一点后才与水星基地合作，但为时已晚。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "starships",
+        "bunker",
+        "cosmos"
+      ],
+      "characters": [
+        "luo-ji",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "星环号"
+      ],
+      "exhibits": [
+        "halo"
+      ],
+      "candidates": [
+        "曲率航迹与双冥王星影像"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24851,
+          24912
+        ]
+      },
+      "quotes": [
+        {
+          "text": "就像一个手拿绞索的人，他是危险的；但如果他把绞索套到自己的脖子上，他就变成安全的了。",
+          "line": 24908
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-second-mistake",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 360,
+      "title": "程心的第二次错误",
+      "summary": "程心明白，掩体、黑域、光速飞船三条路中只有光速飞船是活路，而她叫停维德让人类耽误了三十五年。她恨维德竟然遵守了诺言，又知道不能推卸责任。末日本让她卸下一切，此刻四十亿年的目光重新压在身上；她和艾AA是地球文明仅存的两人，她必须活下去，作为对自己的惩罚。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa",
+        "thomas-wade",
+        "yun-tianming"
+      ],
+      "places": [
+        "星环号"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24913,
+          24940
+        ]
+      },
+      "quotes": [
+        {
+          "text": "她两次处于仅次于上帝的位置上，却两次以爱的名义把世界推向深渊，而这一次已没人能为她挽回。",
+          "line": 24926
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-luo-ji-into-painting",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 370,
+      "title": "罗辑进入画中，巨画完成",
+      "summary": "罗辑最后告诉她们去找“他们”——五年前掩体世界收到过蓝色空间号一方的引力波信息，然后说了句要进画里了，信号中断，冥王星在二维中亮起。逃亡飞船雨点般落入平面，断续的告别越来越稀，三十分钟后传来太阳系最后一声人声。名为太阳系的二维巨画完成了。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "bunker"
+      ],
+      "characters": [
+        "luo-ji",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "星环号",
+        "冥王星"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24941,
+          24980
+        ]
+      },
+      "quotes": [
+        {
+          "text": "哦，要进画里了，孩子们，走好。",
+          "line": 24950
+        },
+        {
+          "text": "这幅名为太阳系的二维巨画完成了。",
+          "line": 24980
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-to-our-star",
+      "era": "bunker",
+      "time": {
+        "label": "掩体纪元67年",
+        "year": 67,
+        "approx": true
+      },
+      "seq": 380,
+      "title": "光速飞向我们的星星",
+      "summary": "星环号是太阳系唯一还在画外的人造物，进入光速前必须指定航线。艾AA提醒程心，宇宙中还有他，你们有个约会。程心让A.I.定位危机纪元初编号DX3906的恒星。前方群星向航向聚成蓝宝石般的光团，后方二维太阳系凝成宇宙尽头的红色篝火，星环号以光速驶向云天明送给她的星星。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "starships",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa",
+        "yun-tianming"
+      ],
+      "places": [
+        "星环号",
+        "太阳系边缘"
+      ],
+      "exhibits": [
+        "halo"
+      ],
+      "candidates": [
+        "光速视野中的蓝红星团"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第五部 掩体纪元67年，二维太阳系",
+        "lines": [
+          24982,
+          25017
+        ]
+      },
+      "quotes": [
+        {
+          "text": "是的，我们有个约会。",
+          "line": 24998
+        },
+        {
+          "text": "号以光速向云天明送给程心的星星飞去。",
+          "line": 25016
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-arrive-dx3906",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年，我们的星星",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 390,
+      "title": "抵达DX3906：灰星与蓝星",
+      "summary": "在飞船参照系中，二百八十六光年只飞了五十二小时，太阳系已过去两百多年，向二维的跌落或许永不停止。DX3906有两颗行星：荒凉的灰星，以及植被呈蓝色、海洋淡黄、大半冰封的类地行星蓝星，证实了艾AA四个世纪前的博士课题。星环号接到一个威慑纪元格式的着陆导航信号。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "starships",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "DX3906星系",
+        "蓝星",
+        "灰星"
+      ],
+      "exhibits": [
+        "halo"
+      ],
+      "candidates": [
+        "蓝星"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25038,
+          25089
+        ]
+      },
+      "quotes": [],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-meet-guan-yifan",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 400,
+      "title": "蓝色草原上的关一帆",
+      "summary": "等在蓝草原上的不是云天明，而是万有引力号的随舰研究员关一帆，他冬眠四个世纪，五年前才苏醒，随考察队来此，独自留下等她们。他扶程心走下舷梯，告诉她们银河系人类已有四个世界，又笑说不要问别人的世界在哪儿，这是宇宙的基本礼节；他欢迎程心，却不承认她对这颗星的所有权。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "starships",
+        "cheng-xin"
+      ],
+      "characters": [
+        "guan-yifan",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "蓝星"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25090,
+          25180
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我叫关一帆，在这里还真等到你们了。",
+          "line": 25129
+        },
+        {
+          "text": "不要问他们的世界在哪儿，这是这个宇宙的基本礼节",
+          "line": 25153
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-blue-planet-night",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 410,
+      "title": "会行走的蓝草与看不见的太阳系",
+      "summary": "蓝星之夜，银河像银色火海，蓝草和树林在星光下迁徙行走。关一帆说，二维太阳系释放完能量后已完全透明，三维世界只能凭引力感知它的存在。他不知道云天明，只知道六十多年前金牛座附近三体第二舰队打过一场惨烈战役，第一舰队下落不明，便邀两人随他去银河系人类的世界。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "guan-yifan",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "蓝星"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "会行走的蓝草"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25182,
+          25226
+        ]
+      },
+      "quotes": [
+        {
+          "text": "从三维世界可以凭一样东西检测到二维太阳系的存在，仅此一样：引力。",
+          "line": 25205
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-hunter-light-tomb",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 420,
+      "title": "亨特号飞向灰星：光墓",
+      "summary": "关一帆为亨特号上那艘金字塔形小飞船命名，以纪念万有引力号上的朋友；艾AA对他渐生爱意。卫星报告五架不明飞行器在灰星降落又离去，关一帆带程心前往探察。途中他讲起三号世界：自认坐标暴露的人们用光速飞船航迹把自己封进低光速黑洞，外人称之为光墓。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "starships",
+        "cosmos"
+      ],
+      "characters": [
+        "guan-yifan",
+        "cheng-xin",
+        "aa"
+      ],
+      "places": [
+        "蓝星",
+        "亨特号"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "亨特号四面体飞船"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25228,
+          25280
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-laws-as-weapons",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 430,
+      "title": "宇宙规律是最可怕的武器",
+      "summary": "3G过载中，关一帆讲起奔向宇宙末日的终极飞船，又说宇宙的真相还是不知道的好。真正的星际战争以宇宙规律为武器：降维用于攻击，降光速用于防御，攻击者先把自己改造成低维生命。宇宙曾是十维、光速近乎无限的田园，一个个维度被禁锢进微观，宇宙正在死去。他劝程心把人生限在十万年、一千光年内。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos"
+      ],
+      "characters": [
+        "guan-yifan",
+        "cheng-xin"
+      ],
+      "places": [
+        "亨特号"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25281,
+          25446
+        ]
+      },
+      "quotes": [
+        {
+          "text": "宇宙规律是最可怕的武器",
+          "line": 25331
+        },
+        {
+          "text": "有一点是肯定的：宇宙正在死去。",
+          "line": 25431
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-death-lines",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 440,
+      "title": "灰星的死线与归零者",
+      "summary": "灰星上伸出五根长约百千米的黑柱，是超大功率曲率驱动留下的航迹，内部光速为零，是宇宙中最黑、最死的东西。关一帆说死线多由归零者制造：它们想把维度降到零、把光速拨过零，让宇宙重回田园时代。死线受扰动就会破裂扩散成黑域，两人必须尽快离开这个星系。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "cosmos",
+        "starships"
+      ],
+      "characters": [
+        "guan-yifan",
+        "cheng-xin"
+      ],
+      "places": [
+        "灰星"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "死线"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25446,
+          25540
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这可能是宇宙中最黑的东西了。",
+          "line": 25465
+        },
+        {
+          "text": "也是宇宙中最死的东西了。",
+          "line": 25467
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-yun-tianming-arrives",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 450,
+      "title": "云天明来了",
+      "summary": "回到蓝星轨道，艾AA急切地呼叫：云天明来了！他的飞船三个多小时前降落，人还像程心一样年轻，还带来一件比星星更大的礼物。关一帆推测三体第一舰队就在百光年内建立了殖民地，收到了星环号的引力波信号。星空忽然像雨后初晴，程心有重生的感觉，两人乘穿梭机准备着陆。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "staircase",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "aa",
+        "guan-yifan",
+        "yun-tianming"
+      ],
+      "places": [
+        "蓝星轨道",
+        "亨特号"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25542,
+          25590
+        ]
+      },
+      "quotes": [
+        {
+          "text": "出大事了！云天明来了！",
+          "line": 25555
+        },
+        {
+          "text": "他已经给过我礼物了，我们就在他的礼物中。",
+          "line": 25571
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-death-line-rupture",
+      "era": "galaxy",
+      "time": {
+        "label": "银河纪元409年（DX3906黑域形成）",
+        "year": 409,
+        "approx": true
+      },
+      "seq": 460,
+      "title": "死线破裂，坠入低光速",
+      "summary": "穿梭机即将减速时，一阵利刃划开般的怪声后，程心经历了一段时间真空，舱内一片死黑。死线扩散到整个星系，光速降到每秒十几千米，电子与量子计算机全部停摆。窗外恒星在直线与光球间狂舞，蓝星被拉成一条色带——他们正以低光速绕蓝星飞行，与地面上的云天明和艾AA就此隔绝。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan"
+      ],
+      "places": [
+        "蓝星轨道",
+        "穿梭机"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "低光速下的光速视野"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25592,
+          25640
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我们正以光速绕蓝星轨道运行，当然，是低光速。",
+          "line": 25629
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-neuron-hibernation",
+      "era": "black-domain",
+      "time": {
+        "label": "DX3906黑域纪元元年",
+        "year": 0,
+        "approx": true
+      },
+      "seq": 470,
+      "title": "神经元计算机与“你没有错”",
+      "summary": "关一帆打开指针式气压表的氧气瓶，为程心换上全手动的笨重太空服，又启动能在低光速下运行的神经元计算机，可串行启动要十二天。两人服下冬眠胶囊。蓝星色带每秒闪过几百个周期，外界沧海桑田。关一帆说，爱是没错的，一个人不可能毁灭一个世界；他们手拉着手在太阳的死亡之舞中失去意识。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "cheng-xin",
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan"
+      ],
+      "places": [
+        "穿梭机"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "神经元计算机",
+        "指针式气压表氧气瓶"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 银河纪元409年，我们的星星",
+        "lines": [
+          25641,
+          25728
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这一刻，沧海桑田。",
+          "line": 25705
+        },
+        {
+          "text": "爱是没错的，一个人不可能毁灭一个世界",
+          "line": 25717
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-we-missed-it",
+      "era": "black-domain",
+      "time": {
+        "label": "时间开始后约170亿年（黑域形成后18903729年）",
+        "year": 18903729,
+        "approx": false
+      },
+      "seq": 480,
+      "title": "一千八百九十万年后：我们错过了",
+      "summary": "十六天后两人醒来，用反物质发动机脱离光速。蓝星已变成紫星，星星在黑域的视界上化作交错的银线。着陆点只剩会逃开的紫色森林，没有星环号，也没有任何人类踪迹。元素衰变测年给出18903729个地球年，在宇宙诞生约一百七十亿年后，关一帆说我们错过了，程心伏在他肩上痛哭，彻底放弃。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "cheng-xin",
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan"
+      ],
+      "places": [
+        "紫星（原蓝星）",
+        "DX3906黑域"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间开始后约170亿年，我们的星星",
+        "lines": [
+          25734,
+          25848
+        ]
+      },
+      "quotes": [
+        {
+          "text": "程心，我们错过了。",
+          "line": 25834
+        },
+        {
+          "text": "在DX3906星系的低光速黑洞形成一千八百九十万年后，在宇宙诞生一百七十亿年后，一个女人和一个男人紧紧拥抱在一起。",
+          "line": 25836
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-words-in-stone",
+      "era": "black-domain",
+      "time": {
+        "label": "时间开始后约170亿年",
+        "year": 18903729,
+        "approx": true
+      },
+      "seq": 490,
+      "title": "岩层下的字：我们度过了幸福的一生",
+      "summary": "程心想到艾AA也知道把字刻在石头上，请亨特号做深度遥感。在地下二十三到二十八米、随山峰沉降的巨岩上，探出一米见方的凹刻大字，只剩四行残句，诉说他们度过了幸福的一生、送来一个小宇宙躲过坍缩。程心与关一帆为十八万个世纪前的那两个人流下欣慰的泪水。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "cheng-xin",
+        "staircase"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan",
+        "aa",
+        "yun-tianming"
+      ],
+      "places": [
+        "紫星（原蓝星）"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "刻字巨岩"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间开始后约170亿年，我们的星星",
+        "lines": [
+          25849,
+          25912
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我们度过了幸福的一生",
+          "line": 25891
+        },
+        {
+          "text": "在里面躲过坍缩",
+          "line": 25895
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-the-door",
+      "era": "black-domain",
+      "time": {
+        "label": "时间开始后约170亿年",
+        "year": 18903729,
+        "approx": true
+      },
+      "seq": 500,
+      "title": "时间之外的门",
+      "summary": "夜色中，一个由微亮细线勾出的一人高长方形在空地上飘浮。它在时间之外，存放了一千八百九十万年依然崭新，从地层深处升起迎接被等待的人。树枝和飞虫能穿过它，关一帆的手臂却在框中消失——这是只认他们的门。程心不肯再与他隔开千万年，两人手拉手穿过了门。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan"
+      ],
+      "places": [
+        "紫星（原蓝星）"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "小宇宙之门"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间开始后约170亿年，我们的星星",
+        "lines": [
+          25913,
+          25957
+        ]
+      },
+      "quotes": [
+        {
+          "text": "你想让我们也隔开一千八百万年吗？！",
+          "line": 25950
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-universe-647",
+      "era": "universe-647",
+      "time": {
+        "label": "647号宇宙时间开始",
+        "year": 0,
+        "approx": true
+      },
+      "seq": 510,
+      "title": "一立方千米的宇宙",
+      "summary": "穿过又一段时间真空，太阳缓缓亮起，田园、白房子和黑色田地显现，四面八方都是自己背影的复制。关一帆认出这是米什内尔式的封闭立方体世界，边长约一千米，走到尽头就回到起点。云天明曾送程心一颗星星，如今又送她一个宇宙；关一帆有些自卑，程心笑说他是宇宙中唯一的男人。",
+      "weight": 3,
+      "form": "3d",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan",
+        "yun-tianming"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "647号小宇宙田园"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          25960,
+          26008
+        ]
+      },
+      "quotes": [
+        {
+          "text": "云天明曾送你一颗星星，现在，他又送你一个宇宙。",
+          "line": 26003
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-sophon-administrator",
+      "era": "universe-647",
+      "time": {
+        "label": "647号宇宙元年",
+        "year": 0,
+        "approx": true
+      },
+      "seq": 520,
+      "title": "宇宙管理者智子",
+      "summary": "身着和服的智子走来，自称647号宇宙的管理者。她说这是云天明赠送的定制宇宙，识别权限只有云天明、程心与关一帆三人，希望他们躲过大坍缩，去看新宇宙的田园时代；大宇宙预计十年内坍缩成奇点。机器人在黑土上播下程心当年带给云天明的种子的后代，程心又想起那个不择手段前进的男人。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "sophon",
+        "cheng-xin",
+        "guan-yifan",
+        "yun-tianming",
+        "thomas-wade"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "柱状农业机器人"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          26010,
+          26103
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我说过，宇宙很大，生活更大，我们真的又相会了。",
+          "line": 26019
+        },
+        {
+          "text": "前进，前进！不择手段地前进！",
+          "line": 26103
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-mass-loss",
+      "era": "universe-647",
+      "time": {
+        "label": "647号宇宙第一年",
+        "year": 1,
+        "approx": true
+      },
+      "seq": 530,
+      "title": "麦田两熟与质量流失",
+      "summary": "一年里麦子收了两季，两人跟智子学会了阅读飞快的三体表意文字，程心开始写回忆录《时间之外的往事》，又听说新宇宙可能有多维时间，总有一个选择是对的。一个月夜，关一帆道出心事：宇宙总质量恰好够坍缩，而无数文明建造的小宇宙正在带走质量，他们不得不想上帝要想的事。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan",
+        "sophon"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          26108,
+          26168
+        ]
+      },
+      "quotes": [
+        {
+          "text": "其中总有一个选择是对的。",
+          "line": 26137
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-supermembrane-broadcast",
+      "era": "universe-647",
+      "time": {
+        "label": "647号宇宙第一年",
+        "year": 1,
+        "approx": true
+      },
+      "seq": 540,
+      "title": "一百五十七万种语言的生死簿",
+      "summary": "智子收到大宇宙的超膜广播，同一条信息用越来越多的语言滚动播出，像宇宙文明的生死簿。三体与地球的语言迟迟不见，程心说我们知道自己活过就够了；直到一百三十万种前后，智子先后喊出三体与地球。广播在一百五十七万种语言时结束，两个人和一个机器人激动地拥抱在一起。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan",
+        "sophon"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          26170,
+          26210
+        ]
+      },
+      "quotes": [
+        {
+          "text": "在银河系猎户旋臂的漫漫长夜中，有两颗文明的流星划过，宇宙记住了它们的光芒。",
+          "line": 26209
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-return-to-big-universe",
+      "era": "universe-647",
+      "time": {
+        "label": "647号宇宙第一年",
+        "year": 1,
+        "approx": true
+      },
+      "seq": 550,
+      "title": "回归运动声明与回去的决定",
+      "summary": "广播原来是回归运动声明：宇宙总质量已低于临界值，将在永恒膨胀中死去，请各小宇宙归还质量，只把记忆体送往新宇宙。两人目光交汇便作出决定；关一帆不愿在一千米宽的宇宙里度过一生。智子劝他们留下，见程心说若人人都这么想大宇宙必死无疑，只叹她还是在为责任活着。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos",
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan",
+        "sophon"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          26211,
+          26244
+        ]
+      },
+      "quotes": [
+        {
+          "text": "请归还你们拿走的质量，只把记忆体送往新宇宙。",
+          "line": 26218
+        },
+        {
+          "text": "你还是在为责任活着。",
+          "line": 26243
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-ladder-of-responsibility",
+      "era": "universe-647",
+      "time": {
+        "label": "647号宇宙第一年",
+        "year": 1,
+        "approx": true
+      },
+      "seq": 560,
+      "title": "《时间之外的往事》：责任的阶梯",
+      "summary": "程心的回忆录节选把一生写成攀登责任的阶梯：从做好孩子、造火箭、把探测器送往一光年外，到成为执剑人、制止光速飞船引发的战争，如今要为宇宙的命运负一份责任。她说自己只是普通人，经历却是一个文明的历程：从摇篮里觉醒，越飞越远，最后与宇宙的命运融为一体。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "cheng-xin"
+      ],
+      "characters": [
+        "cheng-xin"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          26246,
+          26279
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我的一生，就是在攀登一道责任的阶梯。",
+          "line": 26257
+        },
+        {
+          "text": "对于智慧文明来说，它们最后总变得和自己的思想一样大。",
+          "line": 26279
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-returning-mass",
+      "era": "universe-647",
+      "time": {
+        "label": "647号宇宙第一年",
+        "year": 1,
+        "approx": true
+      },
+      "seq": 570,
+      "title": "拆除小宇宙，归还质量",
+      "summary": "门在大宇宙中跳跃上万次，三个月里只找到一个三级环境，两人仍决定前往。机器人把土壤、树木、金属地面和三体机器一车车推进门里，重力消失，水球与彩虹飘浮，空气卷成龙卷风涌出，太阳熄灭后也被推走。约五十万吨物质归还大宇宙，只剩一艘细长的三体小飞船和三个身影。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan",
+        "sophon"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "三体三人小型曲率飞船",
+        "金属球人造太阳"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          26281,
+          26326
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b3b-ecosphere",
+      "era": "beyond",
+      "time": {
+        "label": "时间之外，647号宇宙（程心离开后）",
+        "approx": true
+      },
+      "seq": 580,
+      "title": "漂流瓶与生态球",
+      "summary": "他们留下一只金属漂流瓶，里面几乎存着三体与地球文明的全部记忆，等新宇宙诞生时穿门而出、用中微子播放。程心还留下与智子做的五公斤生态球，关一帆说大宇宙不会因此不坍缩。全副武装的智子护送两人穿门离去，小宇宙里只剩小太阳的光：一条小鱼跃入另一只水球，一滴露珠旋转着飘起。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "cheng-xin",
+        "cosmos"
+      ],
+      "characters": [
+        "cheng-xin",
+        "guan-yifan",
+        "sophon"
+      ],
+      "places": [
+        "647号宇宙"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "生态球",
+        "漂流瓶"
+      ],
+      "source": {
+        "book": 3,
+        "chapter": "第六部 时间之外，我们的宇宙",
+        "lines": [
+          26327,
+          26347
+        ]
+      },
+      "quotes": [
+        {
+          "text": "放心，我在，你们就在！",
+          "line": 26342
+        },
+        {
+          "text": "有一条小鱼从一只水球中蹦出，跃入另一只水球，轻盈地穿游于绿藻之间。",
+          "line": 26346
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "cheng-xin",
+      "name": "程心",
+      "aliases": [],
+      "faction": "人类",
+      "born": {
+        "era": "golden",
+        "year": 1986
+      },
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 7
+          },
+          "to": {
+            "era": "deterrence",
+            "year": 61
+          }
+        },
+        {
+          "from": {
+            "era": "broadcast",
+            "year": 2
+          },
+          "to": {
+            "era": "broadcast",
+            "year": 7
+          }
+        },
+        {
+          "from": {
+            "era": "broadcast",
+            "year": 8
+          },
+          "to": {
+            "era": "bunker",
+            "year": 11
+          }
+        },
+        {
+          "from": {
+            "era": "bunker",
+            "year": 11
+          },
+          "to": {
+            "era": "bunker",
+            "year": 67
+          }
+        },
+        {
+          "from": {
+            "era": "black-domain",
+            "year": 0
+          },
+          "to": {
+            "era": "black-domain",
+            "year": 18903729
+          }
+        }
+      ],
+      "summary": "阶梯计划参与者、第二任执剑人；叫停星环城战争，与艾AA乘星环号逃离二维化的太阳系，最终进入647号小宇宙又响应回归运动返回大宇宙。"
+    },
+    {
+      "id": "aa",
+      "name": "艾AA",
+      "aliases": [
+        "AA"
+      ],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "broadcast",
+            "year": 8
+          },
+          "to": {
+            "era": "bunker",
+            "year": 11
+          }
+        },
+        {
+          "from": {
+            "era": "bunker",
+            "year": 11
+          },
+          "to": {
+            "era": "bunker",
+            "year": 67
+          }
+        }
+      ],
+      "summary": "发现DX3906行星的天文学博士、程心的挚友；随程心逃到蓝星，与云天明在那里度过了幸福的一生。"
+    },
+    {
+      "id": "thomas-wade",
+      "name": "托马斯·维德",
+      "aliases": [
+        "维德"
+      ],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "bunker",
+        "year": 11
+      },
+      "hibernations": [],
+      "summary": "PIA前局长，执掌星环集团研制曲率驱动飞船；为守对程心的诺言放弃抵抗，以反人类罪等被判死刑，激光处决。"
+    },
+    {
+      "id": "cao-bin",
+      "name": "曹彬",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "bunker",
+        "year": 67
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "broadcast",
+            "year": 8
+          },
+          "to": {
+            "era": "broadcast",
+            "year": 25
+          }
+        },
+        {
+          "from": {
+            "era": "broadcast",
+            "year": 40
+          },
+          "to": {
+            "era": "bunker",
+            "year": 9
+          }
+        }
+      ],
+      "summary": "物理学家，曾是最年轻的执剑人候选人；掩体纪元为程心做向导、参与星环城研究，末日时在太阳系预警中心安排星环号出逃。"
+    },
+    {
+      "id": "bi-yunfeng",
+      "name": "毕云峰",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "bunker",
+        "year": 55
+      },
+      "hibernations": [],
+      "summary": "公元人，环日加速器总设计师，狂热支持星环城独立；服刑获释后约于掩体纪元50多年去世（原文作“十多年前”）。"
+    },
+    {
+      "id": "gao-way",
+      "name": "高Way",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "黑洞项目首席物理学家，孤僻自闭，飘入光速二号的微型黑洞，在外界参照系中永远停在视界上，生死无法判定。"
+    },
+    {
+      "id": "singer",
+      "name": "歌者",
+      "aliases": [],
+      "faction": "歌者文明（母世界）",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "高级文明种子上的清理员，爱吟古歌谣，凭直觉判断坐标诚意，随手向太阳系掷出二向箔。"
+    },
+    {
+      "id": "bai-ice",
+      "name": "白Ice",
+      "aliases": [
+        "白艾思"
+      ],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "bunker",
+        "year": 66
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 205
+          },
+          "to": {
+            "era": "bunker",
+            "year": 44
+          }
+        }
+      ],
+      "summary": "丁仪的博士生，理论物理学家；第一个识破二向箔本质并算出逃逸速度为光速，随启示号最先被二维化。"
+    },
+    {
+      "id": "vasily",
+      "name": "阿历克赛·瓦西里",
+      "aliases": [
+        "瓦西里"
+      ],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "bunker",
+        "year": 66
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "broadcast",
+            "year": 8
+          },
+          "to": {
+            "era": "bunker",
+            "year": 9
+          }
+        }
+      ],
+      "summary": "广播纪元发现三体光速航迹的预警观测员，曾因第一次误报警被开除；苏醒后升任中将，率启示号探测二向箔并殉难。"
+    },
+    {
+      "id": "ding-yi",
+      "name": "丁仪",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [],
+      "summary": "理论物理学家，末日战役中接触水滴阵亡；白Ice的导师，曾怀疑宇宙规律本身并非永恒。"
+    },
+    {
+      "id": "luo-ji",
+      "name": "罗辑",
+      "aliases": [],
+      "faction": "人类",
+      "born": {
+        "era": "golden",
+        "year": 1978
+      },
+      "died": {
+        "era": "bunker",
+        "year": 67
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 8
+          },
+          "to": {
+            "era": "crisis",
+            "year": 205
+          }
+        }
+      ],
+      "summary": "面壁者、第一任执剑人；晚年主持冥王星地球文明博物馆，作为人类最后的守墓人随冥王星进入二维画卷。"
+    },
+    {
+      "id": "say",
+      "name": "萨伊",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "危机纪元初的联合国秘书长，最早提出在人类消亡后保存文明遗产的设想，冥王星墓碑工程的源头。"
+    },
+    {
+      "id": "guan-yifan",
+      "name": "关一帆",
+      "aliases": [],
+      "faction": "人类（银河系人类）",
+      "born": null,
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "post-deterrence",
+            "year": 0
+          },
+          "to": {
+            "era": "galaxy",
+            "year": 404
+          }
+        },
+        {
+          "from": {
+            "era": "black-domain",
+            "year": 0
+          },
+          "to": {
+            "era": "black-domain",
+            "year": 18903729
+          }
+        }
+      ],
+      "summary": "万有引力号随舰研究员、银河系人类的宇宙学家；在DX3906遇见程心，与她一同困入黑域、进入647号宇宙并相伴余生。"
+    },
+    {
+      "id": "yun-tianming",
+      "name": "云天明",
+      "aliases": [],
+      "faction": "人类（三体世界）",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "阶梯计划送出的大脑，送程心一颗星星；银河纪元409年赶到DX3906，留下647号小宇宙，与艾AA在蓝星度过一生。"
+    },
+    {
+      "id": "sophon",
+      "name": "智子",
+      "aliases": [],
+      "faction": "三体世界",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "三体世界的智子及其操控的机器人；在647号宇宙中以数据体身份担任宇宙管理者，最后全副武装护送程心与关一帆返回大宇宙。"
+    }
+  ],
+  "relations": [
+    {
+      "a": "cheng-xin",
+      "b": "thomas-wade",
+      "type": "rival",
+      "label": "对手与守诺者",
+      "since": {
+        "node": "b3b-sun-ring-accelerator"
+      },
+      "until": {
+        "node": "b3b-wade-cigars"
+      },
+      "note": "维德把星环城战与和的决定权交给程心，并遵守诺言放弃抵抗。"
+    },
+    {
+      "a": "cheng-xin",
+      "b": "aa",
+      "type": "ally",
+      "label": "挚友、地球文明最后的两人",
+      "since": {
+        "node": "b3b-earth-wandering"
+      },
+      "until": {
+        "node": "b3b-death-line-rupture"
+      },
+      "note": "死线破裂后二人永远隔开，艾AA留在蓝星。"
+    },
+    {
+      "a": "cheng-xin",
+      "b": "guan-yifan",
+      "type": "love",
+      "label": "相爱相伴",
+      "since": {
+        "node": "b3b-meet-guan-yifan"
+      },
+      "note": "在黑域与647号宇宙中结为宇宙中仅有的一对。"
+    },
+    {
+      "a": "cheng-xin",
+      "b": "luo-ji",
+      "type": "colleague",
+      "label": "前后两任执剑人",
+      "since": {
+        "node": "b3b-meet-luo-ji"
+      },
+      "until": {
+        "node": "b3b-luo-ji-into-painting"
+      }
+    },
+    {
+      "a": "cheng-xin",
+      "b": "yun-tianming",
+      "type": "love",
+      "label": "错过的约会",
+      "since": {
+        "node": "b3b-to-our-star"
+      },
+      "until": {
+        "node": "b3b-we-missed-it"
+      },
+      "note": "云天明赶到时程心已被困低光速，两人终未相见。"
+    },
+    {
+      "a": "aa",
+      "b": "yun-tianming",
+      "type": "love",
+      "label": "在蓝星共度一生",
+      "since": {
+        "node": "b3b-yun-tianming-arrives"
+      },
+      "until": {
+        "node": "b3b-words-in-stone"
+      },
+      "note": "据岩刻“我们度过了幸福的一生”推断。"
+    },
+    {
+      "a": "aa",
+      "b": "guan-yifan",
+      "type": "other",
+      "label": "艾AA心生爱慕",
+      "since": {
+        "node": "b3b-hunter-light-tomb"
+      },
+      "until": {
+        "node": "b3b-death-line-rupture"
+      }
+    },
+    {
+      "a": "cheng-xin",
+      "b": "cao-bin",
+      "type": "colleague",
+      "label": "向导与旧识",
+      "since": {
+        "node": "b3b-cheng-xin-wakes"
+      },
+      "until": {
+        "node": "b3b-voyage-to-pluto"
+      }
+    },
+    {
+      "a": "thomas-wade",
+      "b": "bi-yunfeng",
+      "type": "ally",
+      "label": "光速飞船事业的同道",
+      "since": {
+        "node": "b3b-sun-ring-accelerator"
+      },
+      "until": {
+        "node": "b3b-ring-city-surrender"
+      }
+    },
+    {
+      "a": "bai-ice",
+      "b": "ding-yi",
+      "type": "mentor",
+      "label": "师生",
+      "since": {
+        "node": "b3b-bai-ice-wakes"
+      },
+      "until": {
+        "node": "b3b-ding-yi-memory"
+      }
+    },
+    {
+      "a": "bai-ice",
+      "b": "vasily",
+      "type": "colleague",
+      "label": "启示号探测分队搭档",
+      "since": {
+        "node": "b3b-alien-ship-expedition"
+      },
+      "until": {
+        "node": "b3b-escape-velocity-light"
+      }
+    },
+    {
+      "a": "singer",
+      "b": "bai-ice",
+      "type": "other",
+      "label": "二向箔的投掷者与首位接触者",
+      "since": {
+        "node": "b3b-singer-throws-foil"
+      },
+      "until": {
+        "node": "b3b-escape-velocity-light"
+      }
+    },
+    {
+      "a": "singer",
+      "b": "cheng-xin",
+      "type": "other",
+      "label": "太阳系的清理者与幸存者",
+      "since": {
+        "node": "b3b-singer-throws-foil"
+      },
+      "until": {
+        "node": "b3b-to-our-star"
+      }
+    },
+    {
+      "a": "cheng-xin",
+      "b": "sophon",
+      "type": "other",
+      "label": "故人重逢、宇宙管理者",
+      "since": {
+        "node": "b3b-sophon-administrator"
+      },
+      "until": {
+        "node": "b3b-ecosphere"
+      }
+    },
+    {
+      "a": "guan-yifan",
+      "b": "sophon",
+      "type": "ally",
+      "label": "647号宇宙中的同伴",
+      "since": {
+        "node": "b3b-sophon-administrator"
+      },
+      "until": {
+        "node": "b3b-ecosphere"
+      }
+    }
+  ]
+}

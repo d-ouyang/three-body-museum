@@ -1,0 +1,5054 @@
+{
+  "nodes": [
+    {
+      "id": "b2-evans-think-and-say",
+      "era": "golden",
+      "time": {
+        "label": "2007年（叶文洁被捕前夕）",
+        "year": 2007,
+        "approx": true
+      },
+      "seq": 0,
+      "title": "伊文斯与主：想与说不是同义词",
+      "summary": "“审判日”号船首，伊文斯与三体世界进行第二十二次实时对话。三体人困惑于人类文献，伊文斯用小红帽式的狼与外婆故事试探，终于明白三体人的思维对外完全透明、无法欺骗与伪装。对方由此意识到人类的计谋能力，留下最后一句“我害怕你们”，此后再无回音。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "trisolaris",
+        "eto"
+      ],
+      "characters": [
+        "evans",
+        "sophon"
+      ],
+      "places": [
+        "“审判日”号",
+        "太平洋"
+      ],
+      "exhibits": [
+        "judgment-day"
+      ],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "序章",
+        "lines": [
+          6021,
+          6151
+        ]
+      },
+      "quotes": [
+        {
+          "text": "它们原来不是同义词",
+          "line": 6045
+        },
+        {
+          "text": "我害怕你们。",
+          "line": 6149
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-cosmic-sociology",
+      "era": "golden",
+      "time": {
+        "label": "2007年（叶文洁被捕前夕）",
+        "year": 2007,
+        "approx": true
+      },
+      "seq": 1,
+      "title": "杨冬墓前：宇宙社会学的诞生",
+      "summary": "暮色中，社会学青年教师罗辑在杨冬墓前偶遇叶文洁。叶文洁建议他研究“宇宙社会学”，说出两条公理：生存是文明的第一需要；文明不断增长扩张而宇宙物质总量不变，并提到猜疑链与技术爆炸两个概念，随即走向她“最后的聚会”。一只褐蚁爬过墓碑上的字，与蜘蛛成为公理诞生的仅有地球见证者。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "red-coast",
+        "cosmos"
+      ],
+      "characters": [
+        "ye-wenjie",
+        "luo-ji",
+        "yang-dong"
+      ],
+      "places": [
+        "杨冬墓前"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "杨冬墓碑"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "序章",
+        "lines": [
+          5899,
+          6019
+        ]
+      },
+      "quotes": [
+        {
+          "text": "第一，生存是文明的第一需要；第二，文明不断增长和扩张，但宇宙中的物质总量保持不变。",
+          "line": 5991
+        },
+        {
+          "text": "它们是仅有的见证者",
+          "line": 6019
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-shi-qiang-leukemia",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元2年",
+        "year": 2,
+        "approx": true
+      },
+      "seq": 0,
+      "title": "史强因辐射患白血病",
+      "summary": "史强此前执行任务时受过核辐射，危机纪元2年发病，确诊白血病，上级已为他安排冬眠。危机3年他仍坚持亲自护送罗辑，下属提醒他早上牙龈出血又止不住了，劝他别再拖延，他却以命大为由，把家里和工作上的事先安排妥当。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "present"
+      ],
+      "characters": [
+        "shi-qiang"
+      ],
+      "places": [
+        "西山人防工事"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          7002,
+          7014
+        ]
+      },
+      "quotes": [
+        {
+          "text": "今儿早上你牙龈出血又止不住了",
+          "line": 7012
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-tang-carrier-recall",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 0,
+      "title": "“唐”号船坞：吴岳与章北海被调走",
+      "summary": "在尚未下水的“唐”号航空母舰船坞旁，舰长吴岳与政委章北海谈起父亲的病和彼此难以沟通的关系。一道紧急命令要两人立刻去总参报到，他们心照不宣：这艘航母的位置将永远空着，二人即将被调入新组建的太空军。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "wu-yue",
+        "zhang-beihai"
+      ],
+      "places": [
+        "“唐”号建造船坞"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "“唐”号航空母舰"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6161,
+          6202
+        ]
+      },
+      "quotes": [
+        {
+          "text": "看来，那一小片海面要一直空下去了",
+          "line": 6200
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-nmd-misfire",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 1,
+      "title": "NMD首次朝天拦截落空",
+      "summary": "美国国家导弹防御系统被紧急转向太空，作为人类第一个地球防御系统试运行，却把一块国际空间站丢失的旧反射膜误判为目标发射拦截弹。斐兹罗将军与技术人员在阿拉斯加和科罗拉多目睹一百五十万吨级核爆，意识到智子正源源不断抵达，这种防御形同儿戏。",
+      "weight": 1,
+      "form": "both",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "fitzroy"
+      ],
+      "places": [
+        "阿拉斯加格里利堡",
+        "科罗拉多NMD控制中心"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "NMD拦截导弹"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6204,
+          6276
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhang-yuanchao-retires",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 2,
+      "title": "北京老邻居的末世闲谈",
+      "summary": "退休工人张援朝和老邻居杨晋文、苗福全在家中看新闻、喝酒聊天。三体危机让普通人的生活骤然变调：报道里是丁仪等科学家的访谈，楼里冷冷清清，苗福全一进门便感叹苦日子就要来了，从此三位老人的日常串起了危机初年的民间视角。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "present"
+      ],
+      "characters": [
+        "zhang-yuanchao",
+        "yang-jinwen",
+        "miao-fuquan"
+      ],
+      "places": [
+        "北京"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6278,
+          6344
+        ]
+      },
+      "quotes": [
+        {
+          "text": "苦日子就要来了。",
+          "line": 6342
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-pobiren-lord-order",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 3,
+      "title": "主对破壁人二号：消灭罗辑",
+      "summary": "ETO遭重创后，准备自杀的“破壁人二号”突然重新收到智子打出的字幕。三体世界坦言害怕人类、视面壁计划如见毒蛇，思维透明度的差异使其更坚定了消灭人类的决心；主随即通过伊文斯留下的密信下达命令：除掉一个人，且不能显出是ETO所为——目标就是罗辑。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "trisolaris",
+        "eto"
+      ],
+      "characters": [
+        "pobiren-erhao",
+        "sophon",
+        "luo-ji"
+      ],
+      "places": [
+        "地下室"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6346,
+          6460
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这种思维透明度的差别，使我们更坚定了消灭人类的决心。",
+          "line": 6426
+        },
+        {
+          "text": "我们害怕你们。",
+          "line": 6382
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-space-force-founded",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 4,
+      "title": "中国太空军成立",
+      "summary": "常伟思将军召集首批三十名军官，宣布中国太空军次日正式成立，其中一半来自海军。他指出未来太空舰队更像海上舰队，并坦言基础研究至少要五十年，在座者大多看不到真正的太空战舰。章北海察觉到身旁的吴岳眼中有什么东西熄灭了。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "chang-weisi",
+        "zhang-beihai",
+        "wu-yue"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [
+        "中国太空军军徽"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6476,
+          6494
+        ]
+      },
+      "quotes": [
+        {
+          "text": "在人们的思想中，太空和海洋早就有联系了。",
+          "line": 6486
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-luo-ji-near-miss",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 5,
+      "title": "罗辑险遭“意外”车祸",
+      "summary": "罗辑与一夜情女友在酒店醒来，闲聊宇宙社会学与逃亡主义，分手时被她甩起的小包绊倒。就在此刻两车相撞，一辆躲闪的车冲向他们站立处，女孩当场身亡，罗辑却因这一跤捡回性命。后来他才知道这是ETO精心布置的“意外”。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "eto"
+      ],
+      "characters": [
+        "luo-ji"
+      ],
+      "places": [
+        "北京街头"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6720,
+          6828
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这一摔救了他的命。",
+          "line": 6824
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-escapism-outlawed",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 6,
+      "title": "联大宣布逃亡主义非法",
+      "summary": "张援朝在医院等待孙子出生时，从报纸上读到特别联大以压倒多数通过117号决议，宣布逃亡主义违反国际法。他此前买下的逃亡基金一夜作废，被邻居劝去报警。与此同时，地球上又有上万婴儿降生，黄金时代刚刚结束，艰难岁月正在展开。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "present"
+      ],
+      "characters": [
+        "zhang-yuanchao",
+        "yang-jinwen"
+      ],
+      "places": [
+        "北京医院"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6830,
+          6876
+        ]
+      },
+      "quotes": [
+        {
+          "text": "特别联大通过117号决议，宣布逃亡主义为非法",
+          "line": 6843
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-shi-qiang-meets-luo-ji",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 7,
+      "title": "地下室里，史强初见罗辑",
+      "summary": "车祸后罗辑被带进很深的地下室，以为自己成了凶杀案嫌疑人。来人自称前警察史强，一边递烟一边调侃他的风流史，却不肯透露缘由，只说要带他“上路”。从这一刻起，史强成为罗辑跨越两个世纪的保护者。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "present"
+      ],
+      "characters": [
+        "shi-qiang",
+        "luo-ji"
+      ],
+      "places": [
+        "西山防原子人防工事"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6878,
+          6920
+        ]
+      },
+      "quotes": [
+        {
+          "text": "以前是吧，我叫史强。",
+          "line": 6886
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhang-father-think",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 8,
+      "title": "病床前：“要多想”",
+      "summary": "加入太空军的章北海去看望病危的父亲，一位老海军将领。他终于问出整夜未眠才敢问的问题：今后该怎么办？父亲只回答“要多想”；再问想了以后呢，父亲说那以前要多想。章北海从中读懂了父亲与自己相同的判断，暗暗立下终生的决心。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai"
+      ],
+      "places": [
+        "医院病房"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          6922,
+          6964
+        ]
+      },
+      "quotes": [
+        {
+          "text": "要多想。",
+          "line": 6936
+        },
+        {
+          "text": "北海，我只能告诉你那以前要多想。",
+          "line": 6944
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-tang-debate",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 9,
+      "title": "小木船与航母之辩",
+      "summary": "罗辑的专机飞越海岸时，吴岳与章北海再次站在“唐”号船坞前。吴岳认定技术差距不可逾越；章北海举出木船击沉驱逐舰、骑兵胜坦克的战例，主张地球文明只需要一次例外，并宣称自己有的是胜利的信心。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "wu-yue",
+        "zhang-beihai"
+      ],
+      "places": [
+        "“唐”号建造船坞"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          7038,
+          7078
+        ]
+      },
+      "quotes": [
+        {
+          "text": "一次例外就够了。",
+          "line": 7062
+        },
+        {
+          "text": "我有的是胜利的信心。",
+          "line": 7074
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-defeatism-report",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 10,
+      "title": "章北海当众揭发吴岳失败主义",
+      "summary": "太空军工作会议上，章北海列举部队中失败主义的四种表现，并以吴岳为例当众剖析其技术情结与悲观。吴岳平静承认，自认已不适合留在太空军。众人对这种做法颇有微词，常伟思肯定了章北海的忧患意识，会议气氛一度紧张。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "wu-yue",
+        "chang-weisi"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          7160,
+          7208
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-dream-lover",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 11,
+      "title": "罗辑想象中的“梦中情人”",
+      "summary": "专机上，罗辑回忆起大学时女友白蓉让他写小说，他在脑海中塑造了一个女孩，越写越真，最终她在想象中“活”了过来，与他听课、共度新年、驾车迷路于华北山野。白蓉看出他已爱上自己的创造物，悄然离去；这份只存在于想象中的爱，成为他一生最投入的一次恋爱。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "bai-rong"
+      ],
+      "places": [
+        "专机上",
+        "华北山间"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          7210,
+          7528
+        ]
+      },
+      "quotes": [
+        {
+          "text": "像死去的太阳。",
+          "line": 7312
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-wallfacers-named",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 12,
+      "title": "面壁计划启动：四位面壁者",
+      "summary": "联合国特别联大上，秘书长萨伊阐述面壁计划：智子让人类一切透明，唯有个人内心是秘密，因此选出面壁者独自制订战略、不必解释、可调用巨大资源。她依次宣布泰勒、雷迪亚兹、希恩斯，最后手指向会场后排的罗辑——一个默默无闻的社会学教师。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "say",
+        "tyler",
+        "rey-diaz",
+        "hines",
+        "keiko-yamasuki",
+        "luo-ji",
+        "shi-qiang",
+        "kent"
+      ],
+      "places": [
+        "联合国总部"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          7530,
+          7692
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我们的秘密就是我们每个人的内心世界",
+          "line": 7652
+        },
+        {
+          "text": "第四位面壁者：罗辑。",
+          "line": 7690
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-luo-ji-shot",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 13,
+      "title": "拒绝使命后遇刺",
+      "summary": "罗辑当场拒绝面壁者使命，萨伊一口答应，他梦游般独自走出会场，在“铸剑为犁”雕塑旁的草地上中枪倒地。因穿着防弹衣只断了一根肋骨。凶手是ETO游击战专家，被“蛇眼”雷达定位抓获；他在病床前微笑着说罗辑“真幽默”，坚信他在演戏。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "eto"
+      ],
+      "characters": [
+        "luo-ji",
+        "say",
+        "shi-qiang"
+      ],
+      "places": [
+        "联合国总部草坪",
+        "医院"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "“铸剑为犁”雕塑"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          7748,
+          7878
+        ]
+      },
+      "quotes": [
+        {
+          "text": "幸亏我们在你后面布置了蛇眼",
+          "line": 7838
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-wallfacer-paradox",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 14,
+      "title": "“我们怎么知道您是不是在工作？”",
+      "summary": "罗辑发现拒绝无效：新闻照常称他为面壁者，警卫、联络员坎特一切照旧。在萨伊办公室，他忽然悟到面壁者身份的诡异逻辑——无论他做什么，包括拒绝，世界都会认为那是计划的一部分，这是一个不可撤销的使命。他在默思室的石床上决定，就把剩下的人生享受个够。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "say",
+        "kent",
+        "shi-qiang"
+      ],
+      "places": [
+        "联合国秘书长办公室",
+        "默思室"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          7880,
+          8026
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我们怎么知道您是不是在工作？",
+          "line": 7976
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-dream-place",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 15,
+      "title": "向PDC描绘梦想之地",
+      "summary": "面对PDC轮值主席伽尔宁，罗辑拒绝组建参谋部，只画出一幅梦想之地：雪山下亚热带气候的湖泊，湖水蓝得发黑，四周有森林与草原，湖边一座古典庄园。他要以面壁者的身份在那里“安度余生”，伽尔宁严肃地答应去找。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "garanin"
+      ],
+      "places": [
+        "联合国总部"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8028,
+          8098
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我爱人的眼睛是黑色的。",
+          "line": 8058
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-wallbreakers-appointed",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 16,
+      "title": "ETO册封破壁人",
+      "summary": "三体游戏中，秦始皇代表ETO新核心以长剑册封三位破壁人：冯·诺伊曼对泰勒、墨子对雷迪亚兹、亚里士多德对希恩斯。有人问罗辑的破壁人是谁，秦始皇说罗辑的破壁人就是他自己，他必须自己找出对主的威胁所在；连ETO也不知道这威胁是什么，只知道他是唯一被主直接下令杀死的人。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "eto",
+        "wallfacer"
+      ],
+      "characters": [
+        "pobiren-erhao",
+        "luo-ji",
+        "tyler",
+        "rey-diaz",
+        "hines"
+      ],
+      "places": [
+        "三体游戏"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8128,
+          8188
+        ]
+      },
+      "quotes": [
+        {
+          "text": "罗辑的破壁人就是他自己，他需要自己找出他对主的威胁所在。",
+          "line": 8178
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-victory-belief",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 17,
+      "title": "唯一举手的胜利主义者",
+      "summary": "太空军政治部会议上，常伟思问谁对胜利有坚定信心，只有章北海一人举手。他主张信念不能只建立在现有科学上，并在三种技术层次中选定最难的“高技术层次”作为唯一希望，被同僚讥为科幻爱好者。常伟思由此注意到军方与科技界缺乏沟通的问题。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "chang-weisi"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8190,
+          8274
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我选择的是胜利的唯一希望",
+          "line": 8252
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-taylor-ding-yi",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 18,
+      "title": "泰勒迎接丁仪：智子的封锁",
+      "summary": "泰勒在机场迎接从太空归来、躺在担架上不停抱怨的丁仪。丁仪带回的高能撞击实验结果证实，智子已全面干扰所有加速器，人类基础物理被锁死。泰勒正收集宏原子核、组建自己的太空力量，他的真实意图此时尚未显露。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "tyler",
+        "ding-yi"
+      ],
+      "places": [
+        "美国备用机场"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "宏原子核禁锢装置"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8400,
+          8484
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-hines-keiko-plan",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 19,
+      "title": "京都夜话：希恩斯夫妇的计划",
+      "summary": "山杉惠子深夜醒来，见失眠的希恩斯苦思战略。两人谈到技术无法突破智子封锁，便设想借助脑科学提升人类智力，让人类自己更聪明，哪怕需要一个世纪。希恩斯邀妻子随他一起去末日，惠子欣然答应——此时她还不知丈夫心底藏着什么。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "hines",
+        "keiko-yamasuki"
+      ],
+      "places": [
+        "京都"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8486,
+          8542
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-shi-xiaoming-prison",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 20,
+      "title": "史强探监史晓明",
+      "summary": "史强去看守所探望因诈骗老人逃亡基金被捕的儿子史晓明。他没有动手，只是冷静地告诉儿子罪有应得，叮嘱他在里面好好改造、别学坏。父子关系由此搁置，直到两个世纪后在新时代重逢。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "present"
+      ],
+      "characters": [
+        "shi-qiang",
+        "shi-xiaoming"
+      ],
+      "places": [
+        "看守所"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8580,
+          8604
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-taylor-kamikaze",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 21,
+      "title": "泰勒在鹿儿岛寻访神风",
+      "summary": "泰勒冒雨来到鹿儿岛，向防卫厅长官井上宏一提议组建一支以自我牺牲精神为核心的太空力量，被对方以历史敏感为由婉拒。他在海风中独行，想起神风队员的遗书，喃喃自语：妈妈，我将变成一只萤火虫。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "tyler"
+      ],
+      "places": [
+        "日本鹿儿岛"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8648,
+          8680
+        ]
+      },
+      "quotes": [
+        {
+          "text": "妈妈，我将变成一只萤火虫。",
+          "line": 8678
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-rey-diaz-sunphobia",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 22,
+      "title": "雷迪亚兹的超级氢弹与太阳恐惧",
+      "summary": "洛斯阿拉莫斯科学家艾伦向雷迪亚兹汇报：在天体物理学家科兹莫帮助下，他们要设计一种模仿恒星内部结构的超大当量氢弹，“一个小太阳”。白沙靶场日出时，艾伦吟出奥本海默的“我正变成死亡”，雷迪亚兹却突然惊恐地躲回车里，从此患上太阳恐惧症。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "rey-diaz"
+      ],
+      "places": [
+        "美国白沙靶场"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "恒星型氢弹"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8682,
+          8752
+        ]
+      },
+      "quotes": [
+        {
+          "text": "好像因为太阳。",
+          "line": 8744
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-shi-finds-her",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 23,
+      "title": "史强按描述寻找“她”",
+      "summary": "罗辑请远道而来的史强帮他找一个人：没有姓名国籍，只存在于他的描述里。史强凭刑侦经验从只言片语中推断出她的教养、出身与性情，罗辑惊为知己。坎特质疑用面壁者资源找梦中情人荒唐，史强却开导他：面壁者本来就该是这样，接着把找人的事交给了PDC。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "shi-qiang",
+        "luo-ji",
+        "kent"
+      ],
+      "places": [
+        "北欧湖畔庄园"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8754,
+          8934
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhuang-yan-arrives",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 24,
+      "title": "庄颜走进雨夜的庄园",
+      "summary": "一个雨夜，刚从中央美院国画专业毕业的庄颜被送到庄园，与罗辑想象中的女孩惊人吻合。她说不知道这是哪儿更好，一知道在哪儿世界就变小了。两人渡湖、穿林、上雪山，途中罗辑接到史强告别电话。雪线上，罗辑告诉她：成为世界上最幸福快乐的女孩儿，就是面壁计划的一部分。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "zhuang-yan",
+        "luo-ji",
+        "shi-qiang"
+      ],
+      "places": [
+        "北欧湖畔庄园",
+        "雪山"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          8984,
+          9324
+        ]
+      },
+      "quotes": [
+        {
+          "text": "一知道在哪儿，世界好像就变小了。",
+          "line": 9058
+        },
+        {
+          "text": "你成为世界上最幸福最快乐的女孩儿，是面壁计划的一部分。",
+          "line": 9294
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-shi-qiang-hibernates",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 25,
+      "title": "史强进入冬眠",
+      "summary": "罗辑与庄颜驱车前往雪山的路上接到史强的电话：他因当年执行任务受核辐射得了白血病，要“睡长觉”去未来治病。罗辑愧疚自己耽误了他，史强只说都是工作，并嘱咐罗辑好好对待庄颜。庄颜说史叔叔是个好人。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "present",
+        "wallfacer"
+      ],
+      "characters": [
+        "shi-qiang",
+        "luo-ji",
+        "zhuang-yan"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          9184,
+          9216
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我得了白血病，到未来去治。",
+          "line": 9196
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-taylor-cave-hatred",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 26,
+      "title": "泰勒在山洞求见老人",
+      "summary": "泰勒被蒙眼带进一个山洞，拜见一位病榻上的恐怖组织领袖，请求他把组织保存四个世纪。老人以阿西莫夫的谢顿计划调侃，并指出维系这种组织的不是武器和金钱，而是仇恨，而三体危机恰恰让仇恨消散。泰勒怅然而归，又念起“我将变成萤火虫”。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "tyler"
+      ],
+      "places": [
+        "山洞"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          9326,
+          9416
+        ]
+      },
+      "quotes": [
+        {
+          "text": "仇恨。",
+          "line": 9386
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-louvre-gaze",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 27,
+      "title": "卢浮宫：目光的语言",
+      "summary": "罗辑与庄颜夜游卢浮宫。站在蒙娜丽莎前，庄颜联想到面壁者那不可捉摸的微笑，又提议创造一种只用目光交流的语言。两人背靠背转身对视，试着用眼神传递信息，在笑场与凝视之间，罗辑感到自己站在悬崖之巅，彻底坠入爱河。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "zhuang-yan"
+      ],
+      "places": [
+        "巴黎卢浮宫"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "卢浮宫金字塔"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          9418,
+          9570
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-hubble-sees-fleet",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元3年",
+        "year": 3
+      },
+      "seq": 28,
+      "title": "哈勃二号看到三体舰队",
+      "summary": "斐兹罗将军要求林格博士立刻用哈勃二号观测三体世界。行星看不到，镜头里却出现一片刷子状的痕迹：三体舰队穿过星际尘埃留下的航迹，约有一千根。入侵最终被证实，人类最后的幻想熄灭，艰难时世开始，恍惚间五年过去。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "trisolaris",
+        "fleet"
+      ],
+      "characters": [
+        "fitzroy",
+        "ringier"
+      ],
+      "places": [
+        "哈勃二号控制中心"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "哈勃二号太空望远镜",
+        "三体舰队航迹“刷子”"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "上部 面壁者【危机纪元3年】",
+        "lines": [
+          9572,
+          9686
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我数了，约有一千根。",
+          "line": 9676
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-reinforce-future-proposal",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 0,
+      "title": "章北海提出“增援未来”",
+      "summary": "在太空军作战室的立体星图前，章北海向常伟思坦陈：基础研究进展缓慢，未来部队里失败主义可能更严重，而那时已无合格的政工干部。他建议让一批信念坚定的政工干部冬眠，直接增援未来。常伟思沉默良久，看穿了他话里的真实意图。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "chang-weisi"
+      ],
+      "places": [
+        "太空军作战室"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          9751,
+          9799
+        ]
+      },
+      "quotes": [
+        {
+          "text": "增援未来！",
+          "line": 9787
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-taylor-broken",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 1,
+      "title": "泰勒被破壁：量子幽灵舰队",
+      "summary": "一个卑微的访客自称泰勒的破壁人。他揭穿泰勒的真实战略：以球状闪电把太空军人转化为宏观量子态，组建一支“量子幽灵”舰队，并在末日决战前先用球状闪电消灭人类自己的舰队，让其投向三体。泰勒在精神上被斩首，最后的自我牺牲构想也化为乌有。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "eto"
+      ],
+      "characters": [
+        "tyler"
+      ],
+      "places": [
+        "泰勒家中"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "球状闪电武器"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          9845,
+          9907
+        ]
+      },
+      "quotes": [
+        {
+          "text": "屠刀落下，泰勒仍沉默着，但他在精神上已身首异处。",
+          "line": 9885
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-taylor-suicide",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 2,
+      "title": "泰勒在湖边自杀",
+      "summary": "泰勒来到罗辑的庄园，看到他与庄颜和孩子过着天伦之乐，向他讲述了自己被破壁和被PDC、民众唾弃的经过，并怀疑罗辑的享乐也是计划。罗辑无言以对，劝他休息。片刻后湖边传来一声枪响。当夜庄颜问起，罗辑觉察到自己的幸福已被外部世界侵入。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "tyler",
+        "luo-ji",
+        "zhuang-yan"
+      ],
+      "places": [
+        "北欧湖畔庄园"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          9801,
+          10005
+        ]
+      },
+      "quotes": [
+        {
+          "text": "那是来自湖边的一声枪响。",
+          "line": 9973
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-hearing-hibernation",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 3,
+      "title": "希恩斯与雷迪亚兹冬眠",
+      "summary": "第八十九次面壁计划听证会上，希恩斯与雷迪亚兹的计划都卡在计算能力上：前者要模拟大脑，后者要模拟恒星型氢弹，而智子锁死了基础研究，所需的计算机还要二十年。两人决定冬眠等待，与会者松了一口气，几天后他们在绝密地下建筑中入眠。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "hines",
+        "rey-diaz"
+      ],
+      "places": [
+        "联合国总部"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10007,
+          10041
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我也决定冬眠。",
+          "line": 10031
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhuang-yan-taken",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 4,
+      "title": "庄颜与孩子“在末日等你”",
+      "summary": "罗辑从不祥的梦中醒来，庄颜和孩子已不见踪影。萨伊在门廊告诉他：PDC让她们冬眠，在末日等他，以此逼他工作。罗辑愤怒地得知庄颜确实是被找来的，但她的感情是真实的。萨伊说出被选中的唯一理由：全人类中，三体文明只要杀他一个人。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "zhuang-yan",
+        "say"
+      ],
+      "places": [
+        "北欧湖畔庄园"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10043,
+          10199
+        ]
+      },
+      "quotes": [
+        {
+          "text": "她们在末日等你。",
+          "line": 10065
+        },
+        {
+          "text": "因为在全人类中，你是唯一一个三体文明要杀的人。",
+          "line": 10151
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-high-frontier",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 5,
+      "title": "“高边疆”号：章北海首次进入太空",
+      "summary": "常伟思在“高边疆”号空天飞机下为章北海送行，并暗示组织已认可他的长远考虑。机上与他同座的是丁仪，后者感叹智子胜利了，空间高能物理项目已停。飞机甩掉助推器冲出大气层时，章北海在心中对父亲说：爸爸，我走出了第一步。",
+      "weight": 1,
+      "form": "both",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "chang-weisi",
+        "ding-yi"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [
+        "“高边疆”号空天飞机"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10201,
+          10293
+        ]
+      },
+      "quotes": [
+        {
+          "text": "爸爸，我走出了第一步。",
+          "line": 10291
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-light-cone",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 6,
+      "title": "光锥之内就是命运",
+      "summary": "五年来斐兹罗每天守在哈勃二号旁，等待三体舰队穿越下一片“雪地”。他与林格谈起光的传播：人类只能看到四年前的舰队，一切都被限制在光锥之中。斐兹罗说光锥之内就是命运，林格补充，智子能在光锥之外改变命运。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "trisolaris",
+        "cosmos"
+      ],
+      "characters": [
+        "fitzroy",
+        "ringier"
+      ],
+      "places": [
+        "哈勃二号控制中心"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10295,
+          10327
+        ]
+      },
+      "quotes": [
+        {
+          "text": "光锥之内就是命运。",
+          "line": 10317
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-ice-lake-epiphany",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 7,
+      "title": "冰湖坠落，看见宇宙真相",
+      "summary": "失去妻女的冬天，罗辑一遍遍回想叶文洁的话，从两条公理与“猜疑链”“技术爆炸”出发推演宇宙图景。一个寒夜他走上冰封湖面，冰面破裂坠入湖水，刺骨寒冷中他看到了宇宙的真相。爬上冰面后他对自己说出：面壁者罗辑，我是你的破壁人。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "cosmos"
+      ],
+      "characters": [
+        "luo-ji",
+        "ye-wenjie"
+      ],
+      "places": [
+        "北欧湖畔庄园冰湖"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10329,
+          10426
+        ]
+      },
+      "quotes": [
+        {
+          "text": "就在这死寂的冷黑之间，他看到了宇宙的真相。",
+          "line": 10419
+        },
+        {
+          "text": "面壁者罗辑，我是你的破壁人。",
+          "line": 10425
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-bunker-coordinates",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 8,
+      "title": "地下掩体：询问恒星坐标",
+      "summary": "罗辑要求转移到最安全的地方，被送往一处深埋地下的防核掩体，由张翔负责安保。他请来林格，询问如何用一组恒星的相对位置向宇宙标明某颗恒星，并挑出距太阳四十九点五光年、带行星的187J3X1，请林格画出示意图。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "cosmos"
+      ],
+      "characters": [
+        "luo-ji",
+        "ringier",
+        "kent",
+        "zhang-xiang"
+      ],
+      "places": [
+        "中国某地下掩体"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10429,
+          10561
+        ]
+      },
+      "quotes": [
+        {
+          "text": "187J3X1，距太阳49.5光年",
+          "line": 10525
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-curse-hearing",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 9,
+      "title": "听证会：对187J3X1的咒语",
+      "summary": "在视频听证会上，罗辑提交了他的计划：借太阳放大功率，向宇宙发出一组位置信息，称之为针对187J3X1恒星的“咒语”，效果要至少五十年后才能观测到。各国代表嘲讽他是“躲在地窖中的神”，罗辑则要求发出咒语后让他冬眠，等观测到作用时再唤醒他。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "cosmos"
+      ],
+      "characters": [
+        "luo-ji",
+        "kent"
+      ],
+      "places": [
+        "地下掩体",
+        "联合国总部"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10627,
+          10725
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这是一句咒语。",
+          "line": 10679
+        },
+        {
+          "text": "躲在地窖中的神。",
+          "line": 10707
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-luo-ji-hibernates",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元8年",
+        "year": 8
+      },
+      "seq": 10,
+      "title": "基因导弹与罗辑冬眠",
+      "summary": "准备冬眠期间，罗辑染上一种看似普通的“轻流感”，实为针对他基因定制的基因导弹，病情急剧恶化。张翔痛悔史强不在，专家组只能立刻让他冬眠。在冰冷的意识中，他看到庄颜抱着孩子走在雪原。两天后，一束电波经太阳放大，把咒语送入宇宙。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "eto"
+      ],
+      "characters": [
+        "luo-ji",
+        "zhang-xiang",
+        "kent",
+        "zhuang-yan"
+      ],
+      "places": [
+        "地下掩体"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元8年】",
+        "lines": [
+          10727,
+          10768
+        ]
+      },
+      "quotes": [
+        {
+          "text": "携带着面壁者罗辑的咒语，以光速飞向宇宙",
+          "line": 10763
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-ten-probes",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元12年",
+        "year": 12
+      },
+      "seq": 0,
+      "title": "“刷子”里多出十根：十个探测器",
+      "summary": "三体舰队穿越第二片星际尘埃，哈勃二号再次捕捉到航迹，林格指出其中十根加速更快，是舰队提前派出的十个探测器，将比舰队早一个半世纪抵达。斐兹罗推算出发射日正是四年前罗辑提出咒语的那天，三体世界当时第二次下令消灭罗辑。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "trisolaris",
+        "wallfacer"
+      ],
+      "characters": [
+        "fitzroy",
+        "ringier",
+        "luo-ji"
+      ],
+      "places": [
+        "哈勃二号控制中心"
+      ],
+      "exhibits": [
+        "droplet"
+      ],
+      "candidates": [
+        "三体探测器航迹"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元12年】",
+        "lines": [
+          10770,
+          10845
+        ]
+      },
+      "quotes": [
+        {
+          "text": "十个探测器。",
+          "line": 10795
+        },
+        {
+          "text": "就在那时，三体世界第二次向ETO发出了消灭罗辑的指令。",
+          "line": 10819
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-space-elevator",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元12年",
+        "year": 12
+      },
+      "seq": 1,
+      "title": "天梯三号与配给时代",
+      "summary": "张援朝、杨晋文、苗福全一起看天梯三号太空电梯试运行直播，与此同时粮食定量和配给票证重返生活。三位老人谈起身后事：杨晋文想让骨灰飞出太阳系，苗福全打算葬进深矿井，张援朝则默然不语。",
+      "weight": 1,
+      "form": "both",
+      "storylines": [
+        "present",
+        "fleet"
+      ],
+      "characters": [
+        "zhang-yuanchao",
+        "yang-jinwen",
+        "miao-fuquan"
+      ],
+      "places": [
+        "北京"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "天梯三号太空电梯",
+        "粮票与工业券"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元12年】",
+        "lines": [
+          10847,
+          10929
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-fusion-debate",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元12年",
+        "year": 12
+      },
+      "seq": 2,
+      "title": "雪中核聚变基地：工质还是无工质",
+      "summary": "章北海在三号核聚变实验基地找到丁仪。可控核聚变即将突破，航天界正分成工质推进与无工质辐射推进两派，前者路线成熟，后者才可能造出真正的恒星际战舰。章北海认定若工质派占上风，人类将错过唯一的机会。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "ding-yi"
+      ],
+      "places": [
+        "三号核聚变实验基地"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "托卡马克聚变装置"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元12年】",
+        "lines": [
+          10931,
+          10973
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-meteorite-bullets",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元12年",
+        "year": 12
+      },
+      "seq": 3,
+      "title": "陨石子弹",
+      "summary": "被选为第一批增援未来特遣队指挥官后，章北海走进胡同深处一位退伍军人的陨石收藏馆，高价买下几块铁陨石，又到模型车间亲手把它们加工成手枪弹头。这批来自太空的子弹，将让一桩谋杀看起来像自然事故。",
+      "weight": 1,
+      "form": "3d",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai"
+      ],
+      "places": [
+        "北京胡同四合院",
+        "模型制作车间"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "陨石弹头",
+        "2010型手枪"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元12年】",
+        "lines": [
+          10975,
+          11051
+        ]
+      },
+      "quotes": [],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhang-assassination",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元12年",
+        "year": 12
+      },
+      "seq": 4,
+      "title": "章北海太空暗杀工质派专家",
+      "summary": "章北海悬浮在黄河空间站外五公里处，趁三位工质推进派核心专家在舱外合影，用装填陨石弹头的手枪向他们射出三十发子弹。子弹在真空中笔直飞行，击穿航天服，现场众人惊呼“陨石雨”。三位开启太空时代黎明的元老殒命，无工质辐射推进路线从此占据上风。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai"
+      ],
+      "places": [
+        "黄河空间站"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "黄河空间站",
+        "陨石弹头"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元12年】",
+        "lines": [
+          11053,
+          11111
+        ]
+      },
+      "quotes": [
+        {
+          "text": "陨石雨！",
+          "line": 11105
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-reinforce-future-depart",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元12年",
+        "year": 12
+      },
+      "seq": 5,
+      "title": "增援未来特遣队告别",
+      "summary": "增援未来的政工特遣队启程前往冬眠地，常伟思到机场送行，把一封写给未来继任者的信交给章北海。人人明白这是永别，一向冷峻的章北海也动了感情。常伟思说此生能相聚已很幸运，飞机消失在苍白的天空中。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "chang-weisi"
+      ],
+      "places": [
+        "机场"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元12年】",
+        "lines": [
+          11143,
+          11163
+        ]
+      },
+      "quotes": [
+        {
+          "text": "此生能相聚已经很幸运了，代我们向未来的同志问好吧。",
+          "line": 11153
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-hines-rey-woken",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年",
+        "year": 20
+      },
+      "seq": 0,
+      "title": "希恩斯与雷迪亚兹被唤醒",
+      "summary": "希恩斯和雷迪亚兹被告知所需的计算机已经出现，提前苏醒。希恩斯走进雾气弥漫的研究中心，与已显老态的山杉惠子重逢。她用性能万倍于从前的超级计算机，把一个人脑模拟成悬浮在雾中的星海全息图，每颗星都是一个神经元——那是她自己的大脑。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "hines",
+        "keiko-yamasuki",
+        "rey-diaz"
+      ],
+      "places": [
+        "大脑模拟研究中心"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "大脑全息星海"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11165,
+          11244
+        ]
+      },
+      "quotes": [
+        {
+          "text": "每一颗星星就是一个神经元。",
+          "line": 11230
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-mental-seal",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年",
+        "year": 20
+      },
+      "seq": 1,
+      "title": "“水是剧毒的”：思想钢印诞生",
+      "summary": "思维研究中，一名受试者在实验后突然恐水，坚信水有剧毒。希恩斯发现解析摄像机的强化扫描在他判断命题“水是剧毒的”时，直接改写了大脑的判断回路，使信念不经思考即被确立。他亲自接受同样的扫描验证，思想钢印由此诞生。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "hines",
+        "keiko-yamasuki"
+      ],
+      "places": [
+        "思维研究项目中心"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "解析摄像机"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11246,
+          11364
+        ]
+      },
+      "quotes": [
+        {
+          "text": "命题5号：水是剧毒的",
+          "line": 11325
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-seal-debate",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年",
+        "year": 20
+      },
+      "seq": 2,
+      "title": "常伟思拒绝与“信念中心”获批",
+      "summary": "工质飞船纷纷亮相之际，希恩斯向常伟思推荐思想钢印，可为太空军植入胜利信念，被常伟思以《发条橙》般的思想控制为由拒绝。PDC听证会上各国激烈反对，希恩斯巧妙辩称钢印只用于唯一命题、完全自愿，最终获准建立“信念中心”。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "fleet"
+      ],
+      "characters": [
+        "hines",
+        "chang-weisi",
+        "keiko-yamasuki"
+      ],
+      "places": [
+        "太空军司令部",
+        "联合国总部"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11366,
+          11490
+        ]
+      },
+      "quotes": [
+        {
+          "text": "思想钢印就是思想控制。",
+          "line": 11476
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-belief-center",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年",
+        "year": 20
+      },
+      "seq": 3,
+      "title": "信念中心：吴岳来求信仰",
+      "summary": "信念中心门前立着缩小的自由女神像。前太空军上校吴岳来访，他已五十一岁，只想获得对上帝的信仰以求安宁，被依规拒绝；希恩斯追出门，给他看自己想打的命题“上帝死了”。随后四名军官自愿打上胜利信念的钢印，一周内申请者猛增。希恩斯夫妇决定前往未来。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "wallfacer",
+        "fleet"
+      ],
+      "characters": [
+        "wu-yue",
+        "hines",
+        "keiko-yamasuki"
+      ],
+      "places": [
+        "信念中心"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "思想钢印操作台",
+        "信念碑"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11492,
+          11658
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我叫吴岳，我来获取信仰。",
+          "line": 11553
+        },
+        {
+          "text": "上帝死了。",
+          "line": 11605
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-keiko-realizes",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年（半年后）",
+        "year": 20,
+        "approx": true
+      },
+      "seq": 4,
+      "title": "冬眠那一刻，惠子醒悟",
+      "summary": "半年后，山杉惠子进入冬眠。如同当年罗辑坠入冰湖，极寒滤去纷繁思绪，她脑中一条线索突然无比清晰，想喊停冬眠却已失声，眼中透出惊惧与绝望。操作人员以为只是神经反射。两个世纪后人们才知道她看穿了什么。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "keiko-yamasuki",
+        "hines"
+      ],
+      "places": [
+        "冬眠中心"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11660,
+          11666
+        ]
+      },
+      "quotes": [
+        {
+          "text": "超低温已经渗入她的肌体，她失去了发声的能力",
+          "line": 11662
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-mercury-test",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年",
+        "year": 20
+      },
+      "seq": 5,
+      "title": "水星上的恒星型氢弹试验",
+      "summary": "雷迪亚兹不顾各国疑虑，坚持在水星地层中试验他的恒星型氢弹，并要求尽可能多地制造。黎明起爆时，水星大地如绸缎般波动，隆起一座山峰后炸开，部分岩石被抛出水星。人类在悬浮于太阳火海之上的石块上，又种下一颗小太阳。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "rey-diaz"
+      ],
+      "places": [
+        "水星"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "恒星型氢弹"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11668,
+          11730
+        ]
+      },
+      "quotes": [
+        {
+          "text": "就在这块悬浮于太阳火海之上的坚硬大石块上，人类又种下一颗小太阳。",
+          "line": 11716
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-rey-diaz-broken",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年",
+        "year": 20
+      },
+      "seq": 6,
+      "title": "雷迪亚兹被破壁：同归于尽",
+      "summary": "一个帅气的中年人闯进雷迪亚兹的地下室，自称他的破壁人。他揭穿真相：雷迪亚兹的战略是在水星大量部署恒星型氢弹，炸出巨量物质改变水星轨道使其坠入太阳，引发连锁反应毁灭太阳系，以此要挟三体与人类同归于尽。暴怒的雷迪亚兹命警卫杀他，警卫却拒绝执行。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "eto"
+      ],
+      "characters": [
+        "rey-diaz",
+        "pobiren-erhao"
+      ],
+      "places": [
+        "雷迪亚兹的地下室"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11732,
+          11856
+        ]
+      },
+      "quotes": [
+        {
+          "text": "最先死的是你。",
+          "line": 11846
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-cradle-and-stones",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年",
+        "year": 20
+      },
+      "seq": 7,
+      "title": "摇篮系统与故国的石头",
+      "summary": "听证会要追究雷迪亚兹的反人类罪，他亮出手腕上的“摇篮”反触发系统，声称自己一死，水星核弹即会引爆，借此脱身回到委内瑞拉。机上他坦言根本没有什么装置。在加拉加斯，迎接他的人民向他投掷石块，一位老妇人骂他要杀自己的孙子，雷迪亚兹被乱石砸死。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "rey-diaz",
+        "garanin"
+      ],
+      "places": [
+        "联合国总部",
+        "委内瑞拉加拉加斯"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "“摇篮”反触发装置"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          11858,
+          12008
+        ]
+      },
+      "quotes": [
+        {
+          "text": "恶人，你要杀所有的人，那里面可是有我的孙子，你竟想杀我的孙子！",
+          "line": 12004
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-time-passes",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元20年起",
+        "year": 20,
+        "approx": true
+      },
+      "seq": 8,
+      "title": "时间之刃：黄金时代远去",
+      "summary": "水星核试验当年，常伟思退役，坦承对胜利没有信心，六十八岁时病逝；吴岳在七十七岁孤独离世，两人临终都念着章北海。萨伊发起人类纪念工程；伽尔宁与坎特隐居北欧庄园；张援朝、杨晋文、苗福全各自走完一生；丁仪年过七十后冬眠。一个世纪后，经历过黄金时代的人都离开了。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "present",
+        "fleet"
+      ],
+      "characters": [
+        "chang-weisi",
+        "wu-yue",
+        "say",
+        "garanin",
+        "kent",
+        "fitzroy",
+        "ringier",
+        "zhang-yuanchao",
+        "yang-jinwen",
+        "miao-fuquan",
+        "ding-yi"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "中部 咒语【危机纪元20年】",
+        "lines": [
+          12010,
+          12032
+        ]
+      },
+      "quotes": [
+        {
+          "text": "唯一不可阻挡的是时间",
+          "line": 12010
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhang-wife-dies",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元47年",
+        "year": 47
+      },
+      "seq": 0,
+      "title": "章北海的妻子去世",
+      "summary": "章北海冬眠时，妻子和女儿都没有随行，她们认为他抛下家人奔赴黑暗的未来是不负责任，甚至不再回家住。危机纪元47年，他的妻子在大低谷中去世。这是他在两个世纪后向东方延绪平静讲述的往事。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "dongfang-yanxu"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13419,
+          13429
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我妻子是在危机47年去世的，女儿在81年去世。",
+          "line": 13427
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhang-daughter-dies",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元81年",
+        "year": 81
+      },
+      "seq": 0,
+      "title": "章北海的女儿去世",
+      "summary": "章北海的女儿同样经历了大低谷，于危机纪元81年去世。两个世纪后，东方延绪问他觉得自己的眼睛是否好看，他从容答道：像我女儿的眼睛。随后才说起妻女早已不在人世。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "dongfang-yanxu"
+      ],
+      "places": [],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13419,
+          13429
+        ]
+      },
+      "quotes": [
+        {
+          "text": "像我女儿的眼睛。",
+          "line": 13419
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-187j3x1-destroyed",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元154年",
+        "year": 154
+      },
+      "seq": 0,
+      "title": "187J3X1被光粒摧毁",
+      "summary": "罗辑的咒语发出约一个半世纪后，一个接近光速的物体击中了处于稳定期的恒星187J3X1，将其连同行星彻底摧毁。由于光速限制，这一幕要到半个世纪后才被人类看见，而当时几乎没人再关注那颗星。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "cosmos",
+        "wallfacer"
+      ],
+      "characters": [],
+      "places": [
+        "187J3X1星系"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "光粒"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          15296,
+          15310
+        ]
+      },
+      "quotes": [
+        {
+          "text": "五十一年前，一年前被观测到",
+          "line": 15304
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-ding-yi-wakes",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元198年",
+        "year": 198
+      },
+      "seq": 0,
+      "title": "丁仪苏醒，任教北大",
+      "summary": "对物理突破完全绝望而冬眠的丁仪苏醒，在北京大学物理系任教。他早早向舰队申请，要在三体探测器被拦截后成为第一个零距离考察它的人，屡遭拒绝，直到扬言要死在三大舰队司令面前才获批准。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "ding-yi"
+      ],
+      "places": [
+        "北京大学"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13877,
+          13889
+        ]
+      },
+      "quotes": [
+        {
+          "text": "丁仪是七年前苏醒的，一直在北京大学物理系任教。",
+          "line": 13887
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-187j3x1-observed",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元204年",
+        "year": 204
+      },
+      "seq": 0,
+      "title": "人类观测到187J3X1被毁",
+      "summary": "五十光年外恒星被高速物体击毁的影像传到太阳系并被记录下来，但没人注意。直到一年后，舰队联席会议中有人翻查面壁计划旧档，才发现咒语早已“生效”，这一发现彻底改写了罗辑的命运。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "cosmos",
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji"
+      ],
+      "places": [
+        "太阳系观测站"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          15296,
+          15310
+        ]
+      },
+      "quotes": [
+        {
+          "text": "187J3X1恒星被摧毁了。",
+          "line": 15300
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-luo-ji-wakes",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 0,
+      "title": "罗辑苏醒：地下的新世界",
+      "summary": "罗辑在危机纪元205年苏醒，同病房的冬眠者熊文告诉他人类舰队强大、三体人即将求和。他惊讶于合成食品与无处不在的电力，被护士带上观景走廊：北京已迁入地下千米，天空是投影，树形建筑遮天蔽日，飞车穿梭。这是一个充满自信的美丽新世界。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji"
+      ],
+      "places": [
+        "北京地下城"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "树形建筑",
+        "地下城穹顶"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          12084,
+          12373
+        ]
+      },
+      "quotes": [
+        {
+          "text": "现在是危机纪元205年，自己已经冬眠了一百八十五年。",
+          "line": 12095
+        },
+        {
+          "text": "天是假的，太阳也是假的。",
+          "line": 12345
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-wallfacer-cancelled",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 1,
+      "title": "面壁计划被取消",
+      "summary": "舰队特派员本·乔纳森向罗辑介绍新时代：国家衰落，三大舰队成为独立政治实体。远程听证会上，刚苏醒的希恩斯调侃他诅咒的星球仍在运行，联合国全票通过取消面壁计划，罗辑与希恩斯的面壁者身份就此终结。随后史强出现，接他出院。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "jonathan",
+        "hines",
+        "keiko-yamasuki",
+        "shi-qiang"
+      ],
+      "places": [
+        "北京地下城"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          12375,
+          12505
+        ]
+      },
+      "quotes": [
+        {
+          "text": "您诅咒的那颗行星还围绕着那颗恒星在运行",
+          "line": 12417
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-hines-exposed",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 2,
+      "title": "山杉惠子当众破壁希恩斯",
+      "summary": "听证会结束前，山杉惠子当众揭发丈夫：希恩斯是根深蒂固的失败主义者和逃亡主义者，他在思想钢印的几亿行代码中改了一个正负号，让许多人被植入的不是胜利信念而是失败信念。希恩斯承认，却说自己也打了钢印，坚信所做的一切都是正确的。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "fleet"
+      ],
+      "characters": [
+        "keiko-yamasuki",
+        "hines"
+      ],
+      "places": [
+        "联合国听证会（全息）"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          12507,
+          12609
+        ]
+      },
+      "quotes": [
+        {
+          "text": "一个小小的正负号",
+          "line": 12579
+        },
+        {
+          "text": "我在面壁计划中所做的一切都是正确的。",
+          "line": 12593
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-killer-attacks",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 3,
+      "title": "一天六次的追杀",
+      "summary": "罗辑发现自己成了有钱人，与史强在地下城闲逛，却接连遭遇坠落的飞车、失控的机器人服务员、被调包的短期冬眠药等“意外”，靠史强一次次救下。数字警察查明这是一个世纪前ETO留下、专门针对他的网络病毒KILLER第5.2版，建议他到地面上暂避。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "eto",
+        "present"
+      ],
+      "characters": [
+        "luo-ji",
+        "shi-qiang"
+      ],
+      "places": [
+        "北京地下城"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          12611,
+          13051
+        ]
+      },
+      "quotes": [
+        {
+          "text": "KILLER第5.2版。",
+          "line": 13015
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhang-reports",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 4,
+      "title": "章北海向亚洲舰队报到",
+      "summary": "增援未来特遣一队指挥官章北海在木星基地向亚洲舰队司令报到。司令说，失败主义早已消失，原本以为不再需要他们；但思想钢印族隐藏在舰队中且身份不明，而他们冬眠时钢印尚不存在，因此是可靠的。章北海被派往战舰担任执行舰长。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai"
+      ],
+      "places": [
+        "亚洲舰队木星基地"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13053,
+          13149
+        ]
+      },
+      "quotes": [
+        {
+          "text": "增援未来特遣一队指挥官章北海报到！",
+          "line": 13053
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-natural-selection-command",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 5,
+      "title": "登上“自然选择”号",
+      "summary": "交通艇飞过亚洲舰队的木星军港，章北海陶醉于群山般的舰群。他登上亚洲舰队最先进的恒星级战舰“自然选择”号，全舰官兵在失重中列成方阵迎接，年轻美丽的舰长东方延绪向这位“前辈”敬礼。他成为该舰执行舰长。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "dongfang-yanxu"
+      ],
+      "places": [
+        "“自然选择”号",
+        "木星军港"
+      ],
+      "exhibits": [
+        "natural-selection"
+      ],
+      "candidates": [
+        "恒星级战舰编队"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13151,
+          13187
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我是'自然选择'号舰长东方延绪。",
+          "line": 13185
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-new-life-village",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 6,
+      "title": "新生活五村与大低谷往事",
+      "summary": "史强与罗辑来到黄沙漫天的地面，见到已比父亲老、仅小五岁的史晓明。冬眠者聚居的新生活五村里，人们讲起大低谷：环境崩溃、饥荒、人口锐减，直到“给岁月以文明，而不是给文明以岁月”的理念唤醒世界，第二次启蒙后技术大爆发。罗辑随后在此定居。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "present",
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "shi-qiang",
+        "shi-xiaoming"
+      ],
+      "places": [
+        "华北沙漠",
+        "新生活五村"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "大低谷纪念碑"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13189,
+          13331
+        ]
+      },
+      "quotes": [
+        {
+          "text": "给岁月以文明，而不是给文明以岁月。",
+          "line": 13301
+        },
+        {
+          "text": "给岁月以文明，给时光以生命。",
+          "line": 13329
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-zhang-dongfang-bridge",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 7,
+      "title": "“自然选择”号上的师徒",
+      "summary": "东方延绪教章北海操作舰上高度自动化的指挥系统，他用笔在本子上一一记下，学得极快。两人谈起海军传统、舰队里的钢印族与审查，以及他留在过去的妻女。章北海忽然轻声说：如果有一天我不得不杀了你，请原谅。东方只当玩笑。",
+      "weight": 1,
+      "form": "both",
+      "storylines": [
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "dongfang-yanxu"
+      ],
+      "places": [
+        "“自然选择”号"
+      ],
+      "exhibits": [
+        "natural-selection"
+      ],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13333,
+          13451
+        ]
+      },
+      "quotes": [
+        {
+          "text": "如果有一天我不得不杀了你，请原谅。",
+          "line": 13439
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-probe-dust-cloud",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 8,
+      "title": "探测器熄灭与尘埃云追踪",
+      "summary": "林格-斐兹罗监测站发现领先的三体探测器关闭发动机、失去踪迹。肯博士想到用前战争时期遗留的恒星型氢弹在其航线上炸开油膜物质，造出比太阳还大的尘埃云，让探测器留下尾迹。“蓝影”号据此追上目标，却发现它重新开机减速，要留在太阳系。",
+      "weight": 1,
+      "form": "both",
+      "storylines": [
+        "trisolaris",
+        "fleet"
+      ],
+      "characters": [],
+      "places": [
+        "林格-斐兹罗监测站",
+        "海王星轨道"
+      ],
+      "exhibits": [
+        "droplet"
+      ],
+      "candidates": [
+        "林格-斐兹罗监测站",
+        "“蓝影”号飞船"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13453,
+          13531
+        ]
+      },
+      "quotes": [
+        {
+          "text": "三体舰队探测器熄灭了！",
+          "line": 13453
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-forward-four",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 9,
+      "title": "“自然选择”，前进四！",
+      "summary": "钢印族审查期间的临时措施让章北海接过舰长权限，东方延绪交出口令后，他独自在控制室重设权限，随即宣布进入“前进四”，令全舰人员立即进入深海状态。东方延绪问他是钢印族还是ETO，他答是一个尽责任的军人；为了全舰人的生命，东方下令服从。章北海感到父亲的灵魂与自己融为一体，按下了最后的按钮。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "fleet",
+        "starships"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "dongfang-yanxu",
+        "akira-inoue",
+        "levine"
+      ],
+      "places": [
+        "“自然选择”号"
+      ],
+      "exhibits": [
+        "natural-selection"
+      ],
+      "candidates": [
+        "深海加速液舱"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13533,
+          13631
+        ]
+      },
+      "quotes": [
+        {
+          "text": "一个尽责任的军人，为人类的生存而战。",
+          "line": 13597
+        },
+        {
+          "text": "'自然选择'，前进四！",
+          "line": 13629
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-pursuit-dialogue",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 10,
+      "title": "叛逃与追击：“人类必败”",
+      "summary": "“自然选择”号以最大功率冲出木星轨道，四艘战舰受命追击。舰队司令与章北海通话，他坦言自己从一开始就认定人类必败，只想为人类保留一艘恒星际飞船、一粒文明的种子；他不需要钢印，并以成吉思汗骑兵比喻人类与三体的技术代差。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "fleet",
+        "starships"
+      ],
+      "characters": [
+        "zhang-beihai"
+      ],
+      "places": [
+        "木星轨道"
+      ],
+      "exhibits": [
+        "natural-selection"
+      ],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13633,
+          13743
+        ]
+      },
+      "quotes": [
+        {
+          "text": "在这场战争中，人类必败。",
+          "line": 13681
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-fleet-sets-out",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 11,
+      "title": "两千艘战舰出征的狂欢",
+      "summary": "探测器出现，传闻三体人愿意和谈，全世界陷入狂欢。舰队国际决定出动两千多艘恒星级战舰拦截一个小小的探测器，木星方向亮起两千个太阳。冷静的只有罗辑与史强。前面壁者希恩斯来到新生活五村，说山杉惠子已在默思室剖腹自杀，诅咒他生不如死。",
+      "weight": 1,
+      "form": "both",
+      "storylines": [
+        "fleet",
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "shi-qiang",
+        "hines",
+        "keiko-yamasuki"
+      ],
+      "places": [
+        "新生活五村",
+        "木星基地"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "联合舰队"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13745,
+          13827
+        ]
+      },
+      "quotes": [
+        {
+          "text": "这是用两千把宰牛刀杀一只鸡！",
+          "line": 13777
+        },
+        {
+          "text": "她就在那上面剖腹自杀了。",
+          "line": 13817
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-droplet-captured",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 12,
+      "title": "捕获水滴",
+      "summary": "联合舰队在土星轨道外以密集矩形阵列迎敌，探测器形如一滴水银，被称为“水滴”。为防自毁，“螳螂”号小心翼翼地伸出机械臂把它拉入舱内，两小时后一切平静。全世界欢腾，相信这是三体人和平的使者。",
+      "weight": 2,
+      "form": "3d",
+      "storylines": [
+        "fleet",
+        "trisolaris"
+      ],
+      "characters": [
+        "ding-yi"
+      ],
+      "places": [
+        "“量子”号",
+        "“螳螂”号"
+      ],
+      "exhibits": [
+        "droplet"
+      ],
+      "candidates": [
+        "“螳螂”号",
+        "联合舰队矩形阵列"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          13877,
+          14027
+        ]
+      },
+      "quotes": [
+        {
+          "text": "两个小时过去了，什么都没有发生。",
+          "line": 14011
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-ding-yi-droplet",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 13,
+      "title": "丁仪零距离考察水滴",
+      "summary": "丁仪与少校西子等四人乘穿梭艇进入“螳螂”号。水滴表面在千万倍放大下仍绝对光滑，温度处于绝对零度，地质锤敲不出任何痕迹。丁仪推断它由强相互作用力材料构成，冷笑说它带来的信息是“毁灭你，与你有何相干”，随即大喊：快跑。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "fleet",
+        "trisolaris"
+      ],
+      "characters": [
+        "ding-yi",
+        "xi-zi"
+      ],
+      "places": [
+        "“螳螂”号"
+      ],
+      "exhibits": [
+        "droplet"
+      ],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          14077,
+          14214
+        ]
+      },
+      "quotes": [
+        {
+          "text": "只有一种：强相互作用力。",
+          "line": 14199
+        },
+        {
+          "text": "毁灭你，与你有何相干？",
+          "line": 14211
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-doomsday-battle",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 14,
+      "title": "末日战役：联合舰队全军覆没",
+      "summary": "水滴在尾部亮起推进光环，击穿“螳螂”号，丁仪与考察队当场牺牲。它以惊人的速度沿直线贯穿矩形阵列，一分十八秒击穿第一队列百艘战舰，引发连锁核爆。战舰挤成金属云，水滴来回穿梭，半小时后两千艘战舰仅“量子”号与“青铜时代”号逃脱，人类太空武装全军覆没。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "fleet",
+        "trisolaris"
+      ],
+      "characters": [
+        "ding-yi",
+        "xi-zi"
+      ],
+      "places": [
+        "土星轨道外"
+      ],
+      "exhibits": [
+        "droplet"
+      ],
+      "candidates": [
+        "金属云团"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          14215,
+          14420
+        ]
+      },
+      "quotes": [
+        {
+          "text": "水滴用了一分钟十八秒飞完两千公里的路程",
+          "line": 14259
+        },
+        {
+          "text": "至此，人类的太空武装力量全军覆没。",
+          "line": 14408
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-starship-earth",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 15,
+      "title": "星舰地球成立",
+      "summary": "睡了十五个小时的章北海醒来，追击他的“蓝色空间”“企业”“深空”“终极规律”号舰长连同东方延绪向他敬礼，五艘战舰回不去了。五千多人召开公民大会，决定保持飞往NH558J2的航向，组成独立的星舰地球，人类世界从此分为地球、舰队、星舰三个国际。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "starships",
+        "fleet"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "dongfang-yanxu"
+      ],
+      "places": [
+        "“自然选择”号"
+      ],
+      "exhibits": [
+        "natural-selection",
+        "blue-space"
+      ],
+      "candidates": [
+        "星舰地球五舰编队"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          14424,
+          14534
+        ]
+      },
+      "quotes": [
+        {
+          "text": "古老的地球国际、新时代的舰队国际和飞向宇宙深处的星舰国际",
+          "line": 14534
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-eden-darkening",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 16,
+      "title": "伊甸园暗下来",
+      "summary": "燃料与配件匮乏的阴影笼罩星舰地球，没人愿意说破：资源只够一部分人抵达。蓝西中校发现军官们心理异常，东方延绪说这是从未有过的“新人”在诞生；“企业”号的斯科特说伊甸园正在暗下来，毒蛇已经出现。两天后，“终极规律”号舰长在舰尾对着漆黑太空开枪自尽。",
+      "weight": 1,
+      "form": "wallpaper",
+      "storylines": [
+        "starships"
+      ],
+      "characters": [
+        "dongfang-yanxu"
+      ],
+      "places": [
+        "星舰地球"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          14536,
+          14700
+        ]
+      },
+      "quotes": [
+        {
+          "text": "黑，真他妈的黑啊。",
+          "line": 14700
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-dark-battle",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 17,
+      "title": "黑暗战役：章北海之死",
+      "summary": "东方延绪与两位副舰长推演出残酷结论：一部分人死，或者所有人死；猜疑链无法打断。正当他们准备发射次声波氢弹时，发现章北海早已锁定其他四舰，他说不愿让孩子们下地狱。但“终极规律”号抢先开火，次声波氢弹包围“自然选择”号，章北海对东方笑道“没关系的，都一样”。唯有预先抽成真空的“蓝色空间”号反击得手。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "starships",
+        "cosmos"
+      ],
+      "characters": [
+        "zhang-beihai",
+        "dongfang-yanxu",
+        "akira-inoue",
+        "levine"
+      ],
+      "places": [
+        "星舰地球"
+      ],
+      "exhibits": [
+        "natural-selection",
+        "blue-space"
+      ],
+      "candidates": [
+        "次声波氢弹"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          14704,
+          14968
+        ]
+      },
+      "quotes": [
+        {
+          "text": "你不下地狱谁下地狱，是吗？",
+          "line": 14942
+        },
+        {
+          "text": "没关系的，都一样。",
+          "line": 14958
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-two-dark-ships",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 18,
+      "title": "两艘黑暗之船",
+      "summary": "几乎同时，太阳系另一端的“青铜时代”号也以同样方式攻击了“量子”号。“蓝色空间”号把三艘战舰残骸围成巨石阵式的太空陵墓，一千二百多名幸存者为死者举行葬礼，点亮长明灯后驶向深空；“青铜时代”号飞向金牛座。两船对地球的谩骂沉默不语，成为承载人类记忆的黑暗之船。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "starships",
+        "cosmos"
+      ],
+      "characters": [],
+      "places": [
+        "太阳系外缘"
+      ],
+      "exhibits": [
+        "blue-space"
+      ],
+      "candidates": [
+        "“青铜时代”号",
+        "太空陵墓长明灯"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          14970,
+          14998
+        ]
+      },
+      "quotes": [
+        {
+          "text": "现在却变成了两艘黑暗之船",
+          "line": 14990
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-i-am-right",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 19,
+      "title": "“我是对的！”",
+      "summary": "得知太阳系两侧的黑暗战役，罗辑冲进华北沙漠对着星空大喊“我是对的”，再次成为面壁者。他告诉史强自己手握人类胜利的钥匙，坚信水滴是冲他而来。两人进入秩序崩溃、狂欢与骚乱并存的地下城求见市长，无果后罗辑告别史强，独自驾车去迎接死亡。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "shi-qiang"
+      ],
+      "places": [
+        "华北沙漠",
+        "北京地下城市政厅"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          15000,
+          15180
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我是对的！我是对的！",
+          "line": 15004
+        },
+        {
+          "text": "大史，我手里有人类胜利的钥匙！",
+          "line": 15010
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-droplet-seals-sun",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 20,
+      "title": "水滴封锁太阳",
+      "summary": "罗辑在山间回忆一生，等待死亡降临。水滴在距地面两万公里处转向太阳，进入同步轨道后不间断发射强电磁波，覆盖太阳可放大的全部频段，世界通信一片嘶哑。罗辑大笑：重要的不是他，是太阳——人类再也无法借太阳向宇宙发声。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "wallfacer",
+        "trisolaris"
+      ],
+      "characters": [
+        "luo-ji",
+        "shi-qiang"
+      ],
+      "places": [
+        "华北山间"
+      ],
+      "exhibits": [
+        "droplet"
+      ],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          15182,
+          15250
+        ]
+      },
+      "quotes": [
+        {
+          "text": "水滴是来封死太阳的。",
+          "line": 15242
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-wallfacer-restored",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 21,
+      "title": "咒语生效，面壁计划恢复",
+      "summary": "回到新生活五村，罗辑被跪地的人群当作救世主。希恩斯和乔纳森通知他：187J3X1已被摧毁，咒语生效，面壁计划恢复，他是唯一的面壁者。罗辑只提出两个要求：保护冬眠者的社区，所有人回家。史强却说打死也不信他是神，罗辑决定带他去最黑的地方讲清一切。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji",
+        "hines",
+        "jonathan",
+        "shi-qiang"
+      ],
+      "places": [
+        "新生活五村"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          15252,
+          15374
+        ]
+      },
+      "quotes": [
+        {
+          "text": "咒语生效了？",
+          "line": 15298
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-dark-forest-theory",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 22,
+      "title": "黑暗中讲述黑暗森林",
+      "summary": "在漆黑的路基旁，罗辑借两点烟头向史强推演宇宙社会学：两条公理、善意与恶意、猜疑链与技术爆炸，得出宇宙是一座黑暗森林，每个文明都是带枪的猎人，发现他者只能开枪消灭。他的咒语就是暴露187J3X1的坐标；人类再也无法广播，而黑暗战役正是缩影。",
+      "weight": 3,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer",
+        "cosmos"
+      ],
+      "characters": [
+        "luo-ji",
+        "shi-qiang",
+        "ye-wenjie"
+      ],
+      "places": [
+        "新生活五村外路基"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          15376,
+          15550
+        ]
+      },
+      "quotes": [
+        {
+          "text": "宇宙就是一座黑暗森林，每个文明都是带枪的猎人",
+          "line": 15500
+        },
+        {
+          "text": "我在这儿！我在这儿！",
+          "line": 15504
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-snow-project",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元205年",
+        "year": 205
+      },
+      "seq": 23,
+      "title": "雪地工程",
+      "summary": "冬眠移民局以庄颜母女的苏醒为筹码，听证会要求罗辑公开咒语原理，被他拒绝。委员会请他领导“雪地工程”：在太阳轨道部署包裹油膜的恒星型氢弹，炸出尘埃云监视水滴，必要时还能借太阳发信。罗辑全情投入，常独自微调核弹位置，但工程一年半后停滞，公众对他彻底失望。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "wallfacer",
+        "deterrence"
+      ],
+      "characters": [
+        "luo-ji",
+        "zhuang-yan"
+      ],
+      "places": [
+        "新生活五村"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "油膜包裹的恒星型氢弹"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元205年】",
+        "lines": [
+          15552,
+          15695
+        ]
+      },
+      "quotes": [
+        {
+          "text": "但雪地工程从来未能全面启动。",
+          "line": 15678
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-luo-ji-expelled",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元208年秋",
+        "year": 208,
+        "month": 10,
+        "approx": true
+      },
+      "seq": 0,
+      "title": "罗辑被逐出新生活五区",
+      "summary": "一个冷雨霏霏的秋日下午，新生活五区居民代表会议以影响居民生活为由驱逐罗辑。醉醺醺、病恹恹的他向居委会主任道歉，说明天就走。当晚他背上一把短柄铁锹，搭车来到旧城边缘，对陌生人说要去为自己挖墓。",
+      "weight": 2,
+      "form": "wallpaper",
+      "storylines": [
+        "wallfacer"
+      ],
+      "characters": [
+        "luo-ji"
+      ],
+      "places": [
+        "新生活五区",
+        "旧城边缘"
+      ],
+      "exhibits": [],
+      "candidates": [],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元208年】",
+        "lines": [
+          15697,
+          15738
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我明天就走，我是该走了，如果做错了什么事，请大家原谅。",
+          "line": 15708
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-tomb-deterrence",
+      "era": "crisis",
+      "time": {
+        "label": "危机纪元208年秋（次日黎明）",
+        "year": 208,
+        "month": 10,
+        "approx": true
+      },
+      "seq": 1,
+      "title": "墓碑旁的对决：黑暗森林威慑",
+      "summary": "罗辑在叶文洁与杨冬墓旁挖好自己的墓穴，黎明时对三体世界宣告：雪地工程的三千多枚核弹由摇篮系统连着他的心跳，他一死，油膜爆炸会把187J3X1式的坐标图样发向宇宙。他举枪顶住心脏，只给三十秒。智子现身喊“住手”，答应水滴停发电波、舰队转向。这一招从未被识破——ETO已被三体抛弃，作为面壁者，他唯一的破壁人只是自己。",
+      "weight": 3,
+      "form": "both",
+      "storylines": [
+        "wallfacer",
+        "deterrence",
+        "cosmos"
+      ],
+      "characters": [
+        "luo-ji",
+        "sophon",
+        "ye-wenjie",
+        "yang-dong"
+      ],
+      "places": [
+        "叶文洁与杨冬墓前"
+      ],
+      "exhibits": [
+        "droplet"
+      ],
+      "candidates": [
+        "摇篮系统生命体征监测仪",
+        "智子展开的镜面球体"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元208年】",
+        "lines": [
+          15740,
+          15904
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我对三体世界说话。",
+          "line": 15770
+        },
+        {
+          "text": "如果ETO还在，他们早就识破我了。",
+          "line": 15860
+        }
+      ],
+      "appendix": true,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    },
+    {
+      "id": "b2-epilogue-monitor",
+      "era": "deterrence",
+      "time": {
+        "label": "威慑建立五年后",
+        "year": 5,
+        "approx": true
+      },
+      "seq": 0,
+      "title": "引力波天线下：监听员的来访",
+      "summary": "五年后，罗辑与苏醒的庄颜和孩子来到华北的反重力引力波天线下。一个智子展开现身，问“这就是爱吗”，自称两个半世纪前向地球发出警告的1379号监听员。他说三体世界也有被压抑的爱的萌芽，与罗辑探讨在宇宙中鼓励爱的可能。罗辑说：也许有一天，阳光能照进黑暗森林。",
+      "weight": 2,
+      "form": "both",
+      "storylines": [
+        "deterrence",
+        "trisolaris",
+        "cosmos"
+      ],
+      "characters": [
+        "luo-ji",
+        "zhuang-yan",
+        "trisolaris-monitor",
+        "sophon"
+      ],
+      "places": [
+        "华北引力波天线"
+      ],
+      "exhibits": [],
+      "candidates": [
+        "引力波天线"
+      ],
+      "source": {
+        "book": 2,
+        "chapter": "下部 黑暗森林【危机纪元208年】",
+        "lines": [
+          15906,
+          15966
+        ]
+      },
+      "quotes": [
+        {
+          "text": "我是两个半世纪前曾向地球发出警告的监听员。",
+          "line": 15946
+        },
+        {
+          "text": "我有一个梦，也许有一天，灿烂的阳光能照进黑暗森林。",
+          "line": 15960
+        }
+      ],
+      "appendix": false,
+      "media": {
+        "wallpaper": null,
+        "video": null
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "luo-ji",
+      "name": "罗辑",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 8
+          },
+          "to": {
+            "era": "crisis",
+            "year": 205
+          }
+        }
+      ],
+      "summary": "天文学出身的社会学教授，因叶文洁的启示成为第四位面壁者，悟出黑暗森林法则并建立对三体的威慑。"
+    },
+    {
+      "id": "ye-wenjie",
+      "name": "叶文洁",
+      "aliases": [],
+      "faction": "ETO",
+      "born": null,
+      "died": {
+        "era": "golden",
+        "year": 2007
+      },
+      "hibernations": [],
+      "summary": "红岸基地的天体物理学家、ETO统帅，2007年在女儿墓前向罗辑讲述宇宙社会学的公理，不久后去世。"
+    },
+    {
+      "id": "yang-dong",
+      "name": "杨冬",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "golden",
+        "year": 2007
+      },
+      "hibernations": [],
+      "summary": "叶文洁之女、物理学家，罗辑的高中同学，于2007年自杀，她的墓碑是罗辑一生两个关键时刻的见证。"
+    },
+    {
+      "id": "evans",
+      "name": "迈克·伊文斯",
+      "aliases": [
+        "麦克·伊文斯"
+      ],
+      "faction": "ETO",
+      "born": null,
+      "died": {
+        "era": "golden",
+        "year": 2007
+      },
+      "hibernations": [],
+      "summary": "ETO降临派领袖，在“审判日”号上与三体世界对话，教会了三体人隐瞒。"
+    },
+    {
+      "id": "sophon",
+      "name": "智子",
+      "aliases": [],
+      "faction": "三体",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "三体世界发射的质子级智能计算机，锁死人类基础物理并作为三体与人类沟通的通道。"
+    },
+    {
+      "id": "trisolaris-monitor",
+      "name": "1379号监听员",
+      "aliases": [],
+      "faction": "三体",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "曾向地球发出“不要回答”警告的三体监听员，长期脱水存活，在威慑建立五年后经智子拜访罗辑。"
+    },
+    {
+      "id": "shi-qiang",
+      "name": "史强",
+      "aliases": [
+        "大史"
+      ],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 3
+          },
+          "to": {
+            "era": "crisis",
+            "year": 205
+          }
+        }
+      ],
+      "summary": "粗中有细的前警察，危机初年负责保护罗辑，因辐射患白血病冬眠，205年苏醒后继续守护他。"
+    },
+    {
+      "id": "shi-xiaoming",
+      "name": "史晓明",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "approx": true
+          },
+          "to": {
+            "era": "crisis",
+            "year": 205,
+            "approx": true
+          }
+        }
+      ],
+      "summary": "史强之子，曾因诈骗逃亡基金入狱，危机19年出狱后冬眠，在新生活五村与父亲重逢。"
+    },
+    {
+      "id": "zhuang-yan",
+      "name": "庄颜",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 8
+          },
+          "to": {
+            "era": "crisis",
+            "year": 208,
+            "approx": true
+          }
+        }
+      ],
+      "summary": "中央美院国画系毕业生，被PDC按罗辑的想象找到，后成为他的妻子，危机8年带着孩子冬眠。"
+    },
+    {
+      "id": "bai-rong",
+      "name": "白蓉",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "罗辑大学时代的女友，文学青年，劝他为想象中的女孩写小说，并看出他爱上了自己的创造物。"
+    },
+    {
+      "id": "zhang-beihai",
+      "name": "章北海",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 12,
+            "approx": true
+          },
+          "to": {
+            "era": "crisis",
+            "year": 205
+          }
+        }
+      ],
+      "summary": "海军政委出身的太空军军官，暗中坚信人类必败，暗杀工质派专家、劫持“自然选择”号，死于黑暗战役。"
+    },
+    {
+      "id": "wu-yue",
+      "name": "吴岳",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "approx": true
+      },
+      "hibernations": [],
+      "summary": "“唐”号航母舰长，太空军初创军官，被章北海揭发为失败主义者后退役，七十七岁孤独离世。"
+    },
+    {
+      "id": "chang-weisi",
+      "name": "常伟思",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "approx": true
+      },
+      "hibernations": [],
+      "summary": "中国太空军首任司令员，器重章北海，在水星核试验当年退役，六十八岁去世。"
+    },
+    {
+      "id": "ding-yi",
+      "name": "丁仪",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "approx": true
+          },
+          "to": {
+            "era": "crisis",
+            "year": 198
+          }
+        }
+      ],
+      "summary": "理论物理学家，危机初年见证智子封锁，年过七十冬眠，198年苏醒，零距离考察水滴时牺牲。"
+    },
+    {
+      "id": "tyler",
+      "name": "弗里德里克·泰勒",
+      "aliases": [
+        "弗雷德里克·泰勒"
+      ],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 8
+      },
+      "hibernations": [],
+      "summary": "美国前国防部长，第一位面壁者，计划以球状闪电组建量子幽灵舰队，被破壁后自杀。"
+    },
+    {
+      "id": "rey-diaz",
+      "name": "曼努尔·雷迪亚兹",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 20,
+        "approx": true
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 8
+          },
+          "to": {
+            "era": "crisis",
+            "year": 20
+          }
+        }
+      ],
+      "summary": "委内瑞拉总统，第二位面壁者，以水星恒星型氢弹要挟同归于尽，被破壁后回国遭民众乱石砸死。"
+    },
+    {
+      "id": "hines",
+      "name": "比尔·希恩斯",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 8
+          },
+          "to": {
+            "era": "crisis",
+            "year": 20
+          }
+        },
+        {
+          "from": {
+            "era": "crisis",
+            "year": 20,
+            "approx": true
+          },
+          "to": {
+            "era": "crisis",
+            "year": 205
+          }
+        }
+      ],
+      "summary": "英国脑科学家出身的政治家，第三位面壁者，发明思想钢印，暗中为失败主义者打上钢印，被妻子破壁。"
+    },
+    {
+      "id": "keiko-yamasuki",
+      "name": "山杉惠子",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [
+        {
+          "from": {
+            "era": "crisis",
+            "year": 20,
+            "approx": true
+          },
+          "to": {
+            "era": "crisis",
+            "year": 205
+          }
+        }
+      ],
+      "summary": "日本脑科学权威、希恩斯之妻，冬眠时醒悟丈夫的真实意图，205年当众破壁后在默思室剖腹自杀。"
+    },
+    {
+      "id": "say",
+      "name": "萨伊",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "菲律宾籍联合国秘书长，主持面壁计划并选中罗辑，连任两届，离任后发起人类纪念工程。"
+    },
+    {
+      "id": "kent",
+      "name": "坎特",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "PDC派给罗辑的联络员，老练的外交官，退休后与伽尔宁隐居罗辑住过的北欧庄园，活过百岁。"
+    },
+    {
+      "id": "garanin",
+      "name": "伽尔宁",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "行星防御理事会轮值主席，为罗辑寻找梦想之地，退休后隐居北欧庄园。"
+    },
+    {
+      "id": "fitzroy",
+      "name": "斐兹罗",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "美军将领，主管地球防御观测，与林格一起用哈勃二号发现三体舰队与十个探测器。"
+    },
+    {
+      "id": "ringier",
+      "name": "艾伯特·林格",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "天文学家，哈勃二号的科学负责人，为罗辑确定187J3X1的坐标信息。"
+    },
+    {
+      "id": "zhang-xiang",
+      "name": "张翔",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "史强的下属，危机初年参与护送罗辑，后负责罗辑在地下掩体中的安保。"
+    },
+    {
+      "id": "zhang-yuanchao",
+      "name": "张援朝",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "北京退休化工厂工人，危机初年普通人生活的见证者，八十岁时病逝。"
+    },
+    {
+      "id": "yang-jinwen",
+      "name": "杨晋文",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "张援朝的邻居、退休中学教师，活到九十二岁，骨灰被送出太阳系。"
+    },
+    {
+      "id": "miao-fuquan",
+      "name": "苗福全",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "张援朝的邻居，靠开矿发家的老板，七十五岁去世，葬于深矿井中。"
+    },
+    {
+      "id": "pobiren-erhao",
+      "name": "破壁人二号",
+      "aliases": [
+        "墨子"
+      ],
+      "faction": "ETO",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "ETO残部成员，三体游戏中化身墨子，奉命谋杀罗辑，后亲自破壁雷迪亚兹。"
+    },
+    {
+      "id": "jonathan",
+      "name": "本·乔纳森",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": null,
+      "hibernations": [],
+      "summary": "舰队联席会议特派员，向苏醒的罗辑介绍新时代，后通知面壁计划恢复。"
+    },
+    {
+      "id": "dongfang-yanxu",
+      "name": "东方延绪",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [],
+      "summary": "“自然选择”号舰长，太空新人类，被章北海劫持后成为星舰地球一员，死于黑暗战役。"
+    },
+    {
+      "id": "akira-inoue",
+      "name": "井上明",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [],
+      "summary": "“自然选择”号副舰长之一，参与星舰地球的生死推演，死于黑暗战役。"
+    },
+    {
+      "id": "levine",
+      "name": "列文",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [],
+      "summary": "“自然选择”号副舰长之一，参与星舰地球的生死推演，死于黑暗战役。"
+    },
+    {
+      "id": "xi-zi",
+      "name": "西子",
+      "aliases": [],
+      "faction": "人类",
+      "born": null,
+      "died": {
+        "era": "crisis",
+        "year": 205
+      },
+      "hibernations": [],
+      "summary": "“量子”号上的年轻女少校，称水滴像“圣母的眼泪”，随丁仪考察水滴时牺牲。"
+    }
+  ],
+  "relations": [
+    {
+      "a": "ye-wenjie",
+      "b": "luo-ji",
+      "type": "mentor",
+      "label": "宇宙社会学的启蒙者",
+      "since": {
+        "node": "b2-cosmic-sociology"
+      },
+      "note": "叶文洁仅在墓前与罗辑交谈一次，但这段话决定了罗辑与人类的命运"
+    },
+    {
+      "a": "luo-ji",
+      "b": "yang-dong",
+      "type": "other",
+      "label": "高中同学",
+      "since": {
+        "node": "b2-cosmic-sociology"
+      }
+    },
+    {
+      "a": "ye-wenjie",
+      "b": "yang-dong",
+      "type": "family",
+      "label": "母女",
+      "since": {
+        "node": "b2-cosmic-sociology"
+      }
+    },
+    {
+      "a": "luo-ji",
+      "b": "bai-rong",
+      "type": "love",
+      "label": "大学时代的恋人",
+      "since": {
+        "node": "b2-dream-lover"
+      },
+      "until": {
+        "node": "b2-dream-lover"
+      }
+    },
+    {
+      "a": "luo-ji",
+      "b": "zhuang-yan",
+      "type": "love",
+      "label": "夫妻",
+      "since": {
+        "node": "b2-zhuang-yan-arrives"
+      },
+      "note": "危机8年庄颜携女冬眠，威慑建立后团聚"
+    },
+    {
+      "a": "luo-ji",
+      "b": "shi-qiang",
+      "type": "ally",
+      "label": "保护者与挚友",
+      "since": {
+        "node": "b2-shi-qiang-meets-luo-ji"
+      },
+      "note": "跨越两个世纪多次救罗辑性命"
+    },
+    {
+      "a": "shi-qiang",
+      "b": "shi-xiaoming",
+      "type": "family",
+      "label": "父子",
+      "since": {
+        "node": "b2-shi-xiaoming-prison"
+      }
+    },
+    {
+      "a": "say",
+      "b": "luo-ji",
+      "type": "other",
+      "label": "面壁者的选定者",
+      "since": {
+        "node": "b2-wallfacers-named"
+      }
+    },
+    {
+      "a": "kent",
+      "b": "luo-ji",
+      "type": "colleague",
+      "label": "PDC联络员",
+      "since": {
+        "node": "b2-wallfacers-named"
+      },
+      "until": {
+        "node": "b2-luo-ji-hibernates"
+      }
+    },
+    {
+      "a": "garanin",
+      "b": "luo-ji",
+      "type": "colleague",
+      "label": "PDC轮值主席与面壁者",
+      "since": {
+        "node": "b2-dream-place"
+      }
+    },
+    {
+      "a": "luo-ji",
+      "b": "tyler",
+      "type": "colleague",
+      "label": "面壁者同僚",
+      "since": {
+        "node": "b2-wallfacers-named"
+      },
+      "until": {
+        "node": "b2-taylor-suicide"
+      }
+    },
+    {
+      "a": "luo-ji",
+      "b": "hines",
+      "type": "colleague",
+      "label": "面壁者同僚",
+      "since": {
+        "node": "b2-wallfacers-named"
+      },
+      "until": {
+        "node": "b2-wallfacer-restored"
+      }
+    },
+    {
+      "a": "tyler",
+      "b": "rey-diaz",
+      "type": "rival",
+      "label": "面壁者间的互相敌视",
+      "since": {
+        "node": "b2-wallfacers-named"
+      },
+      "until": {
+        "node": "b2-taylor-suicide"
+      }
+    },
+    {
+      "a": "hines",
+      "b": "keiko-yamasuki",
+      "type": "love",
+      "label": "夫妻",
+      "since": {
+        "node": "b2-wallfacers-named"
+      },
+      "until": {
+        "node": "b2-fleet-sets-out"
+      }
+    },
+    {
+      "a": "keiko-yamasuki",
+      "b": "hines",
+      "type": "rival",
+      "label": "破壁人与面壁者",
+      "since": {
+        "node": "b2-keiko-realizes"
+      },
+      "until": {
+        "node": "b2-hines-exposed"
+      },
+      "note": "惠子在冬眠时识破希恩斯，205年当众揭发"
+    },
+    {
+      "a": "pobiren-erhao",
+      "b": "rey-diaz",
+      "type": "rival",
+      "label": "破壁人与面壁者",
+      "since": {
+        "node": "b2-wallbreakers-appointed"
+      },
+      "until": {
+        "node": "b2-rey-diaz-broken"
+      }
+    },
+    {
+      "a": "pobiren-erhao",
+      "b": "luo-ji",
+      "type": "rival",
+      "label": "奉命谋杀的目标",
+      "since": {
+        "node": "b2-pobiren-lord-order"
+      }
+    },
+    {
+      "a": "zhang-beihai",
+      "b": "wu-yue",
+      "type": "colleague",
+      "label": "“唐”号政委与舰长",
+      "since": {
+        "node": "b2-tang-carrier-recall"
+      },
+      "until": {
+        "node": "b2-defeatism-report"
+      },
+      "note": "章北海揭发吴岳的失败主义后两人分道扬镳"
+    },
+    {
+      "a": "chang-weisi",
+      "b": "zhang-beihai",
+      "type": "mentor",
+      "label": "太空军司令员与爱将",
+      "since": {
+        "node": "b2-space-force-founded"
+      },
+      "until": {
+        "node": "b2-reinforce-future-depart"
+      }
+    },
+    {
+      "a": "chang-weisi",
+      "b": "wu-yue",
+      "type": "colleague",
+      "label": "太空军上下级",
+      "since": {
+        "node": "b2-space-force-founded"
+      },
+      "until": {
+        "node": "b2-defeatism-report"
+      }
+    },
+    {
+      "a": "zhang-beihai",
+      "b": "ding-yi",
+      "type": "other",
+      "label": "推进路线的讨论者",
+      "since": {
+        "node": "b2-high-frontier"
+      },
+      "until": {
+        "node": "b2-fusion-debate"
+      }
+    },
+    {
+      "a": "zhang-beihai",
+      "b": "dongfang-yanxu",
+      "type": "colleague",
+      "label": "执行舰长与舰长",
+      "since": {
+        "node": "b2-natural-selection-command"
+      },
+      "until": {
+        "node": "b2-dark-battle"
+      },
+      "note": "东方延绪称章北海为“前辈”"
+    },
+    {
+      "a": "dongfang-yanxu",
+      "b": "akira-inoue",
+      "type": "colleague",
+      "label": "舰长与副舰长",
+      "since": {
+        "node": "b2-forward-four"
+      },
+      "until": {
+        "node": "b2-dark-battle"
+      }
+    },
+    {
+      "a": "dongfang-yanxu",
+      "b": "levine",
+      "type": "colleague",
+      "label": "舰长与副舰长",
+      "since": {
+        "node": "b2-forward-four"
+      },
+      "until": {
+        "node": "b2-dark-battle"
+      }
+    },
+    {
+      "a": "fitzroy",
+      "b": "ringier",
+      "type": "colleague",
+      "label": "哈勃二号的军方与科学搭档",
+      "since": {
+        "node": "b2-hubble-sees-fleet"
+      }
+    },
+    {
+      "a": "ringier",
+      "b": "luo-ji",
+      "type": "colleague",
+      "label": "咒语坐标的制作者",
+      "since": {
+        "node": "b2-bunker-coordinates"
+      }
+    },
+    {
+      "a": "zhang-xiang",
+      "b": "shi-qiang",
+      "type": "colleague",
+      "label": "上下级",
+      "since": {
+        "node": "b2-shi-qiang-leukemia"
+      }
+    },
+    {
+      "a": "ding-yi",
+      "b": "xi-zi",
+      "type": "colleague",
+      "label": "水滴考察队队友",
+      "since": {
+        "node": "b2-ding-yi-droplet"
+      },
+      "until": {
+        "node": "b2-doomsday-battle"
+      }
+    },
+    {
+      "a": "zhang-yuanchao",
+      "b": "yang-jinwen",
+      "type": "other",
+      "label": "老邻居",
+      "since": {
+        "node": "b2-zhang-yuanchao-retires"
+      }
+    },
+    {
+      "a": "zhang-yuanchao",
+      "b": "miao-fuquan",
+      "type": "other",
+      "label": "老邻居",
+      "since": {
+        "node": "b2-zhang-yuanchao-retires"
+      }
+    },
+    {
+      "a": "hines",
+      "b": "wu-yue",
+      "type": "other",
+      "label": "拒绝为他打上信仰钢印",
+      "since": {
+        "node": "b2-belief-center"
+      },
+      "until": {
+        "node": "b2-belief-center"
+      }
+    },
+    {
+      "a": "luo-ji",
+      "b": "trisolaris-monitor",
+      "type": "other",
+      "label": "威慑后探讨爱的对话者",
+      "since": {
+        "node": "b2-epilogue-monitor"
+      }
+    }
+  ]
+}
