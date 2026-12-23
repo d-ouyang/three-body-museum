@@ -1,0 +1,21 @@
+/* 星环号：深空星野、淡淡的银河带与远处恒星光晕，强调色为淡金，叠加在共享外壳样式之后。 */
+:root { --signal: #f4d48a; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 9% 14%,#fffa,transparent 2px),radial-gradient(1px 1px at 23% 31%,#cfe3ff99,transparent 2px),
+    radial-gradient(1.4px 1.4px at 37% 9%,#fffd,transparent 2px),radial-gradient(1px 1px at 52% 22%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 64% 41%,#ffe7c288,transparent 2px),radial-gradient(1.5px 1.5px at 78% 12%,#fffc,transparent 2px),
+    radial-gradient(1px 1px at 88% 35%,#d6e6ff99,transparent 2px),radial-gradient(1px 1px at 4% 47%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 31% 58%,#fff6,transparent 2px),radial-gradient(1.2px 1.2px at 71% 66%,#fff9,transparent 2px),
+    radial-gradient(1px 1px at 47% 79%,#fff7,transparent 2px),radial-gradient(1px 1px at 93% 84%,#cfe0ff88,transparent 2px),
+    radial-gradient(1px 1px at 16% 88%,#fff6,transparent 2px),radial-gradient(.8px .8px at 58% 93%,#fff5,transparent 2px),
+    radial-gradient(.8px .8px at 18% 72%,#fff5,transparent 1.5px),radial-gradient(.8px .8px at 83% 55%,#fff5,transparent 1.5px),
+    radial-gradient(circle at 84% 18%,#fff3d6 0 1.6px,#ffe7b455 3px,#f4d48a18 26px,transparent 70px),
+    linear-gradient(152deg,transparent 30%,#2a3a5a1f 44%,#6a7fa82a 50%,#2a3a5a1f 56%,transparent 70%),
+    radial-gradient(ellipse 70% 50% at 70% 60%,#0d1a33aa,transparent 72%),
+    linear-gradient(180deg,#010309 0%,#030816 55%,#060d1f 100%);
+  background-size:
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    170px 150px,170px 150px,
+    100% 100%,100% 100%,100% 100%,100% 100%; }

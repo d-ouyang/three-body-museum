@@ -1,0 +1,19 @@
+/* 自然选择号：深空星野与冷蓝聚变强调色，叠加在共享外壳样式之后。 */
+:root { --signal: #8fdcff; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 9% 21%,#fff9,transparent 2px),radial-gradient(1px 1px at 23% 7%,#fff6,transparent 2px),
+    radial-gradient(1.4px 1.4px at 38% 27%,#fffc,transparent 2px),radial-gradient(1px 1px at 52% 14%,#cfe6ff99,transparent 2px),
+    radial-gradient(1px 1px at 64% 36%,#fff6,transparent 2px),radial-gradient(1.4px 1.4px at 79% 11%,#fffb,transparent 2px),
+    radial-gradient(1px 1px at 88% 31%,#fff7,transparent 2px),radial-gradient(1px 1px at 4% 44%,#fff5,transparent 2px),
+    radial-gradient(1px 1px at 31% 47%,#ffe9d066,transparent 2px),radial-gradient(1px 1px at 72% 52%,#fff4,transparent 2px),
+    radial-gradient(1.2px 1.2px at 45% 62%,#fff6,transparent 2px),radial-gradient(1px 1px at 93% 58%,#fff5,transparent 2px),
+    radial-gradient(circle at 6% 4%,#fff4dc26 0,#ffe2b10f 9%,transparent 26%),
+    radial-gradient(ellipse 70% 32% at 64% 72%,#16304d55,transparent 70%),
+    radial-gradient(ellipse 55% 40% at 24% 104%,#0f2440aa,transparent 70%),
+    linear-gradient(180deg,#010308 0%,#030812 52%,#06101e 100%);
+  background-size:390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,390px 310px,100% 100%,100% 100%,100% 100%,100% 100%; }
+@media (max-aspect-ratio: 6/5), (max-width:690px) and (min-height:520px) {
+  h1 { font-size:clamp(36px,9.4vw,60px); }
+  .facts div { gap:8px; }
+}

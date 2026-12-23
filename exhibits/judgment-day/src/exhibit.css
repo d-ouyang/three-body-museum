@@ -1,0 +1,13 @@
+/* 审判日号：巴拿马运河的热带暮色与暖金色飞刃强调色，叠加在共享外壳样式之后。 */
+:root { --signal: #ffc46b; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 14% 12%,#fff8,transparent 2px),radial-gradient(1px 1px at 31% 6%,#fff6,transparent 2px),
+    radial-gradient(1.3px 1.3px at 47% 15%,#fffb,transparent 2px),radial-gradient(1px 1px at 63% 9%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 78% 18%,#fff6,transparent 2px),radial-gradient(1.3px 1.3px at 89% 7%,#fffa,transparent 2px),
+    radial-gradient(1px 1px at 8% 27%,#fff5,transparent 2px),radial-gradient(1px 1px at 55% 25%,#fff4,transparent 2px),
+    radial-gradient(ellipse 85% 38% at 58% 104%,#7a3f2ccc,transparent 70%),
+    radial-gradient(ellipse 60% 30% at 30% 100%,#3a2a4a99,transparent 72%),
+    radial-gradient(ellipse 55% 40% at 15% -10%,#0f2038aa,transparent 70%),
+    linear-gradient(180deg,#03060f 0%,#0a1426 42%,#1c2238 74%,#2e2433 100%);
+  background-size:420px 320px,420px 320px,420px 320px,420px 320px,420px 320px,420px 320px,420px 320px,420px 320px,100% 100%,100% 100%,100% 100%,100% 100%; }
