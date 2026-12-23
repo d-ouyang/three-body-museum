@@ -58,7 +58,10 @@ button:not(:disabled):active { transform:scale(.95); }
 .bar { position:absolute; top:max(env(safe-area-inset-top),clamp(22px,3.8vh,55px)); left:var(--edge); right:var(--edge);
   display:flex; justify-content:space-between; align-items:center; pointer-events:none; }
 .brand,.utilities { display:flex; align-items:center; }
-.brand { gap:14px; font-size:19px; font-weight:570; letter-spacing:.18em; color:#f2f7ff; }
+.brand { gap:14px; font-size:19px; font-weight:570; letter-spacing:.18em; color:#f2f7ff;
+  pointer-events:auto; text-decoration:none; border-radius:8px; transition:opacity .2s; }
+.brand:hover { opacity:.82; }
+.brand:focus-visible { outline:2px solid #7fd3ff; outline-offset:4px; }
 .emblem { width:41px; height:41px; overflow:visible; }
 .brand i,.divide { width:1px; height:17px; background:#adcced4d; }
 .brand small { font:500 10px/1.4 "Helvetica Neue",Arial,sans-serif; letter-spacing:.22em; color:#a3b2c4; }
