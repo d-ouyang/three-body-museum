@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>三体人物关系与冬眠生命线 · 三体博物馆</title>
+<style>
+  :root {
+    --bg: #030712;
+    --panel: rgba(9, 18, 36, .9);
+    --line: rgba(127, 211, 255, .18);
+    --glow: #7fd3ff;
+    --warm: #ffc46b;
+    --text: #e8f2ff;
+    --muted: #8ea9c7;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; width: 100%; height: 100%; overflow: hidden;
+    background: radial-gradient(circle at 50% 35%, #0c1b36 0%, var(--bg) 72%);
+    color: var(--text);
+    font: 14px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  }
+  header {
+    position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 20;
+    padding: 0 20px; display: flex; align-items: center; gap: 14px;
+    background: rgba(3, 7, 18, .85); backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  header a.back { color: var(--glow); text-decoration: none; font-size: 13px; white-space: nowrap; }
+  header h1 { margin: 0; font-size: 16px; letter-spacing: .12em; white-space: nowrap; }
+  .seg {
+    display: inline-flex; padding: 3px; border-radius: 999px;
+    background: rgba(127, 211, 255, .08); border: 1px solid var(--line);
+  }
+  .seg button {
+    border: 0; background: none; color: var(--muted);
+    padding: 4px 12px; border-radius: 999px; font-size: 12px; cursor: pointer;
+  }
+  .seg button.active { background: rgba(127, 211, 255, .24); color: #fff; }
+  .legend { margin-left: auto; display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--muted); }
+  .lg { display: inline-flex; align-items: center; gap: 5px; }
+  .lg i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+
+  #main-area { position: fixed; inset: 56px 0 74px 0; overflow: hidden; }
+  #net-canvas { display: block; width: 100%; height: 100%; }
+
+  #life-wrap {
+    position: absolute; inset: 0; overflow: auto; display: none; padding: 20px 28px 40px;
+  }
+  #life-wrap.show { display: block; }
+  .life-row {
+    display: flex; align-items: center; gap: 12px; height: 34px;
+    border-bottom: 1px solid rgba(127, 211, 255, .08);
+  }
+  .life-name { width: 110px; flex-shrink: 0; font-size: 13px; cursor: pointer; color: var(--text); }
+  .life-name:hover { color: var(--glow); }
+  .life-bar { position: relative; flex: 1; height: 16px; background: rgba(255,255,255,.03); border-radius: 999px; }
+  .life-seg { position: absolute; top: 5px; height: 6px; border-radius: 999px; background: var(--glow); }
+  .life-hib {
+    position: absolute; top: 6px; height: 4px;
+    border-top: 2px dashed var(--warm);
+  }
+  .life-cursor { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--warm); pointer-events: none; }
+
+  #drawer {
+    position: fixed; top: 56px; right: 0; bottom: 74px; width: min(380px, 92vw); z-index: 30;
+    background: var(--panel); backdrop-filter: blur(18px);
+    border-left: 1px solid var(--line); padding: 20px 22px 28px; overflow-y: auto;
+    transform: translateX(100%); transition: transform .24s ease;
+  }
+  #drawer.open { transform: translateX(0); }
+  .d-close {
+    position: absolute; top: 14px; right: 16px; border: 1px solid var(--line);
+    background: rgba(127, 211, 255, .08); color: var(--text);
+    width: 30px; height: 30px; border-radius: 50%; cursor: pointer;
+  }
+  .pill {
+    display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 11px;
+    background: rgba(127, 211, 255, .12); border: 1px solid var(--line); color: var(--glow); margin-right: 6px;
+  }
+  .d-sec { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .d-sec h4 { margin: 0 0 8px; font-size: 12px; color: var(--muted); }
+  .node-link {
+    display: block; padding: 6px 10px; margin-bottom: 6px; border-radius: 8px;
+    background: rgba(127, 211, 255, .06); border: 1px solid var(--line);
+    color: var(--text); text-decoration: none; font-size: 12px;
+  }
+  .node-link:hover { border-color: var(--glow); }
+
+  footer {
+    position: fixed; left: 0; right: 0; bottom: 0; height: 74px; z-index: 20;
+    background: rgba(3, 7, 18, .9); backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line); padding: 10px 20px;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .scrubber { display: flex; align-items: center; gap: 12px; }
+  .scrubber button {
+    border: 1px solid var(--glow); background: rgba(127, 211, 255, .14); color: #fff;
+    border-radius: 999px; padding: 4px 12px; font-size: 12px; cursor: pointer;
+  }
+  .scrubber input[type="range"] { flex: 1; accent-color: var(--glow); }
+  .now-label { font-size: 12px; color: var(--warm); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 46vw; }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="./index.html">← 剧情时间线</a>
+  <h1>人物关系与冬眠生命线</h1>
+  <div class="seg">
+    <button id="btn-net" class="active">动态关系网络</button>
+    <button id="btn-life">冬眠生命线</button>
+  </div>
+  <div class="legend">
+    <span class="lg"><i style="background:#7fd3ff"></i>活跃</span>
+    <span class="lg"><i style="background:none;border:2px dashed #ffc46b"></i>冬眠中</span>
+    <span class="lg"><i style="background:#4a5d75"></i>未出场 / 已故</span>
+  </div>
+</header>
+
+<div id="main-area">
+  <canvas id="net-canvas"></canvas>
+  <div id="life-wrap"></div>
+</div>
+
+<aside id="drawer">
+  <button class="d-close" id="d-close">×</button>
+  <div id="drawer-body"></div>
+</aside>
+
+<footer>
+  <div class="scrubber">
+    <button id="btn-play">▶ 播放时间轴</button>
+    <input id="slider" type="range" min="0" max="1" value="0" />
+    <span class="now-label" id="now-label">加载中…</span>
+  </div>
+</footer>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const REL_COLORS = {
+  family: '#ffb74d', love: '#f06292', mentor: '#ba68c8',
+  ally: '#7fd3ff', rival: '#ef5350', colleague: '#81c784', other: '#90a4ae'
+};
+
+let timeline, characters, relations, nodeIndex, eraIndex, charMap;
+let cursor = 0, playing = false, timer = null, view = 'net', selectedChar = null;
+let nodesPos = [];
+
+const canvas = $('net-canvas');
+const ctx = canvas.getContext('2d');
+
+async function init() {
+  const [t, c, r] = await Promise.all([
+    fetch('./data/timeline.json').then(x => x.json()),
+    fetch('./data/characters.json').then(x => x.json()),
+    fetch('./data/relations.json').then(x => x.json())
+  ]);
+  timeline = t; characters = c; relations = r;
+  nodeIndex = Object.fromEntries(t.nodes.map((n, i) => [n.id, i]));
+  eraIndex = Object.fromEntries(t.eras.map((e, i) => [e.id, i]));
+  charMap = Object.fromEntries(c.map(x => [x.id, x]));
+
+  // Compute each character's appearance span
+  for (const ch of characters) {
+    const apps = [];
+    t.nodes.forEach((n, i) => { if ((n.characters || []).includes(ch.id)) apps.push(i); });
+    ch._apps = apps;
+    ch._first = apps.length ? apps[0] : 0;
+    ch._last = apps.length ? apps[apps.length - 1] : t.nodes.length - 1;
+  }
+
+  $('slider').max = t.nodes.length - 1;
+  cursor = Math.floor(t.nodes.length * 0.45);
+  const params = new URLSearchParams(location.search);
+  if (params.get('node') && params.get('node') in nodeIndex) cursor = nodeIndex[params.get('node')];
+  $('slider').value = cursor;
+
+  layoutNetwork();
+  buildLifelines();
+  resize();
+  window.addEventListener('resize', resize);
+  updateCursor();
+
+  if (params.get('char') && charMap[params.get('char')]) openChar(charMap[params.get('char')]);
+}
+
+function eraPointToIndex(pt) {
+  if (!pt || !pt.era) return -1;
+  const idx = timeline.nodes.findIndex(n => n.era === pt.era && (pt.year == null || (n.time?.year ?? 0) >= pt.year));
+  if (idx >= 0) return idx;
+  const ei = eraIndex[pt.era] ?? 0;
+  const fallback = timeline.nodes.findIndex(n => (eraIndex[n.era] ?? 0) >= ei);
+  return fallback >= 0 ? fallback : timeline.nodes.length - 1;
+}
+
+function charState(ch, cur) {
+  for (const h of ch.hibernations || []) {
+    const a = eraPointToIndex(h.from), b = eraPointToIndex(h.to);
+    if (a >= 0 && b >= a && cur >= a && cur <= b) return 'hibernating';
+  }
+  if (cur < ch._first) return 'unborn';
+  if (cur > ch._last && ch.died) return 'dead';
+  return 'active';
+}
+
+function layoutNetwork() {
+  // Sort by appearances descending so core characters sit on inner rings
+  const sorted = [...characters].sort((a, b) => b._apps.length - a._apps.length);
+  nodesPos = sorted.map((ch, i) => {
+    const ring = i < 12 ? 0 : i < 36 ? 1 : 2;
+    const countInRing = ring === 0 ? 12 : ring === 1 ? 24 : Math.max(1, sorted.length - 36);
+    const idxInRing = ring === 0 ? i : ring === 1 ? i - 12 : i - 36;
+    const angle = (idxInRing / countInRing) * Math.PI * 2 - Math.PI / 2;
+    const rNorm = ring === 0 ? 0.18 : ring === 1 ? 0.34 : 0.45;
+    return { ch, angle, rNorm, ring };
+  });
+}
+
+function resize() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  canvas.width = Math.round(w * dpr);
+  canvas.height = Math.round(h * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  drawNet();
+}
+
+function drawNet() {
+  if (view !== 'net') return;
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  const cx = w / 2, cy = h / 2, R = Math.min(w, h) * 0.92;
+  ctx.clearRect(0, 0, w, h);
+
+  // Concentric guide rings
+  ctx.strokeStyle = 'rgba(127, 211, 255, .07)';
+  for (const r of [0.18, 0.34, 0.45]) {
+    ctx.beginPath(); ctx.arc(cx, cy, R * r, 0, Math.PI * 2); ctx.stroke();
+  }
+
+  const posMap = {};
+  for (const p of nodesPos) {
+    p.x = cx + Math.cos(p.angle) * R * p.rNorm;
+    p.y = cy + Math.sin(p.angle) * R * p.rNorm;
+    posMap[p.ch.id] = p;
+  }
+
+  // Relations
+  for (const r of relations) {
+    const pa = posMap[r.a], pb = posMap[r.b];
+    if (!pa || !pb) continue;
+    const since = r.since?.node in nodeIndex ? nodeIndex[r.since.node] : Math.min(pa.ch._first, pb.ch._first);
+    const until = r.until?.node in nodeIndex ? nodeIndex[r.until.node] : timeline.nodes.length;
+    const active = cursor >= since && cursor <= until;
+    const relatedSel = selectedChar && (r.a === selectedChar.id || r.b === selectedChar.id);
+    if (!active && !relatedSel) continue;
+    ctx.strokeStyle = REL_COLORS[r.type] || '#7fd3ff';
+    ctx.globalAlpha = relatedSel ? 0.9 : 0.32;
+    ctx.lineWidth = relatedSel ? 2 : 1;
+    ctx.beginPath(); ctx.moveTo(pa.x, pa.y); ctx.lineTo(pb.x, pb.y); ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+
+  // Characters
+  for (const p of nodesPos) {
+    const st = charState(p.ch, cursor);
+    const isSel = selectedChar && selectedChar.id === p.ch.id;
+    const rad = (p.ring === 0 ? 7.5 : p.ring === 1 ? 5.2 : 3.8) + (isSel ? 2.5 : 0);
+
+    if (st === 'hibernating') {
+      ctx.save();
+      ctx.strokeStyle = '#ffc46b'; ctx.lineWidth = 1.8; ctx.setLineDash([3, 3]);
+      ctx.beginPath(); ctx.arc(p.x, p.y, rad + 4, 0, Math.PI * 2); ctx.stroke();
+      ctx.restore();
+    }
+    ctx.fillStyle = st === 'active' ? '#7fd3ff' : st === 'hibernating' ? '#ffc46b' : '#3a4b63';
+    ctx.globalAlpha = st === 'unborn' ? 0.28 : st === 'dead' ? 0.45 : 1;
+    ctx.beginPath(); ctx.arc(p.x, p.y, rad, 0, Math.PI * 2); ctx.fill();
+
+    if (p.ring <= 1 || isSel || st === 'hibernating') {
+      ctx.fillStyle = isSel ? '#fff' : st === 'hibernating' ? '#ffe0a8' : '#d8ebff';
+      ctx.font = (p.ring === 0 ? '600 12px ' : '400 10px ') + '-apple-system, PingFang SC, sans-serif';
+      ctx.fillText(p.ch.name, p.x + rad + 5, p.y + 4);
+    }
+  }
+  ctx.globalAlpha = 1;
+}
+
+canvas.addEventListener('click', e => {
+  const rect = canvas.getBoundingClientRect();
+  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  let hit = null, best = 16;
+  for (const p of nodesPos) {
+    const d = Math.hypot(mx - p.x, my - p.y);
+    if (d < best) { best = d; hit = p.ch; }
+  }
+  if (hit) openChar(hit);
+});
+
+function buildLifelines() {
+  const wrap = $('life-wrap');
+  const total = Math.max(1, timeline.nodes.length - 1);
+  const keyChars = characters.filter(c => (c.hibernations && c.hibernations.length) || c._apps.length >= 5)
+    .sort((a, b) => a._first - b._first);
+
+  wrap.innerHTML = keyChars.map(c => {
+    const left = (c._first / total) * 100, width = Math.max(1.5, ((c._last - c._first) / total) * 100);
+    const hibs = (c.hibernations || []).map(h => {
+      const a = eraPointToIndex(h.from), b = eraPointToIndex(h.to);
+      if (a < 0 || b < a) return '';
+      return `<div class="life-hib" style="left:${(a/total)*100}%;width:${Math.max(1, ((b-a)/total)*100)}%" title="冬眠跳跃"></div>`;
+    }).join('');
+    return `<div class="life-row">
+      <div class="life-name" data-id="${c.id}">${esc(c.name)}</div>
+      <div class="life-bar">
+        <div class="life-seg" style="left:${left}%;width:${width}%"></div>
+        ${hibs}
+        <div class="life-cursor" style="left:${(cursor/total)*100}%"></div>
+      </div>
+    </div>`;
+  }).join('');
+
+  wrap.querySelectorAll('.life-name').forEach(el => el.onclick = () => openChar(charMap[el.dataset.id]));
+}
+
+function updateCursor() {
+  const n = timeline.nodes[cursor];
+  const eraName = timeline.eras.find(e => e.id === n.era)?.name || n.era;
+  $('now-label').textContent = `${eraName} · ${n.time?.label || ''} · ${n.title}`;
+  drawNet();
+  const pct = (cursor / Math.max(1, timeline.nodes.length - 1)) * 100;
+  document.querySelectorAll('.life-cursor').forEach(el => el.style.left = pct + '%');
+}
+
+function openChar(ch) {
+  selectedChar = ch;
+  drawNet();
+  const st = charState(ch, cursor);
+  const stText = { active: '活跃', hibernating: '冬眠中', unborn: '尚未出场', dead: '已故' }[st];
+  const rels = relations.filter(r => r.a === ch.id || r.b === ch.id).map(r => {
+    const other = charMap[r.a === ch.id ? r.b : r.a];
+    return `<div style="margin-bottom:6px;font-size:13px"><span class="pill">${esc(r.label)}</span><strong>${esc(other?.name || '')}</strong></div>`;
+  }).join('');
+  const hibs = (ch.hibernations || []).map(h => {
+    const e1 = timeline.eras.find(e => e.id === h.from?.era)?.name || h.from?.era;
+    const e2 = timeline.eras.find(e => e.id === h.to?.era)?.name || h.to?.era;
+    return `<div style="font-size:12px;color:var(--warm)">${esc(e1)} ${h.from?.year ?? ''} → ${esc(e2)} ${h.to?.year ?? ''}</div>`;
+  }).join('');
+  const apps = ch._apps.slice(0, 12).map(i => {
+    const n = timeline.nodes[i];
+    return `<a class="node-link" href="./index.html?node=${esc(n.id)}">${esc(n.time?.label)} · ${esc(n.title)} →</a>`;
+  }).join('');
+
+  $('drawer-body').innerHTML = `
+    <div style="margin-bottom:8px"><span class="pill">${esc(ch.faction || '人类')}</span><span class="pill">${stText}</span></div>
+    <h2 style="margin:4px 0 8px">${esc(ch.name)}</h2>
+    <p style="margin:0;color:#d6e6f8">${esc(ch.summary || '')}</p>
+    ${hibs ? `<div class="d-sec"><h4>冬眠跃迁</h4>${hibs}</div>` : ''}
+    ${rels ? `<div class="d-sec"><h4>人物关系</h4>${rels}</div>` : ''}
+    <div class="d-sec"><h4>主要出场节点（共 ${ch._apps.length} 处）</h4>${apps}</div>
+  `;
+  $('drawer').classList.add('open');
+}
+
+$('d-close').onclick = () => { $('drawer').classList.remove('open'); selectedChar = null; drawNet(); };
+$('slider').oninput = e => { cursor = Number(e.target.value); updateCursor(); };
+$('btn-play').onclick = () => {
+  playing = !playing;
+  $('btn-play').textContent = playing ? '⏸ 暂停' : '▶ 播放时间轴';
+  if (playing) {
+    timer = setInterval(() => {
+      cursor = (cursor + 1) % timeline.nodes.length;
+      $('slider').value = cursor;
+      updateCursor();
+    }, 260);
+  } else clearInterval(timer);
+};
+$('btn-net').onclick = () => {
+  view = 'net'; $('btn-net').classList.add('active'); $('btn-life').classList.remove('active');
+  $('life-wrap').classList.remove('show'); canvas.style.display = 'block'; drawNet();
+};
+$('btn-life').onclick = () => {
+  view = 'life'; $('btn-life').classList.add('active'); $('btn-net').classList.remove('active');
+  canvas.style.display = 'none'; $('life-wrap').classList.add('show');
+};
+
+init();
+</script>
+</body>
+</html>

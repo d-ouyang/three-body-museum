@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>三体剧情时间线 · 纪元星图</title>
+<style>
+  :root {
+    --bg: #030712;
+    --panel: rgba(9, 18, 36, .88);
+    --line: rgba(127, 211, 255, .18);
+    --glow: #7fd3ff;
+    --warm: #ffc46b;
+    --text: #e8f2ff;
+    --muted: #8ea9c7;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; width: 100%; height: 100%; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 0%, #0d1c38 0%, var(--bg) 72%);
+    color: var(--text);
+    font: 14px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  }
+  header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 20;
+    height: 56px; padding: 0 20px;
+    display: flex; align-items: center; gap: 14px;
+    background: rgba(3, 7, 18, .82); backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  header a.back { color: var(--glow); text-decoration: none; font-size: 13px; white-space: nowrap; }
+  header h1 { margin: 0; font-size: 16px; letter-spacing: .12em; white-space: nowrap; }
+  .seg {
+    display: inline-flex; padding: 3px; border-radius: 999px;
+    background: rgba(127, 211, 255, .08); border: 1px solid var(--line);
+  }
+  .seg button, .seg a {
+    border: 0; background: none; color: var(--muted); text-decoration: none;
+    padding: 4px 12px; border-radius: 999px; font-size: 12px; cursor: pointer; white-space: nowrap;
+  }
+  .seg button.active { background: rgba(127, 211, 255, .24); color: #fff; }
+  .seg a:hover, .seg button:hover { color: #fff; }
+  .tools { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .tools select, .tools input {
+    background: #071124; color: var(--text); border: 1px solid var(--line);
+    border-radius: 8px; padding: 5px 10px; font-size: 12px;
+  }
+  .tools input { width: 170px; }
+
+  #stage-wrap { position: fixed; inset: 56px 0 52px 0; overflow: hidden; }
+  #star-canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+  #star-canvas.dragging { cursor: grabbing; }
+
+  #lanes-wrap {
+    position: absolute; inset: 0; overflow: auto; display: none;
+    padding: 20px 24px 40px;
+  }
+  #lanes-wrap.show { display: block; }
+  .lanes-table { position: relative; min-width: max-content; }
+  .lane-row {
+    display: flex; align-items: center; height: 42px;
+    border-bottom: 1px solid rgba(127, 211, 255, .08);
+  }
+  .lane-label {
+    position: sticky; left: 0; z-index: 5; width: 138px; flex-shrink: 0;
+    padding: 0 12px; font-size: 12px; color: var(--text);
+    background: rgba(5, 11, 24, .92); border-right: 1px solid var(--line);
+    height: 100%; display: flex; align-items: center; gap: 8px;
+  }
+  .lane-dot-swatch { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .lane-track { position: relative; height: 100%; flex: 1; }
+  .lane-node {
+    position: absolute; top: 50%; transform: translate(-50%, -50%);
+    width: 10px; height: 10px; border-radius: 50%; cursor: pointer;
+    border: 1.5px solid rgba(255,255,255,.7); transition: transform .15s;
+  }
+  .lane-node.w3 { width: 14px; height: 14px; box-shadow: 0 0 10px currentColor; }
+  .lane-node:hover { transform: translate(-50%, -50%) scale(1.45); z-index: 6; }
+
+  #countdown-banner {
+    position: fixed; top: 68px; left: 50%; transform: translateX(-50%); z-index: 15;
+    padding: 6px 16px; border-radius: 999px; font-size: 12px; letter-spacing: .12em;
+    background: rgba(255, 106, 92, .16); border: 1px solid rgba(255, 106, 92, .55);
+    color: #ffb8b0; display: none; pointer-events: none;
+  }
+
+  #tooltip {
+    position: fixed; z-index: 25; pointer-events: none; display: none;
+    max-width: 260px; padding: 8px 12px; border-radius: 10px;
+    background: rgba(6, 14, 30, .94); border: 1px solid var(--glow);
+    box-shadow: 0 8px 24px rgba(0,0,0,.5); font-size: 12px;
+  }
+  #tooltip .t-time { color: var(--glow); font-size: 11px; }
+  #tooltip .t-title { font-weight: 600; margin-top: 2px; }
+
+  #drawer {
+    position: fixed; top: 56px; right: 0; bottom: 52px; width: min(420px, 92vw); z-index: 30;
+    background: var(--panel); backdrop-filter: blur(18px);
+    border-left: 1px solid var(--line); padding: 20px 22px 32px; overflow-y: auto;
+    transform: translateX(100%); transition: transform .26s ease;
+  }
+  #drawer.open { transform: translateX(0); }
+  .d-close {
+    position: absolute; top: 14px; right: 16px; border: 1px solid var(--line);
+    background: rgba(127, 211, 255, .08); color: var(--text);
+    width: 30px; height: 30px; border-radius: 50%; cursor: pointer; font-size: 16px;
+  }
+  .d-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; padding-right: 36px; }
+  .pill {
+    padding: 2px 9px; border-radius: 999px; font-size: 11px;
+    background: rgba(127, 211, 255, .1); border: 1px solid var(--line); color: var(--glow);
+  }
+  .pill.warm { color: var(--warm); border-color: rgba(255, 196, 107, .5); }
+  #drawer h2 { margin: 4px 0 10px; font-size: 20px; line-height: 1.35; }
+  #drawer p.summary { margin: 0 0 14px; color: #d6e6f8; font-size: 14px; }
+  #drawer blockquote {
+    margin: 8px 0; padding: 8px 12px; border-left: 2px solid var(--warm);
+    background: rgba(255, 196, 107, .07); color: #f6e7c8; font-size: 13px;
+  }
+  .d-sec { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .d-sec h4 { margin: 0 0 8px; font-size: 12px; color: var(--muted); letter-spacing: .1em; }
+  .exhibit-card {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 14px; border-radius: 10px; text-decoration: none; color: #fff;
+    background: linear-gradient(135deg, rgba(127, 211, 255, .18), rgba(127, 211, 255, .05));
+    border: 1px solid var(--glow); margin-bottom: 8px;
+  }
+  .exhibit-card:hover { background: rgba(127, 211, 255, .28); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .char-chip {
+    padding: 3px 10px; border-radius: 999px; font-size: 12px; text-decoration: none;
+    background: rgba(127, 211, 255, .1); border: 1px solid var(--line); color: var(--text);
+  }
+  .char-chip:hover { border-color: var(--glow); color: #fff; }
+  .media-slot {
+    padding: 12px; border-radius: 10px; border: 1px dashed var(--line);
+    color: var(--muted); font-size: 12px; background: rgba(255,255,255,.02);
+  }
+
+  footer {
+    position: fixed; left: 0; right: 0; bottom: 0; height: 52px; z-index: 20;
+    background: rgba(3, 7, 18, .88); backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line); padding: 0 16px;
+    display: flex; align-items: center; gap: 8px; overflow-x: auto;
+  }
+  .era-btn {
+    border: 1px solid var(--line); background: rgba(127, 211, 255, .06);
+    color: var(--muted); border-radius: 999px; padding: 4px 11px;
+    font-size: 12px; cursor: pointer; white-space: nowrap;
+  }
+  .era-btn:hover, .era-btn.active { border-color: var(--glow); color: #fff; background: rgba(127, 211, 255, .2); }
+  .zoom-box { margin-left: auto; display: flex; align-items: center; gap: 6px; flex-shrink: 0; font-size: 12px; color: var(--muted); }
+  .zoom-box button {
+    width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line);
+    background: rgba(127, 211, 255, .08); color: #fff; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="../index.html">← 大厅</a>
+  <h1>三体剧情时间线</h1>
+  <div class="seg">
+    <button id="btn-star" class="active">纪元星图</button>
+    <button id="btn-lanes">叙事线视图</button>
+    <a href="./relations.html">人物关系图 →</a>
+  </div>
+  <div class="tools">
+    <select id="f-filter">
+      <option value="all">全部 320 节点</option>
+      <option value="w3">仅名场面 (★3)</option>
+      <option value="3d">关联 3D 展品</option>
+    </select>
+    <input id="f-search" type="search" placeholder="搜索节点 / 人物…" />
+  </div>
+</header>
+
+<div id="countdown-banner">威慑纪元最后十分钟 · 16:17:34 — 16:27:58</div>
+<div id="stage-wrap">
+  <canvas id="star-canvas"></canvas>
+  <div id="lanes-wrap"></div>
+</div>
+<div id="tooltip"><div class="t-time"></div><div class="t-title"></div></div>
+
+<aside id="drawer" aria-label="节点详情">
+  <button class="d-close" id="d-close" aria-label="关闭">×</button>
+  <div id="drawer-body"></div>
+</aside>
+
+<footer id="era-bar"></footer>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const BOOK_NAMES = { 1: '《三体》', 2: '《黑暗森林》', 3: '《死神永生》' };
+const FORM_NAMES = { '3d': '适合 3D 建模', wallpaper: '适合叙事壁纸', both: '3D + 叙事壁纸' };
+const EXHIBIT_NAMES = {
+  'red-coast': '红岸基地', 'judgment-day': '审判日号', droplet: '水滴探测器',
+  'natural-selection': '自然选择号', gravity: '万有引力号', 'blue-space': '蓝色空间号', halo: '星环号'
+};
+const LINE_COLORS = [
+  '#ff8a65', '#7fd3ff', '#ffd54f', '#ba68c8', '#ef5350', '#4dd0e1',
+  '#64b5f6', '#ffb74d', '#f06292', '#81c784', '#4fc3f7', '#aed581', '#ce93d8'
+];
+
+let data, characters, charMap, eraMap, lineMap, lineColor;
+let view = 'star', filter = 'all', query = '', selectedId = null, hovered = null;
+let zoom = 1.2, panX = 40, dragging = false, dragStartX = 0, panStartX = 0;
+let stars = [], eraBounds = [];
+
+const canvas = $('star-canvas');
+const ctx = canvas.getContext('2d');
+
+async function init() {
+  const [t, c] = await Promise.all([
+    fetch('./data/timeline.json').then(r => r.json()),
+    fetch('./data/characters.json').then(r => r.json())
+  ]);
+  data = t; characters = c;
+  charMap = Object.fromEntries(c.map(x => [x.id, x]));
+  eraMap = Object.fromEntries(t.eras.map(e => [e.id, e.name]));
+  lineMap = Object.fromEntries(t.storylines.map(s => [s.id, s.name]));
+  lineColor = Object.fromEntries(t.storylines.map((s, i) => [s.id, LINE_COLORS[i % LINE_COLORS.length]]));
+
+  buildEraBar();
+  layoutStars();
+  buildLanes();
+  resize();
+  window.addEventListener('resize', resize);
+
+  const params = new URLSearchParams(location.search);
+  if (params.get('node')) {
+    const n = data.nodes.find(x => x.id === params.get('node'));
+    if (n) { openDrawer(n); focusNode(n.id); }
+  }
+}
+
+function buildEraBar() {
+  const bar = $('era-bar');
+  bar.innerHTML = data.eras.map(e => `<button class="era-btn" data-era="${e.id}">${esc(e.name)}</button>`).join('') +
+    `<div class="zoom-box"><button id="z-out">−</button><span id="z-val">1.2×</span><button id="z-in">+</button><button id="z-fit" title="复位">↺</button></div>`;
+  bar.querySelectorAll('.era-btn').forEach(btn => btn.onclick = () => focusEra(btn.dataset.era));
+  $('z-in').onclick = () => setZoom(zoom * 1.35);
+  $('z-out').onclick = () => setZoom(zoom / 1.35);
+  $('z-fit').onclick = () => { zoom = 1.2; panX = 40; draw(); };
+}
+
+function layoutStars() {
+  const total = data.nodes.length;
+  const baseWidth = Math.max(2200, total * 22);
+  eraBounds = [];
+  let curEra = null, startX = 0;
+  stars = data.nodes.map((n, i) => {
+    const x = 100 + (i / Math.max(1, total - 1)) * (baseWidth - 200);
+    const lineIdx = Math.max(0, data.storylines.findIndex(s => s.id === n.storylines[0]));
+    const yNorm = 0.16 + ((lineIdx + ((i % 3) - 1) * 0.22) / Math.max(1, data.storylines.length)) * 0.68;
+    if (n.era !== curEra) {
+      if (curEra) eraBounds[eraBounds.length - 1].x2 = x;
+      curEra = n.era; startX = x;
+      eraBounds.push({ id: n.era, name: eraMap[n.era], x1: x, x2: baseWidth - 80 });
+    }
+    return { node: n, x, yNorm, color: lineColor[n.storylines[0]] || '#7fd3ff' };
+  });
+}
+
+function matches(n) {
+  if (filter === 'w3' && n.weight < 3) return false;
+  if (filter === '3d' && !(n.exhibits && n.exhibits.length)) return false;
+  if (query) {
+    const hay = [n.title, n.summary, n.time?.label, ...(n.characters || []).map(id => charMap[id]?.name || id)].join(' ').toLowerCase();
+    if (!hay.includes(query)) return false;
+  }
+  return true;
+}
+
+function resize() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  canvas.width = Math.round(w * dpr);
+  canvas.height = Math.round(h * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  draw();
+}
+
+function setZoom(next, centerX = canvas.clientWidth / 2) {
+  const prev = zoom;
+  zoom = Math.max(0.45, Math.min(14, next));
+  panX = centerX - (centerX - panX) * (zoom / prev);
+  $('z-val').textContent = zoom.toFixed(1) + '×';
+  draw();
+}
+
+function focusEra(eraId) {
+  const b = eraBounds.find(e => e.id === eraId);
+  if (!b) return;
+  const w = canvas.clientWidth;
+  const span = Math.max(120, b.x2 - b.x1);
+  zoom = Math.max(0.8, Math.min(8, (w * 0.72) / span));
+  panX = w * 0.14 - b.x1 * zoom;
+  $('z-val').textContent = zoom.toFixed(1) + '×';
+  draw();
+}
+
+function focusNode(nodeId) {
+  const s = stars.find(x => x.node.id === nodeId);
+  if (!s) return;
+  zoom = Math.max(zoom, 2.6);
+  panX = canvas.clientWidth * 0.4 - s.x * zoom;
+  $('z-val').textContent = zoom.toFixed(1) + '×';
+  draw();
+}
+
+function draw() {
+  if (view !== 'star') return;
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  ctx.clearRect(0, 0, w, h);
+
+  // Subtle background stars
+  ctx.fillStyle = 'rgba(200, 225, 255, .28)';
+  for (let i = 0; i < 90; i++) {
+    const sx = ((i * 197.3) % w), sy = ((i * 89.7) % h);
+    ctx.fillRect(sx, sy, i % 4 === 0 ? 1.6 : 1, i % 4 === 0 ? 1.6 : 1);
+  }
+
+  // Era bands & vertical dividers
+  let showCountdown = false;
+  for (let i = 0; i < eraBounds.length; i++) {
+    const b = eraBounds[i];
+    const x1 = b.x1 * zoom + panX, x2 = b.x2 * zoom + panX;
+    if (x2 < -60 || x1 > w + 60) continue;
+    ctx.fillStyle = i % 2 === 0 ? 'rgba(127, 211, 255, .025)' : 'rgba(255, 196, 107, .018)';
+    ctx.fillRect(x1, 0, x2 - x1, h);
+    ctx.strokeStyle = 'rgba(127, 211, 255, .14)';
+    ctx.beginPath(); ctx.moveTo(x1, 0); ctx.lineTo(x1, h); ctx.stroke();
+    ctx.fillStyle = 'rgba(127, 211, 255, .75)';
+    ctx.font = '600 12px -apple-system, PingFang SC, sans-serif';
+    ctx.fillText(b.name, Math.max(10, x1 + 10), 26);
+    if (b.id === 'deterrence' && zoom >= 3.2 && x1 < w * 0.8 && x2 > w * 0.2) showCountdown = true;
+  }
+  $('countdown-banner').style.display = showCountdown ? 'block' : 'none';
+
+  // Spine curve connecting visible stars
+  ctx.strokeStyle = 'rgba(127, 211, 255, .16)';
+  ctx.lineWidth = 1.2;
+  ctx.beginPath();
+  let first = true;
+  for (const s of stars) {
+    const sx = s.x * zoom + panX, sy = s.yNorm * h;
+    if (first) { ctx.moveTo(sx, sy); first = false; } else ctx.lineTo(sx, sy);
+  }
+  ctx.stroke();
+
+  // Draw stars & smart labels
+  const labelBoxes = [];
+  for (const s of stars) {
+    const sx = s.x * zoom + panX, sy = s.yNorm * h;
+    if (sx < -30 || sx > w + 30) continue;
+    const hit = matches(s.node);
+    const isSel = s.node.id === selectedId, isHov = hovered && hovered.node.id === s.node.id;
+    const r = (s.node.weight === 3 ? 6.2 : s.node.weight === 2 ? 4.2 : 2.8) + (isSel || isHov ? 2.5 : 0);
+
+    ctx.globalAlpha = hit ? 1 : 0.14;
+    if (s.node.weight === 3 || isSel || isHov) {
+      const g = ctx.createRadialGradient(sx, sy, 0, sx, sy, r * 3.4);
+      g.addColorStop(0, s.node.weight === 3 ? 'rgba(255,196,107,.75)' : 'rgba(127,211,255,.7)');
+      g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(sx, sy, r * 3.4, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.fillStyle = s.node.weight === 3 ? '#ffc46b' : s.color;
+    ctx.beginPath(); ctx.arc(sx, sy, r, 0, Math.PI * 2); ctx.fill();
+
+    if (s.node.exhibits && s.node.exhibits.length) {
+      ctx.strokeStyle = '#7fd3ff'; ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.arc(sx, sy, r + 4, 0, Math.PI * 2); ctx.stroke();
+    }
+
+    const wantLabel = hit && (isSel || isHov || (s.node.weight === 3 && zoom >= 0.8) || (s.node.weight === 2 && zoom >= 2.2) || zoom >= 4.5);
+    if (wantLabel) {
+      const lx = sx + r + 7, ly = sy + 4;
+      const box = { x1: lx, y1: ly - 12, x2: lx + s.node.title.length * 12 + 8, y2: ly + 4 };
+      const collide = !isSel && !isHov && labelBoxes.some(b => !(box.x2 < b.x1 || box.x1 > b.x2 || box.y2 < b.y1 || box.y1 > b.y2));
+      if (!collide) {
+        labelBoxes.push(box);
+        ctx.fillStyle = isSel || isHov ? '#fff' : s.node.weight === 3 ? '#ffe3b3' : '#cfe5ff';
+        ctx.font = (s.node.weight === 3 ? '600 12px ' : '400 11px ') + '-apple-system, PingFang SC, sans-serif';
+        ctx.fillText(s.node.title, lx, ly);
+      }
+    }
+  }
+  ctx.globalAlpha = 1;
+}
+
+function hitTest(mx, my) {
+  const h = canvas.clientHeight;
+  let best = null, bestD = 16;
+  for (const s of stars) {
+    if (!matches(s.node)) continue;
+    const sx = s.x * zoom + panX, sy = s.yNorm * h;
+    const d = Math.hypot(mx - sx, my - sy);
+    if (d < bestD) { bestD = d; best = s; }
+  }
+  return best;
+}
+
+canvas.addEventListener('pointerdown', e => {
+  dragging = true; dragStartX = e.clientX; panStartX = panX;
+  canvas.classList.add('dragging');
+});
+window.addEventListener('pointermove', e => {
+  if (dragging) {
+    panX = panStartX + (e.clientX - dragStartX);
+    draw();
+    return;
+  }
+  if (view !== 'star') return;
+  const rect = canvas.getBoundingClientRect();
+  const hit = hitTest(e.clientX - rect.left, e.clientY - rect.top);
+  hovered = hit;
+  canvas.style.cursor = hit ? 'pointer' : 'grab';
+  const tip = $('tooltip');
+  if (hit) {
+    tip.style.display = 'block';
+    tip.style.left = Math.min(window.innerWidth - 270, e.clientX + 14) + 'px';
+    tip.style.top = Math.min(window.innerHeight - 90, e.clientY + 14) + 'px';
+    tip.querySelector('.t-time').textContent = `${eraMap[hit.node.era]} · ${hit.node.time?.label || ''}`;
+    tip.querySelector('.t-title').textContent = hit.node.title;
+  } else tip.style.display = 'none';
+  draw();
+});
+window.addEventListener('pointerup', e => {
+  if (!dragging) return;
+  dragging = false; canvas.classList.remove('dragging');
+  if (Math.abs(e.clientX - dragStartX) < 5) {
+    const rect = canvas.getBoundingClientRect();
+    const hit = hitTest(e.clientX - rect.left, e.clientY - rect.top);
+    if (hit) openDrawer(hit.node);
+  }
+});
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  const rect = canvas.getBoundingClientRect();
+  setZoom(zoom * Math.exp(-e.deltaY * 0.0014), e.clientX - rect.left);
+}, { passive: false });
+
+function buildLanes() {
+  const wrap = $('lanes-wrap');
+  const step = 22, totalW = data.nodes.length * step + 80;
+  let html = `<div class="lanes-table" style="width:${totalW + 140}px">`;
+  for (const s of data.storylines) {
+    const color = lineColor[s.id];
+    let dots = '';
+    data.nodes.forEach((n, i) => {
+      if (!(n.storylines || []).includes(s.id)) return;
+      const x = 30 + i * step;
+      dots += `<div class="lane-node w${n.weight}" data-id="${n.id}" title="${esc(n.time?.label + ' · ' + n.title)}" style="left:${x}px;background:${color};color:${color}"></div>`;
+    });
+    html += `<div class="lane-row">
+      <div class="lane-label"><span class="lane-dot-swatch" style="background:${color}"></span>${esc(s.name)}</div>
+      <div class="lane-track">${dots}</div>
+    </div>`;
+  }
+  html += '</div>';
+  wrap.innerHTML = html;
+  wrap.querySelectorAll('.lane-node').forEach(el => el.onclick = () => {
+    const n = data.nodes.find(x => x.id === el.dataset.id);
+    if (n) openDrawer(n);
+  });
+}
+
+function openDrawer(n) {
+  selectedId = n.id;
+  draw();
+  const quotes = (n.quotes || []).map(q => `<blockquote>“${esc(q.text)}” <span style="opacity:.6">（第 ${q.line} 行）</span></blockquote>`).join('');
+  const exhibits = (n.exhibits || []).map(e => `<a class="exhibit-card" href="../exhibits/${esc(e)}/index.html"><span>进入 3D 展厅：<strong>${esc(EXHIBIT_NAMES[e] || e)}</strong></span><span>→</span></a>`).join('');
+  const people = (n.characters || []).map(id => `<a class="char-chip" href="./relations.html?char=${esc(id)}&node=${esc(n.id)}">${esc(charMap[id]?.name || id)}</a>`).join('');
+  const cands = (n.candidates || []).length ? `<p style="margin:6px 0 0;color:var(--glow)">未来 3D 建模候选：${n.candidates.map(esc).join('、')}</p>` : '';
+  const src = n.source ? `${BOOK_NAMES[n.source.book] || ''} · ${esc(n.source.chapter)}（第 ${n.source.lines?.[0]}–${n.source.lines?.[1]} 行）` : '';
+
+  $('drawer-body').innerHTML = `
+    <div class="d-meta">
+      <span class="pill">${esc(eraMap[n.era] || n.era)}</span>
+      <span class="pill">${esc(n.time?.label)}</span>
+      <span class="pill ${n.weight === 3 ? 'warm' : ''}">${'★'.repeat(n.weight)}</span>
+      <span class="pill">${esc(FORM_NAMES[n.form] || n.form)}</span>
+    </div>
+    <h2>${esc(n.title)}</h2>
+    <p class="summary">${esc(n.summary)}</p>
+    ${quotes}
+    ${exhibits ? `<div class="d-sec"><h4>关联 3D 模型</h4>${exhibits}</div>` : ''}
+    <div class="d-sec">
+      <h4>出场人物（点击查看关系图）</h4>
+      <div class="chips">${people || '<span style="color:var(--muted);font-size:12px">无特定出场人物</span>'}</div>
+    </div>
+    <div class="d-sec">
+      <h4>叙事壁纸与短视频预留位</h4>
+      <div class="media-slot">
+        当前节点预留了 <code>media.wallpaper</code> 与 <code>media.video</code> 挂载位，后续生成概念壁纸或短视频后可直接在此展示。${cands}
+      </div>
+    </div>
+    <div class="d-sec" style="font-size:12px;color:var(--muted)">原文出处：${src}</div>
+  `;
+  $('drawer').classList.add('open');
+}
+
+$('d-close').onclick = () => { $('drawer').classList.remove('open'); selectedId = null; draw(); };
+$('btn-star').onclick = () => {
+  view = 'star'; $('btn-star').classList.add('active'); $('btn-lanes').classList.remove('active');
+  $('lanes-wrap').classList.remove('show'); canvas.style.display = 'block'; draw();
+};
+$('btn-lanes').onclick = () => {
+  view = 'lanes'; $('btn-lanes').classList.add('active'); $('btn-star').classList.remove('active');
+  canvas.style.display = 'none'; $('lanes-wrap').classList.add('show'); $('countdown-banner').style.display = 'none';
+};
+$('f-filter').onchange = e => { filter = e.target.value; draw(); };
+$('f-search').oninput = e => { query = e.target.value.trim().toLowerCase(); draw(); };
+
+init();
+</script>
+</body>
+</html>
