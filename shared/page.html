@@ -73,7 +73,7 @@
       <section id="overview">
         <div class="identity">
           <div class="eyebrow">{{eyebrow}}</div>
-          <h1>{{name}}</h1>
+          <h1{{nameAttrs}}>{{name}}</h1>
           <div class="english" lang="en">{{english}}</div>
         </div>
         <dl class="facts">
@@ -114,7 +114,7 @@
       <button class="icon-btn" id="reset" aria-label="复位视角" data-tip="复位视角 · R"><svg class="icon"><use href="#i-fit"/></svg></button>
     </div>
 
-    <button type="button" id="field" role="switch" aria-checked="false" aria-label="{{effectLabel}}" data-tip="{{effectTipOff}}">
+    <button type="button" id="field" role="switch" aria-checked="{{effectChecked}}" aria-label="{{effectLabel}}" data-tip="{{effectTip}}">
       <svg class="icon"><use href="#i-wave"/></svg>
       <span>{{effectLabel}}</span><i class="switch"></i>
     </button>

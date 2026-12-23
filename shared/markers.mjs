@@ -95,7 +95,11 @@ export function markers({ catalog, anchors }, select, highlight, getState) {
         const leftEdge = tall ? 14 : area.left - 14;
         const rightEdge = tall ? width - 14 : area.right + 5;
         const end = clamp(rightwards ? px + reach : px - reach - w, leftEdge, rightEdge - w);
-        const base = clamp(py + (rightwards ? reach * 0.8 : -reach * 0.6), area.top + h - 14, area.bottom + 3);
+        let base = clamp(py + (rightwards ? reach * 0.8 : -reach * 0.6), area.top + h - 14, area.bottom + 3);
+        if (tall && px >= end - 8 && px <= end + w + 8 && Math.abs(base - py) < h + 8) {
+          const above = py - reach - 8, below = py + h + reach + 8;
+          base = above >= area.top + h - 14 ? above : clamp(below, area.top + h - 14, area.bottom + 3);
+        }
         const start = rightwards ? end : end + w;
         const last = rightwards ? end + w : end;
         place(end, base - h - 2, px, py, `M${px} ${py}L${start} ${base}H${last}`);
@@ -105,8 +109,11 @@ export function markers({ catalog, anchors }, select, highlight, getState) {
 
     const [ox, oy] = project((anchors.center ?? new Vector3()).clone());
     const taken = [];
+    const partCtx = { mode, slice, spread, effect };
     parts.forEach(({ button, id, hide, place }) => {
-      const anchor = anchors.part(id, groups).clone().add(groups[id].position);
+      const raw = anchors.part(id, groups, partCtx);
+      if (!raw) { hide(true); return; }
+      const anchor = raw.clone().add(groups[id].position);
       const [px, py] = project(anchor);
         if (offscreen(px, py)) { hide(true); return; }
       hide(false);

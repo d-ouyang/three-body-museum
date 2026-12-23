@@ -291,6 +291,7 @@ kbd { border:1px solid #c7d7f43d; color:#e6f3ff; font:12px/1.6 var(--mono); padd
   .eyebrow { font-size:12px; gap:9px; letter-spacing:.18em; }
   .eyebrow::before { width:19px; }
   h1 { font-size:clamp(44px,11.8vw,67px); margin:9px 0 4px -.04em; }
+  h1.long { font-size:clamp(30px,8.2vw,52px); }
   .english { font-size:10px; letter-spacing:.45em; }
   .facts { width:auto; border:0; margin:0; padding:0; gap:8px; }
   .facts div { gap:12px; }

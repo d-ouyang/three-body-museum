@@ -32,10 +32,13 @@ export function assertFramed(frame, extents, states = [['whole', -1], ['cut', -1
 }
 
 function snapshot(probe) {
-  const values = [];
+  const values = [], visible = [];
   probe.root.updateMatrixWorld(true);
-  probe.root.traverse(node => values.push(...node.matrixWorld.elements));
-  return values;
+  probe.root.traverse(node => {
+    values.push(...node.matrixWorld.elements);
+    visible.push(node.visible);
+  });
+  return { values, visible };
 }
 
 // Disassembling, cutting and isolating repeatedly must return every node to rest.
@@ -50,6 +53,7 @@ export function assertRoundTrip(createProbe, rounds = 4) {
     probe.pose({});
   }
   const back = snapshot(probe);
-  assert.equal(back.length, rest.length, '往复后节点数量变化');
-  assert.ok(back.every((v, i) => Math.abs(v - rest[i]) < 1e-7), '往复拆合后出现漂移');
+  assert.equal(back.values.length, rest.values.length, '往复后节点数量变化');
+  assert.ok(back.values.every((v, i) => Math.abs(v - rest.values[i]) < 1e-7), '往复拆合后出现漂移');
+  assert.deepEqual(back.visible, rest.visible, '往复拆合后节点可见性未复原');
 }

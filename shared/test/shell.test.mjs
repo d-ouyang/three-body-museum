@@ -58,3 +58,25 @@ test('测试工具：assertRoundTrip 能发现拆合漂移', () => {
   assertRoundTrip(make(false));
   assert.throws(() => assertRoundTrip(make(true)), /漂移/);
 });
+
+test('页面模板：支持默认开启的专属开关与长标题标记', () => {
+  const page = renderPage({
+    ...text,
+    name: '自然选择号',
+    effect: { ...text.effect, defaultOn: true }
+  });
+  assert.ok(page.includes('<h1 class="long">自然选择号</h1>'));
+  assert.ok(page.includes('aria-checked="true"'));
+  assert.ok(page.includes('data-tip="关闭"'));
+  assert.ok(page.includes('<dd id="effect-state"><span style="color:var(--signal)">运行</span></dd>'));
+});
+
+test('测试工具：assertRoundTrip 能发现可见性未复原', () => {
+  const bad = () => {
+    const root = new Group(), part = new Group(), fx = new Group();
+    fx.visible = false;
+    root.add(part, fx);
+    return { root, parts: [part], pose: ({ effect = 0 }) => { if (effect > 0) fx.visible = true; } };
+  };
+  assert.throws(() => assertRoundTrip(bad), /可见性/);
+});

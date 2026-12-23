@@ -30,10 +30,11 @@ export function createScene(canvas, exhibit, drawHUD, shaderError) {
   const q = probe.root.quaternion;
   const target = new Quaternion();
   const pivot = new Vector3(), aim = new Vector3();
-  const v = { cx: 0, cy: 0, scale: 1, zoom: 1, spread: 0, slice: 0, isolation: 0, effect: 0 };
+  const defaultOn = Boolean(exhibit.text?.effect?.defaultOn);
+  const v = { cx: 0, cy: 0, scale: 1, zoom: 1, spread: 0, slice: 0, isolation: 0, effect: defaultOn ? 1 : 0 };
   let width, height, mode, tall, area, natural, solo = -1, isolating = -1;
   let dirty = true, lastTime = 0, started = false, raf = 0, time = 0;
-  const state = { zoom: 1, auto: false, selected: -1, hover: -1, effect: false, spread: 0, slice: 0, dragging: false };
+  const state = { zoom: 1, auto: false, selected: -1, hover: -1, effect: defaultOn, spread: 0, slice: 0, dragging: false };
 
   function layout(box, view, portrait, index, reset) {
     const w = canvas.clientWidth, h = canvas.clientHeight;
@@ -73,7 +74,8 @@ export function createScene(canvas, exhibit, drawHUD, shaderError) {
     if (q.angleTo(target) > 0.00008) q.slerp(target, move);
     else q.copy(target);
 
-    const fit = frame(area, mode, tall, solo, q);
+    const frameState = { slice: state.slice, spread: state.spread, effect: state.effect };
+    const fit = frame(area, mode, tall, solo, q, frameState);
     const scale = Math.min(natural.scale * 1.025, fit.scale);
     const ratio = scale / fit.scale;
     const tx = (area.left + area.right) / 2, ty = (area.top + area.bottom) / 2;
@@ -104,7 +106,7 @@ export function createScene(canvas, exhibit, drawHUD, shaderError) {
     camera.top = v.cy / unit;
     camera.bottom = (v.cy - height) / unit;
     camera.updateProjectionMatrix();
-    updateEffects(v, { solo, time, steady: reduced.matches, q, camera });
+    const keep = updateEffects(v, { solo, mode, time, steady: reduced.matches, q, camera, request });
     renderer.render(scene, camera);
 
     if (dirty || motion || state.auto) {
@@ -115,7 +117,7 @@ export function createScene(canvas, exhibit, drawHUD, shaderError) {
       });
     }
     dirty = motion;
-    if (motion || state.auto || (!reduced.matches && state.effect)) {
+    if (motion || state.auto || (!reduced.matches && (state.effect || keep === true))) {
       raf = requestAnimationFrame(step);
     }
   }

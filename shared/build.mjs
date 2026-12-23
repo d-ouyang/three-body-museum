@@ -30,10 +30,11 @@ export async function buildExhibit({ dir = process.cwd(), assets = {}, out = 'in
       target: ['chrome100', 'safari16', 'firefox105'], legalComments: 'none'
     })
   ]);
-  let page = renderPage(exhibit.text)
+  let html = renderPage(exhibit.text);
+  for (const [key, value] of Object.entries(assets)) html = html.split(key).join(value);
+  const page = html
     .replace('<!-- style -->', () => `<style>${shell}\n${css}</style>`)
     .replace('<!-- viewer -->', () => `<script>/* Three.js\n${licenseText} */\n${js.outputFiles[0].text}</script>`);
-  for (const [key, value] of Object.entries(assets)) page = page.split(key).join(value);
   if (/(?:src|href)="https?:/.test(page)) throw new Error('构建产物引用了外部 http 资源');
   await writeFile(join(dir, out), page);
   console.log(`离线展品 ${out}  ·  ${(Buffer.byteLength(page) / 1048576).toFixed(2)} MB`);
