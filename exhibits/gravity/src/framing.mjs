@@ -54,6 +54,7 @@ export function frame({ left, right, top, bottom }, mode, tall, solo = -1, orien
   return {
     q, scale,
     cx: (left + right) / 2 - x.mid * scale,
-    cy: (top + bottom) / 2 + y.mid * scale
+    cy: (top + bottom) / 2 + y.mid * scale,
+    pivot: new Vector3(solo < 0 ? 0 : catalog[solo].x, 0, 0)
   };
 }

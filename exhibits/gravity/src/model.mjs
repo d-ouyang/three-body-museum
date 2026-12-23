@@ -101,11 +101,11 @@ export function createProbe() {
   const test = new Vector3();
 
   function pose({
-    spread = 0, slice = 0, broadcast = 0, time = 0,
+    spread = 0, slice = 0, effect = 0, time = 0,
     selected = -1, hover = -1, isolated = -1, isolation = 0
   } = {}) {
     finishes.clock.value = time;
-    finishes.broadcast.value = broadcast;
+    finishes.broadcast.value = effect;
     finishes.cut.value = slice < 0.0001 ? 1 : Math.cos(Math.PI * slice);
     finishes.spread.value = spread;
     top.position.y = spread * 0.78;
