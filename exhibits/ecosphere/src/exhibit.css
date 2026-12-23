@@ -1,0 +1,12 @@
+/* 生态球：647 号小宇宙没有星星。黑暗中只有远处一排排微弱的暖色光点——
+   边长约一千米的封闭宇宙把小太阳的光映成无穷多个映像（同人示意），强调色为水绿。 */
+:root { --signal: #9ff0d2; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(circle at 50% 50%,#ffe3a822 0 1.2px,#ffd98a0d 3px,transparent 7px),
+    radial-gradient(circle at 50% 50%,#ffe3a814 0 1px,transparent 4px),
+    radial-gradient(ellipse 60% 55% at 44% 50%,#0f241d66,transparent 70%),
+    radial-gradient(ellipse 120% 90% at 50% 50%,transparent 55%,#000 100%),
+    linear-gradient(180deg,#010202 0%,#020504 60%,#030706 100%);
+  background-size: 260px 260px, 130px 130px, 100% 100%, 100% 100%, 100% 100%;
+  background-position: 40px 70px, 105px 135px, 0 0, 0 0, 0 0; }

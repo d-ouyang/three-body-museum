@@ -1,0 +1,15 @@
+/* 摇篮系统：墓前黎明前的冷蓝夜空，东方一线暖光，强调色为心电绿，叠加在共享外壳样式之后。 */
+:root { --signal: #7CFFB0; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 12% 18%,#fffa,transparent 2px),radial-gradient(1px 1px at 28% 12%,#cfe3ff99,transparent 2px),
+    radial-gradient(1.2px 1.2px at 46% 22%,#fffd,transparent 2px),radial-gradient(1px 1px at 63% 16%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 81% 28%,#ffe7c288,transparent 2px),radial-gradient(1px 1px at 8% 42%,#fff7,transparent 2px),
+    radial-gradient(.8px .8px at 22% 58%,#fff5,transparent 1.5px),radial-gradient(.8px .8px at 74% 48%,#fff5,transparent 1.5px),
+    radial-gradient(ellipse 50% 28% at 78% 88%,#c47a3a33,transparent 70%),
+    radial-gradient(ellipse 70% 36% at 50% 92%,#1a223044,transparent 72%),
+    linear-gradient(180deg,#03060d 0%,#070d18 48%,#10141c 78%,#1a120e 100%);
+  background-size:
+    340px 280px,340px 280px,340px 280px,340px 280px,340px 280px,340px 280px,
+    180px 160px,180px 160px,
+    100% 100%,100% 100%,100% 100%; }

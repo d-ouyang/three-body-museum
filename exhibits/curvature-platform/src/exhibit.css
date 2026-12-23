@@ -1,0 +1,10 @@
+/* 曲率驱动实验：屏蔽大厅的冷色无窗灯光、地面微光与淡网格，强调色为管道红炽，叠加在共享外壳样式之后。 */
+:root { --signal: #ff7a4a; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(ellipse 42% 30% at 50% 24%,#9fd8ff12,transparent 70%),
+    radial-gradient(ellipse 58% 16% at 48% 88%,#7fd3ff18,transparent 72%),
+    radial-gradient(circle at 72% 32%,#ff7a4a10,transparent 34%),
+    repeating-linear-gradient(90deg,#7fd3ff07 0 1px,transparent 1px 64px),
+    repeating-linear-gradient(0deg,#7fd3ff05 0 1px,transparent 1px 64px),
+    linear-gradient(180deg,#05070d 0%,#0a1018 52%,#0c141d 74%,#070b11 100%); }

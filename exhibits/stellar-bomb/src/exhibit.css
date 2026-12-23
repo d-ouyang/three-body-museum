@@ -1,0 +1,19 @@
+/* 恒星型氢弹：距太阳两个天文单位的轨道，右上方是缩小的太阳与淡淡的黄道尘埃光，强调色为琥珀金。 */
+:root { --signal: #ffb35c; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 8% 18%,#fffa,transparent 2px),radial-gradient(1px 1px at 21% 36%,#cfe3ff99,transparent 2px),
+    radial-gradient(1.3px 1.3px at 34% 11%,#fffc,transparent 2px),radial-gradient(1px 1px at 49% 27%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 61% 44%,#ffe7c288,transparent 2px),radial-gradient(1px 1px at 92% 38%,#d6e6ff99,transparent 2px),
+    radial-gradient(1px 1px at 5% 52%,#fff7,transparent 2px),radial-gradient(1px 1px at 29% 61%,#fff6,transparent 2px),
+    radial-gradient(1.2px 1.2px at 69% 70%,#fff9,transparent 2px),radial-gradient(1px 1px at 44% 83%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 90% 86%,#cfe0ff88,transparent 2px),radial-gradient(1px 1px at 14% 90%,#fff6,transparent 2px),
+    radial-gradient(.8px .8px at 56% 95%,#fff5,transparent 2px),radial-gradient(.8px .8px at 77% 58%,#fff5,transparent 1.5px),
+    radial-gradient(circle at 86% 13%,#fffbe8 0 5px,#ffe3a0cc 7px,#ffb35c55 18px,#ff8a3a1c 60px,transparent 150px),
+    linear-gradient(160deg,transparent 22%,#5a3a1a14 40%,#8a6a3a1e 50%,#5a3a1a14 60%,transparent 78%),
+    radial-gradient(ellipse 70% 55% at 30% 65%,#0d1424aa,transparent 72%),
+    linear-gradient(180deg,#030409 0%,#070912 55%,#0b0d18 100%);
+  background-size:
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    100% 100%,100% 100%,100% 100%,100% 100%; }

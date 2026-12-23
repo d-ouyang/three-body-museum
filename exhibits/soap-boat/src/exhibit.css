@@ -1,0 +1,9 @@
+/* 香皂小船：博物馆射灯下的浴室一角，深青瓷砖与暖白高光，强调色为皂沫青。 */
+:root { --signal: #9ee7ff; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(ellipse 55% 40% at 50% 18%,#d8f4ff22,transparent 62%),
+    radial-gradient(circle at 18% 78%,#1a3a4888 0 40px,transparent 90px),
+    repeating-linear-gradient(90deg,transparent 0 46px,#0a223044 46px 47px),
+    repeating-linear-gradient(0deg,transparent 0 46px,#0a223033 46px 47px),
+    linear-gradient(180deg,#07141c 0%,#0a1c26 48%,#08141c 100%); }

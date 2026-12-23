@@ -1,0 +1,13 @@
+/* 秦一号：三体游戏里寒冷黎明的平原天空，地平线泛起琥珀色晨光，强调色为鼎火橙，叠加在共享外壳样式之后。 */
+:root { --signal: #ffb347; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 11% 9%,#fff8,transparent 2px),radial-gradient(1px 1px at 29% 15%,#fff6,transparent 2px),
+    radial-gradient(1.3px 1.3px at 47% 6%,#fffa,transparent 2px),radial-gradient(1px 1px at 66% 13%,#fff6,transparent 2px),
+    radial-gradient(1px 1px at 84% 7%,#fff7,transparent 2px),radial-gradient(1px 1px at 93% 19%,#fff5,transparent 2px),
+    radial-gradient(ellipse 55% 26% at 72% 100%,#ffb34733,transparent 72%),
+    radial-gradient(ellipse 120% 42% at 50% 104%,#c9693a55,transparent 70%),
+    radial-gradient(ellipse 90% 60% at 30% -10%,#0e1a30cc,transparent 70%),
+    linear-gradient(180deg,#060a16 0%,#121a2c 38%,#2a2430 66%,#4a3026 86%,#5e3a24 100%);
+  background-size:420px 300px,420px 300px,420px 300px,420px 300px,420px 300px,420px 300px,100% 100%,100% 100%,100% 100%,100% 100%;
+  background-repeat:repeat,repeat,repeat,repeat,repeat,repeat,no-repeat,no-repeat,no-repeat,no-repeat; }

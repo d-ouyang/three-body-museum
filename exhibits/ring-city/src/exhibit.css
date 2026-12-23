@@ -1,0 +1,18 @@
+/* 星环城：木星轨道附近的深空星野，强调色为防御灯的琥珀，叠加在共享外壳样式之后。 */
+:root { --signal: #f0b45a; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 11% 16%,#fffa,transparent 2px),radial-gradient(1px 1px at 27% 33%,#cfe3ff99,transparent 2px),
+    radial-gradient(1.4px 1.4px at 41% 11%,#fffd,transparent 2px),radial-gradient(1px 1px at 56% 24%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 68% 43%,#ffe7c288,transparent 2px),radial-gradient(1.5px 1.5px at 81% 14%,#fffc,transparent 2px),
+    radial-gradient(1px 1px at 91% 37%,#d6e6ff99,transparent 2px),radial-gradient(1px 1px at 6% 49%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 33% 61%,#fff6,transparent 2px),radial-gradient(1.2px 1.2px at 73% 68%,#fff9,transparent 2px),
+    radial-gradient(1px 1px at 49% 81%,#fff7,transparent 2px),radial-gradient(1px 1px at 94% 86%,#cfe0ff88,transparent 2px),
+    radial-gradient(1px 1px at 18% 90%,#fff6,transparent 2px),radial-gradient(.8px .8px at 61% 94%,#fff5,transparent 2px),
+    radial-gradient(circle at 12% 78%,#c9843a 0 18px,#8a4a1a55 42px,#3a220e22 90px,transparent 160px),
+    radial-gradient(ellipse 70% 50% at 72% 58%,#0d1a33aa,transparent 72%),
+    linear-gradient(180deg,#010309 0%,#040a18 55%,#071022 100%);
+  background-size:
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    100% 100%,100% 100%,100% 100%; }

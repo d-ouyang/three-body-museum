@@ -1,0 +1,15 @@
+/* V装具：《三体》游戏登录画面般的暗褐荒原、地平线上的一线曙光与稀疏星空，强调色为曙光橙。 */
+:root { --signal: #ff9a5c; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 8% 12%,#fff9,transparent 2px),radial-gradient(1px 1px at 22% 27%,#d8e4ff88,transparent 2px),
+    radial-gradient(1.4px 1.4px at 36% 7%,#fffc,transparent 2px),radial-gradient(1px 1px at 51% 19%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 66% 33%,#ffe6cc77,transparent 2px),radial-gradient(1.4px 1.4px at 79% 10%,#fffb,transparent 2px),
+    radial-gradient(1px 1px at 91% 24%,#fff7,transparent 2px),radial-gradient(1px 1px at 4% 41%,#fff5,transparent 2px),
+    radial-gradient(1px 1px at 44% 44%,#fff4,transparent 2px),radial-gradient(1px 1px at 86% 46%,#fff4,transparent 2px),
+    radial-gradient(ellipse 22% 5% at 70% 74%,#fff1dccc,#ffc89055 40%,transparent 75%),
+    radial-gradient(ellipse 70% 14% at 62% 75%,#ff8a4a40,transparent 70%),
+    linear-gradient(180deg,transparent 0 73.5%,#2a160c 74.5%,#140a06 86%,#080405 100%),
+    linear-gradient(180deg,#03040a 0%,#0b0a14 45%,#2a1610 72%,#3a1c10 74%);
+  background-size:400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,
+    100% 100%,100% 100%,100% 100%,100% 100%; }

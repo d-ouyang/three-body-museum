@@ -1,0 +1,15 @@
+/* 宇宙闪烁：无月的密云夜空，远处城市灯光映着地平线，强调色取 3K 眼镜里的暗红。叠加在共享外壳样式之后。 */
+:root { --signal: #ff7a5c; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 8% 12%,#fff9,transparent 2px),radial-gradient(1px 1px at 21% 27%,#d8e6ff88,transparent 2px),
+    radial-gradient(1.3px 1.3px at 34% 7%,#fffc,transparent 2px),radial-gradient(1px 1px at 49% 19%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 63% 36%,#fff6,transparent 2px),radial-gradient(1.4px 1.4px at 76% 10%,#fffb,transparent 2px),
+    radial-gradient(1px 1px at 90% 30%,#dfe9ff88,transparent 2px),radial-gradient(1px 1px at 4% 44%,#fff5,transparent 2px),
+    radial-gradient(1px 1px at 29% 52%,#fff5,transparent 2px),radial-gradient(1px 1px at 82% 48%,#fff4,transparent 2px),
+    radial-gradient(.8px .8px at 15% 66%,#fff4,transparent 1.5px),radial-gradient(.8px .8px at 57% 61%,#fff4,transparent 1.5px),
+    radial-gradient(ellipse 90% 38% at 50% 112%,#3a1f2acc,transparent 70%),
+    radial-gradient(ellipse 70% 45% at 72% -10%,#141a33aa,transparent 70%),
+    linear-gradient(180deg,#03040b 0%,#070a17 50%,#120d1a 100%);
+  background-size:400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,400px 320px,
+    400px 320px,400px 320px,180px 160px,180px 160px,100% 100%,100% 100%,100% 100%; }

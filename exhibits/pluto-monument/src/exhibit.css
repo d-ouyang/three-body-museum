@@ -1,0 +1,24 @@
+/* 冥王星方碑：无大气的黑色天空、密集清冷的星野、远处缩成亮星的太阳与掠过群星的卡戎暗影，强调色为长明灯的暖琥珀色。 */
+:root { --signal: #f0c27a; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(circle at 81% 16%,#000 0 34px,#9fb3d633 35px,#0000 37px),
+    radial-gradient(1px 1px at 7% 12%,#fffb,transparent 2px),radial-gradient(1px 1px at 21% 27%,#d8e6ff99,transparent 2px),
+    radial-gradient(1.3px 1.3px at 34% 8%,#fffd,transparent 2px),radial-gradient(1px 1px at 49% 19%,#fff9,transparent 2px),
+    radial-gradient(1px 1px at 61% 37%,#e6eeff88,transparent 2px),radial-gradient(1.4px 1.4px at 76% 9%,#fffc,transparent 2px),
+    radial-gradient(1px 1px at 89% 31%,#d6e6ff99,transparent 2px),radial-gradient(1px 1px at 3% 44%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 29% 55%,#fff6,transparent 2px),radial-gradient(1.1px 1.1px at 69% 63%,#fff9,transparent 2px),
+    radial-gradient(1px 1px at 45% 77%,#fff7,transparent 2px),radial-gradient(1px 1px at 94% 82%,#cfe0ff88,transparent 2px),
+    radial-gradient(1px 1px at 14% 86%,#fff6,transparent 2px),radial-gradient(.8px .8px at 56% 91%,#fff5,transparent 2px),
+    radial-gradient(.8px .8px at 17% 70%,#fff6,transparent 1.5px),radial-gradient(.8px .8px at 81% 52%,#fff6,transparent 1.5px),
+    radial-gradient(.7px .7px at 38% 33%,#fff5,transparent 1.4px),radial-gradient(.7px .7px at 66% 14%,#fff5,transparent 1.4px),
+    radial-gradient(circle at 15% 14%,#fffef4 0 1.8px,#fff3d088 3px,#ffe9b922 14px,transparent 44px),
+    linear-gradient(160deg,transparent 35%,#1d2a4418 46%,#3c4d7022 52%,#1d2a4418 58%,transparent 70%),
+    radial-gradient(ellipse 80% 45% at 50% 100%,#10182c99,transparent 70%),
+    linear-gradient(180deg,#000104 0%,#020510 60%,#050a18 100%);
+  background-size:
+    100% 100%,
+    330px 280px,330px 280px,330px 280px,330px 280px,330px 280px,330px 280px,330px 280px,330px 280px,
+    330px 280px,330px 280px,330px 280px,330px 280px,330px 280px,330px 280px,
+    150px 130px,150px 130px,110px 100px,110px 100px,
+    100% 100%,100% 100%,100% 100%,100% 100%; }

@@ -1,0 +1,21 @@
+/* 阶梯飞行器：太阳系内侧的深空，左下方远处是太阳的余晖，右上方是木星轨道外更暗的星野；强调色为核爆的橙色。 */
+:root { --signal: #ffb46a; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 8% 12%,#fffa,transparent 2px),radial-gradient(1px 1px at 21% 33%,#cfe3ff99,transparent 2px),
+    radial-gradient(1.4px 1.4px at 39% 8%,#fffd,transparent 2px),radial-gradient(1px 1px at 55% 24%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 66% 43%,#ffe7c288,transparent 2px),radial-gradient(1.5px 1.5px at 81% 14%,#fffc,transparent 2px),
+    radial-gradient(1px 1px at 90% 37%,#d6e6ff99,transparent 2px),radial-gradient(1px 1px at 5% 51%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 33% 61%,#fff6,transparent 2px),radial-gradient(1.2px 1.2px at 73% 68%,#fff9,transparent 2px),
+    radial-gradient(1px 1px at 49% 81%,#fff7,transparent 2px),radial-gradient(1px 1px at 94% 86%,#cfe0ff88,transparent 2px),
+    radial-gradient(1px 1px at 14% 90%,#fff6,transparent 2px),radial-gradient(.8px .8px at 60% 95%,#fff5,transparent 2px),
+    radial-gradient(.8px .8px at 17% 74%,#fff5,transparent 1.5px),radial-gradient(.8px .8px at 85% 57%,#fff5,transparent 1.5px),
+    radial-gradient(circle at 87% 16%,#f3d9b0 0 1.2px,#e8c29a44 2.4px,transparent 18px),
+    radial-gradient(ellipse 55% 45% at 0% 100%,#ffb46a1c,#ff8a4a0a 45%,transparent 75%),
+    radial-gradient(ellipse 70% 50% at 70% 40%,#0d1a33aa,transparent 72%),
+    linear-gradient(180deg,#010309 0%,#040816 55%,#0a0c1c 100%);
+  background-size:
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    170px 150px,170px 150px,
+    100% 100%,100% 100%,100% 100%,100% 100%; }

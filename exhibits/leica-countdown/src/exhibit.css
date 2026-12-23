@@ -1,0 +1,9 @@
+/* 幽灵倒计时：汪淼家壁橱暗室的晕暗红灯氛围，强调色为暗室暖红。 */
+:root { --signal: #ff6b52; }
+#sky { pointer-events: none;
+  background:
+    radial-gradient(ellipse 46% 36% at 76% 18%, #b8241838 0%, #6e120d1c 42%, transparent 74%),
+    radial-gradient(ellipse 58% 44% at 24% 78%, #4a10102a 0%, transparent 70%),
+    radial-gradient(circle at 76% 18%, #ff6b5244 0 2px, #ff452a18 14px, transparent 52px),
+    linear-gradient(180deg, #0b0405 0%, #140708 52%, #070304 100%);
+}

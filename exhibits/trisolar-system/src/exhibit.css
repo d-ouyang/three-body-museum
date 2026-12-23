@@ -1,0 +1,22 @@
+/* 三体星系：半人马座方向的暖色星野，三处淡淡的恒星辉光，强调色为日冕橙金，叠加在共享外壳样式之后。 */
+:root { --signal: #ffc070; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 8% 16%,#fffa,transparent 2px),radial-gradient(1px 1px at 21% 34%,#ffe2c099,transparent 2px),
+    radial-gradient(1.4px 1.4px at 36% 8%,#fffd,transparent 2px),radial-gradient(1px 1px at 53% 24%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 66% 43%,#ffd9b088,transparent 2px),radial-gradient(1.5px 1.5px at 79% 11%,#fffc,transparent 2px),
+    radial-gradient(1px 1px at 89% 37%,#d6e6ff99,transparent 2px),radial-gradient(1px 1px at 3% 49%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 30% 60%,#fff6,transparent 2px),radial-gradient(1.2px 1.2px at 72% 68%,#fff9,transparent 2px),
+    radial-gradient(1px 1px at 46% 81%,#fff7,transparent 2px),radial-gradient(1px 1px at 94% 86%,#ffe0c088,transparent 2px),
+    radial-gradient(1px 1px at 15% 90%,#fff6,transparent 2px),radial-gradient(.8px .8px at 59% 94%,#fff5,transparent 2px),
+    radial-gradient(.8px .8px at 19% 74%,#fff5,transparent 1.5px),radial-gradient(.8px .8px at 84% 57%,#fff5,transparent 1.5px),
+    radial-gradient(circle at 12% 20%,#ffe9c4 0 1.4px,#ffc07044 3px,#ffb05c14 22px,transparent 60px),
+    radial-gradient(circle at 88% 26%,#ffd2a8 0 1.2px,#ff905040 3px,#ff8a4012 18px,transparent 50px),
+    radial-gradient(circle at 76% 82%,#dbe8ff 0 1px,#a8c4ff33 3px,transparent 36px),
+    radial-gradient(ellipse 80% 55% at 50% 58%,#2a140c66,transparent 70%),
+    linear-gradient(180deg,#05030a 0%,#0a0610 55%,#120a10 100%);
+  background-size:
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    170px 150px,170px 150px,
+    100% 100%,100% 100%,100% 100%,100% 100%,100% 100%; }

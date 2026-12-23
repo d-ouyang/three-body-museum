@@ -1,0 +1,10 @@
+/* 思想钢印：信念中心操作室的冷色无影灯光、地面光晕与淡淡的网格，强调色为钢印红，叠加在共享外壳样式之后。 */
+:root { --signal: #ff6b5b; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(ellipse 46% 34% at 50% 26%,#9fd8ff14,transparent 70%),
+    radial-gradient(ellipse 60% 18% at 46% 86%,#7fd3ff1c,transparent 72%),
+    radial-gradient(circle at 78% 30%,#ff6b5b0d,transparent 34%),
+    repeating-linear-gradient(90deg,#7fd3ff08 0 1px,transparent 1px 64px),
+    repeating-linear-gradient(0deg,#7fd3ff06 0 1px,transparent 1px 64px),
+    linear-gradient(180deg,#05080e 0%,#0a1019 52%,#0d1520 74%,#070b12 100%); }

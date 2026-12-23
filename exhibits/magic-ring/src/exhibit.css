@@ -1,0 +1,20 @@
+/* 魔戒：四维碎块里的深空，星野之上叠着几层偏紫的“纵深”光雾，强调色为暗铜金。 */
+:root { --signal: #e9b872; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 8% 16%,#fffa,transparent 2px),radial-gradient(1px 1px at 21% 34%,#d9d0ff99,transparent 2px),
+    radial-gradient(1.4px 1.4px at 35% 8%,#fffd,transparent 2px),radial-gradient(1px 1px at 50% 24%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 66% 43%,#ffe2c288,transparent 2px),radial-gradient(1.5px 1.5px at 79% 11%,#fffc,transparent 2px),
+    radial-gradient(1px 1px at 89% 37%,#dcd6ff99,transparent 2px),radial-gradient(1px 1px at 5% 49%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 30% 61%,#fff6,transparent 2px),radial-gradient(1.2px 1.2px at 72% 68%,#fff9,transparent 2px),
+    radial-gradient(1px 1px at 46% 81%,#fff7,transparent 2px),radial-gradient(1px 1px at 94% 86%,#e0d8ff88,transparent 2px),
+    radial-gradient(1px 1px at 15% 90%,#fff6,transparent 2px),radial-gradient(.8px .8px at 57% 95%,#fff5,transparent 2px),
+    radial-gradient(.8px .8px at 18% 72%,#fff5,transparent 1.5px),radial-gradient(.8px .8px at 83% 55%,#fff5,transparent 1.5px),
+    radial-gradient(circle at 50% 48%,transparent 0 18%,#5a3f8a14 24%,transparent 30%,#5a3f8a10 38%,transparent 46%,#5a3f8a0c 56%,transparent 66%),
+    radial-gradient(ellipse 60% 45% at 45% 50%,#1a1233aa,transparent 75%),
+    linear-gradient(180deg,#03020a 0%,#07051a 55%,#0b0820 100%);
+  background-size:
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,360px 300px,
+    170px 150px,170px 150px,
+    100% 100%,100% 100%,100% 100%; }

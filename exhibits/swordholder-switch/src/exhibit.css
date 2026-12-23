@@ -1,0 +1,10 @@
+/* 执剑人的红色开关：地下四十五千米的幽暗岩层、地幔深处的暗红余温与冷白顶光，强调色为警报红，叠加在共享外壳样式之后。 */
+:root { --signal: #ff5a48; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(ellipse 46% 34% at 50% 36%,#c9d6e61a,transparent 70%),
+    radial-gradient(ellipse 90% 36% at 50% 112%,#5a1a1499,transparent 72%),
+    radial-gradient(ellipse 50% 26% at 12% 100%,#3a161266,transparent 70%),
+    repeating-linear-gradient(176deg,transparent 0 46px,#ffffff05 46px 47px,transparent 47px 90px,#00000033 90px 93px),
+    repeating-linear-gradient(183deg,transparent 0 130px,#5c6b5a0c 130px 134px),
+    linear-gradient(180deg,#05070a 0%,#090c10 46%,#100d0e 78%,#1a0f0e 100%); }

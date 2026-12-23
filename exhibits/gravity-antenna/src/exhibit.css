@@ -1,0 +1,9 @@
+/* 引力波发射台：华北平原黄昏、远处沙丘与天线上方的薄云，强调色为镜面冷青。 */
+:root { --signal: #9ad7ef; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(ellipse 80% 18% at 50% 78%, #3d5a32aa, transparent 70%),
+    radial-gradient(ellipse 46% 10% at 48% 62%, #d7e4ef55, transparent 70%),
+    radial-gradient(circle at 78% 28%, #ffe2b0 0 2px, #f0c27a33 18px, transparent 70px),
+    linear-gradient(180deg, #1a2740 0%, #3d4e68 28%, #c48a62 58%, #6d7a52 74%, #2c3a28 100%);
+}

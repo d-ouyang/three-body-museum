@@ -1,0 +1,17 @@
+/* 三体运动模型：废弃化工厂食堂的黄昏，破窗斜射进来的夕照光柱与浮尘，强调色为夕阳琥珀，叠加在共享外壳样式之后。 */
+:root { --signal: #ffb86b; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 18% 26%,#ffd9a866,transparent 2px),radial-gradient(1px 1px at 27% 41%,#ffe3bd55,transparent 2px),
+    radial-gradient(1.2px 1.2px at 34% 18%,#ffd9a877,transparent 2px),radial-gradient(1px 1px at 41% 52%,#ffe3bd44,transparent 2px),
+    radial-gradient(1px 1px at 12% 58%,#ffd9a855,transparent 2px),radial-gradient(.8px .8px at 46% 33%,#ffe3bd55,transparent 2px),
+    linear-gradient(118deg,transparent 4%,#ffb86b14 9%,#ffc98a2a 13%,#ffb86b10 17%,transparent 22%),
+    linear-gradient(118deg,transparent 21%,#ffb86b10 25%,#ffc98a22 28%,#ffb86b0c 31%,transparent 35%),
+    linear-gradient(118deg,transparent 37%,#ffb86b0a 41%,#ffc98a16 43%,transparent 48%),
+    radial-gradient(ellipse 30% 22% at 6% 4%,#ffcf8f55,#ff9a4a22 45%,transparent 75%),
+    radial-gradient(ellipse 60% 26% at 50% 100%,#2a1a1288,transparent 70%),
+    radial-gradient(ellipse 80% 60% at 30% 30%,#2a1c1655,transparent 70%),
+    linear-gradient(180deg,#0f0a09 0%,#150e0c 55%,#1b120e 100%);
+  background-size:
+    420px 360px,420px 360px,420px 360px,420px 360px,420px 360px,420px 360px,
+    100% 100%,100% 100%,100% 100%,100% 100%,100% 100%,100% 100%,100% 100%; }

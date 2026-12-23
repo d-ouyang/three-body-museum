@@ -1,0 +1,25 @@
+/* 巨摆：三体世界的寒冷黎明——高处深蓝、地平线一线霞光，银色巨月低悬在夜的一侧；强调色为晨光橙。 */
+:root { --signal: #ffb86b; }
+#sky { pointer-events:none; --mx: 84%; --my: 15%; --mr: 50px;
+  background:
+    radial-gradient(1px 1px at 12% 9%,#fffb,transparent 2px),radial-gradient(1px 1px at 27% 22%,#dfe8ff99,transparent 2px),
+    radial-gradient(1.3px 1.3px at 44% 6%,#fffc,transparent 2px),radial-gradient(1px 1px at 58% 17%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 71% 8%,#ffe9cf88,transparent 2px),radial-gradient(1.2px 1.2px at 86% 20%,#fffa,transparent 2px),
+    radial-gradient(1px 1px at 94% 6%,#dfe8ff88,transparent 2px),radial-gradient(.8px .8px at 35% 31%,#fff6,transparent 2px),
+    radial-gradient(circle at calc(var(--mx) + var(--mr) * .32) calc(var(--my) - var(--mr) * .5),#b9c3da66 0 calc(var(--mr) * .16),transparent calc(var(--mr) * .2)),
+    radial-gradient(circle at calc(var(--mx) - var(--mr) * .3) calc(var(--my) + var(--mr) * .36),#aab4cc55 0 calc(var(--mr) * .26),transparent calc(var(--mr) * .3)),
+    radial-gradient(circle at calc(var(--mx) + var(--mr) * .4) calc(var(--my) + var(--mr) * .5),#b7c0d64a 0 calc(var(--mr) * .12),transparent calc(var(--mr) * .16)),
+    radial-gradient(circle at var(--mx) var(--my),#e6ebf6 0 var(--mr),#c9d2e6 calc(var(--mr) + 2px),#9aa6c255 calc(var(--mr) + 7px),#7d8bb022 calc(var(--mr) * 1.8),transparent calc(var(--mr) * 3)),
+    radial-gradient(ellipse 90% 26% at 70% 100%,#ff9a5a55,#ff7a4a22 45%,transparent 75%),
+    radial-gradient(ellipse 60% 16% at 76% 96%,#ffd29a66,transparent 70%),
+    linear-gradient(180deg,#040817 0%,#0b1430 38%,#1c2648 62%,#46385a 82%,#8a5a5a 94%,#c47e5e 100%);
+  background-size:
+    380px 320px,380px 320px,380px 320px,380px 320px,380px 320px,380px 320px,380px 320px,380px 320px,
+    100% 100%,100% 100%,100% 100%,100% 100%,100% 100%,100% 100%,100% 100%;
+  background-repeat:
+    repeat,repeat,repeat,repeat,repeat,repeat,repeat,repeat,
+    no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat; }
+/* 竖屏：巨月缩小并移到档案文字下方。 */
+@media (max-aspect-ratio: 1/1) {
+  #sky { --mx: 80%; --my: 30%; --mr: 32px; }
+}

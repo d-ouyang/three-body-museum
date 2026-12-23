@@ -1,0 +1,19 @@
+/* 智子：三体世界同步轨道的夜空，地平线下透出一线恒星余晖，强调色为镜面冷银蓝，叠加在共享外壳样式之后。 */
+:root { --signal: #a8e6ff; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(1px 1px at 8% 12%,#fffa,transparent 2px),radial-gradient(1px 1px at 21% 33%,#d6e8ff99,transparent 2px),
+    radial-gradient(1.4px 1.4px at 36% 7%,#fffd,transparent 2px),radial-gradient(1px 1px at 49% 24%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 63% 39%,#ffe3c288,transparent 2px),radial-gradient(1.5px 1.5px at 77% 14%,#fffc,transparent 2px),
+    radial-gradient(1px 1px at 89% 31%,#d6e6ff99,transparent 2px),radial-gradient(1px 1px at 4% 46%,#fff7,transparent 2px),
+    radial-gradient(1px 1px at 29% 57%,#fff6,transparent 2px),radial-gradient(1.2px 1.2px at 72% 63%,#fff8,transparent 2px),
+    radial-gradient(1px 1px at 46% 77%,#fff6,transparent 2px),radial-gradient(1px 1px at 94% 81%,#cfe0ff88,transparent 2px),
+    radial-gradient(.8px .8px at 17% 86%,#fff5,transparent 1.5px),radial-gradient(.8px .8px at 84% 53%,#fff5,transparent 1.5px),
+    radial-gradient(ellipse 90% 30% at 50% 112%,#7a3f1f55,#3a1f1828 45%,transparent 75%),
+    radial-gradient(ellipse 55% 45% at 50% 46%,#16264a66,transparent 70%),
+    linear-gradient(180deg,#010208 0%,#040916 58%,#0b0d18 100%);
+  background-size:
+    380px 310px,380px 310px,380px 310px,380px 310px,380px 310px,380px 310px,380px 310px,380px 310px,
+    380px 310px,380px 310px,380px 310px,380px 310px,
+    170px 150px,170px 150px,
+    100% 100%,100% 100%,100% 100%; }

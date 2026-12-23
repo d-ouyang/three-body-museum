@@ -1,0 +1,8 @@
+/* 树形建筑：地下城投影蓝天，朝阳从东侧切开巨树，地面一层淡绿反光，强调色为暖金。 */
+:root { --signal: #ffd27a; }
+#sky { pointer-events:none;
+  background:
+    radial-gradient(ellipse 28% 18% at 78% 16%,#ffe7b455,transparent 70%),
+    radial-gradient(ellipse 70% 46% at 50% 8%,#4aa0d8aa,transparent 72%),
+    linear-gradient(180deg,#1a4f78 0%,#2f78a8 28%,#7eb7d4 48%,#1a3a32 49%,#163028 72%,#0b1614 100%);
+  background-size:100% 100%,100% 100%,100% 100%; }
