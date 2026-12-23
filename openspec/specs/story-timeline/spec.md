@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change add-story-timeline-data. Update Purpose after archive.
+整理《三体》三部曲的剧情时间线数据：按纪元排列的故事节点、人物与人物关系，每个节点记录时间、摘要、所属故事线、出处行号，以及可关联的 3D 展品。
 
 ## Requirements
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change add-story-timeline-ui. Update Purpose after archive.
+在浏览器中展示剧情时间线：可缩放的纪元星图、按故事线分列的泳道视图、节点详情抽屉（含关联 3D 展厅入口），以及与时间联动的人物关系图。
 
 ## Requirements
 
