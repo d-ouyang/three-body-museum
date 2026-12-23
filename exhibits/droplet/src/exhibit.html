@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#040910">
+  <meta name="description" content="在深空中观察《三体》的水滴探测器。旋转、剖视、拆解并单独查看六组部件。内部结构为同人推演。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23050b16'/%3E%3Cpath fill='%23cdf1ff' d='M34 5C28 16 35 27 24 33A12 12 0 0 1 9 15Q14 11 34 5Z'/%3E%3C/svg%3E">
+  <title>水滴 · 四维观测台｜三体档案</title>
+  <!-- style -->
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></symbol>
+      <symbol id="i-section" viewBox="0 0 24 24"><path d="M10 3 3 7v10l7 4V3ZM14 3l7 4v10l-7 4V3ZM3 7l7 4m4 0 7-4M10 7 7 9m3 3-6 4m6 0-3 2"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M2 7 12 2l10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><circle cx="6.5" cy="16.5" r="3.5"/><circle cx="6.5" cy="16.5" r="1" fill="currentColor" stroke="none"/><path d="m9 14 7-8h6M4 6h5M4 9h2"/></symbol>
+      <symbol id="i-silent" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Zm13 1 5 5m0-5-5 5"/></symbol>
+      <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3Zm13-.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M12 11v5.3"/><circle cx="12" cy="7.5" r="1.06" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+      <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/></symbol>
+      <symbol id="i-length" viewBox="0 0 24 24"><path d="M2 6v12m20-12v12M5 12h14M8 9l-3 3 3 3m8-6 3 3-3 3"/></symbol>
+      <symbol id="i-temp" viewBox="0 0 24 24"><path d="M9.1 5a3 3 0 0 1 6 0v8.1a5 5 0 1 1-6 0ZM12 9v8m6-12h2m-2 3h1.3"/><circle cx="12" cy="17" r="1.4" fill="currentColor"/></symbol>
+      <symbol id="i-gleam" viewBox="0 0 24 24"><path d="M2 17h20M3.5 5l8.5 12 8-12m-5.5 1L20 5l.6 5.3M6 20h12"/></symbol>
+      <symbol id="i-force" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="11" ry="4.7" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4.7" transform="rotate(-45 12 12)"/></symbol>
+      <symbol id="i-spin" viewBox="0 0 24 24"><path d="M8 15.5c-3.7-.6-6-2.1-6-4 0-2.5 4.45-4.5 10-4.5s10 2 10 4.5c0 2.2-3.8 4-8.6 4.5M16 13l-3.3 3L16 19"/></symbol>
+      <symbol id="i-fit" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="4.5"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="i-previous" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+      <symbol id="i-hand" viewBox="0 0 24 24"><path d="M9 12V4a1.7 1.7 0 0 1 3.4 0v6.5-3a1.6 1.6 0 0 1 3.2 0v3.8-2a1.55 1.55 0 0 1 3.1 0V12v-1.2a1.55 1.55 0 0 1 3.1 0v4.6c0 3.7-2.6 6.6-6.5 6.6h-2.6c-1.8 0-3.6-.85-4.7-2.15l-5.2-6.6c-1.06-1.5.65-3.45 2.3-2.5L9 14Z"/></symbol>
+      <symbol id="i-mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+      <symbol id="i-drag" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20M5 9l-3 3 3 3m14-6 3 3-3 3M9 5l3-3 3 3M9 19l3 3 3-3"/></symbol>
+      <symbol id="i-focus" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 5 5M6.7 10h6.6M10 6.7v6.6"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h1m-1 7h1m-1 7h1"/></symbol>
+    </defs>
+  </svg>
+  <main id="app" data-view="whole">
+    <img id="sky" alt="" src="SKY_PLATE" draggable="false">
+    <div class="shade"></div>
+    <canvas id="stage" tabindex="0" role="button" aria-label="三维水滴，拖动旋转，点击拆解。也可用方向键旋转、回车键拆解。"></canvas>
+    <div id="hud">
+      <svg id="tethers" aria-hidden="true"></svg>
+      <div id="markers"></div>
+    </div>
+    <header class="bar">
+      <div class="brand">
+        <svg viewBox="0 0 44 44" aria-hidden="true" class="emblem">
+          <g fill="none" stroke="currentColor" stroke-width="1.35">
+            <path d="M20.4 6.6C4.7 9.5 1 23.2 8.8 32.7s21.7 8.1 26.6-1.6C41.1 19.7 35.2 9.2 25 6.5"/>
+            <path d="M22.6 6.9C19 16.3 13.7 23 6.8 27.2M8.5 30.6c12.9 1.6 21.2.2 27.7-3.7M23.2 6.2c1.7 10.2 4.8 16.4 13.5 21.7"/>
+          </g>
+          <g fill="currentColor"><circle cx="22.8" cy="6.7" r="4.1"/><circle cx="7.4" cy="29.3" r="4.1"/><circle cx="36.3" cy="28.3" r="4.1"/></g>
+        </svg>
+        <span>三体档案</span><i></i><small>TRISOLARIS ARCHIVE</small>
+      </div>
+      <div class="utilities">
+        <button id="labels" class="icon-btn label-toggle" aria-label="结构标注" aria-pressed="true" data-tip="隐藏标注">
+          <svg class="icon"><use href="#i-pin"/></svg><span>标注</span>
+        </button>
+        <i class="divide"></i>
+        <button id="sound" class="icon-btn" aria-label="环境音" aria-pressed="false" data-tip="开启环境音"><svg class="icon"><use href="#i-silent"/></svg></button>
+        <button id="help" class="icon-btn" aria-label="观测说明" data-tip="观测说明"><svg class="icon"><use href="#i-info"/></svg></button>
+        <button id="fullscreen" class="icon-btn" aria-label="全屏" data-tip="全屏"><svg class="icon"><use href="#i-full"/></svg></button>
+      </div>
+    </header>
+
+    <aside id="dossier" aria-label="探测器档案">
+      <section id="overview">
+        <div class="identity">
+          <div class="eyebrow">三体探测器</div>
+          <h1>水滴</h1>
+          <div class="english" lang="en">DROPLET</div>
+        </div>
+        <dl class="facts">
+          <div><dt><svg class="icon"><use href="#i-length"/></svg>全长</dt><dd>3.5 <span>m</span></dd></div>
+          <div><dt><svg class="icon"><use href="#i-temp"/></svg>表面温度</dt><dd id="temperature">0 <span>K</span></dd></div>
+          <div><dt><svg class="icon"><use href="#i-gleam"/></svg>光反射率</dt><dd id="reflectance"><span>≈</span>100<span>%</span></dd></div>
+        </dl>
+      </section>
+      <section id="directory" hidden>
+        <div class="section-head">
+          <div class="eyebrow">水滴</div>
+          <h2 id="mode-name">结构拆解</h2>
+          <p class="sub">内部形态为同人推演</p>
+        </div>
+        <button id="open-list" class="thin-btn"><svg class="icon"><use href="#i-menu"/></svg>部件目录</button>
+        <div id="part-list"></div>
+      </section>
+      <section id="detail" aria-live="polite" hidden>
+        <button id="back" class="text-btn"><svg class="icon"><use href="#i-back"/></svg><span>返回目录</span></button>
+        <div class="eyebrow"><span id="part-id"></span><span id="source"></span></div>
+        <h2 id="part-title"></h2>
+        <p id="description"></p>
+        <p id="note"></p>
+        <div class="part-controls">
+          <button id="solo" class="thin-btn"><svg class="icon"><use href="#i-focus"/></svg><span>单独查看</span></button>
+          <div class="paging">
+            <button id="prev" class="icon-btn" aria-label="上一部件"><svg class="icon"><use href="#i-previous"/></svg></button>
+            <button id="next" class="icon-btn" aria-label="下一部件"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <div class="tools" aria-label="视角控制" role="group">
+      <button class="icon-btn" id="rotate" aria-label="自动旋转" aria-pressed="false" data-tip="自动旋转"><svg class="icon"><use href="#i-spin"/></svg></button>
+      <div class="magnify">
+        <button class="icon-btn" id="closer" aria-label="放大" data-tip="放大"><svg class="icon"><use href="#i-plus"/></svg></button>
+        <button class="icon-btn" id="farther" aria-label="缩小" data-tip="缩小"><svg class="icon"><use href="#i-minus"/></svg></button>
+      </div>
+      <button class="icon-btn" id="reset" aria-label="复位视角" data-tip="复位视角 · R"><svg class="icon"><use href="#i-fit"/></svg></button>
+    </div>
+
+    <button type="button" id="field" role="switch" aria-checked="true" aria-label="强互作用力场" data-tip="关闭力场，观察失效的水滴">
+      <svg class="icon"><use href="#i-force"/></svg>
+      <span>强互作用力场</span><i class="switch"></i>
+    </button>
+    <div id="axes" aria-label="轴向视图" role="group">
+      <svg viewBox="0 0 96 96" aria-hidden="true">
+        <g id="axis-x"><path/><circle r="2.5"/></g>
+        <g id="axis-y"><path/><circle r="2.5"/></g>
+        <g id="axis-z"><path/><circle r="2.5"/></g>
+        <circle class="origin" cx="48" cy="48" r="3.5"/>
+      </svg>
+      <button aria-label="沿 X 轴观察" data-axis="x">X</button>
+      <button aria-label="沿 Y 轴观察" data-axis="y">Y</button>
+      <button aria-label="沿 Z 轴观察" data-axis="z">Z</button>
+    </div>
+
+    <footer>
+      <div id="depth" hidden>
+        <label for="range">拆解间距</label>
+        <input type="range" id="range" min="0" max="100" value="100" step="1">
+        <output for="range" id="amount">100%</output>
+      </div>
+      <nav class="modes" aria-label="观测方式">
+        <button data-view="whole" aria-pressed="true"><svg class="icon"><use href="#i-cube"/></svg>完整形态</button>
+        <button data-view="cut" aria-pressed="false"><svg class="icon"><use href="#i-section"/></svg>四维剖视</button>
+        <button data-view="apart" aria-pressed="false"><svg class="icon"><use href="#i-layers"/></svg>结构拆解</button>
+      </nav>
+      <div class="hint" aria-hidden="true">
+        <span><svg class="icon"><use href="#i-drag"/></svg>拖动旋转</span>
+        <span><svg class="icon"><use href="#i-mouse"/></svg><span class="scroll-hint">滚轮缩放</span></span>
+        <span><svg class="icon"><use href="#i-hand"/></svg><span id="hint-action">点击水滴拆解</span></span>
+      </div>
+    </footer>
+    <div id="message" role="status"></div>
+    <div id="failure" role="alert" hidden>
+      <h2>无法打开三维视图</h2>
+      <p>请用支持 WebGL 2 的浏览器打开本页，并开启硬件加速。</p>
+      <button class="thin-btn" id="retry">重新加载</button>
+    </div>
+  </main>
+
+  <dialog id="about">
+    <button class="icon-btn dismiss" aria-label="关闭说明"><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="eyebrow">三体档案</div>
+    <h2>观测说明</h2>
+    <p>拖动水滴旋转，滚轮或双指缩放。轻点镜面，六组部件会沿轴线分离。点选任一部件，即可查看细节。</p>
+    <p>在「四维剖视」里拖动滑块，可穿过镜面观察内部。关闭强互作用力场，可以看到水滴失去镜面的样子。</p>
+    <div class="keys">
+      <div><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><span>切换视图</span></div>
+      <div><kbd>R</kbd><span>复位视角</span></div>
+      <div><kbd>空格</kbd><span>自动旋转</span></div>
+      <div><kbd>Esc</kbd><span>返回上层</span></div>
+    </div>
+    <p class="credit">依据刘慈欣《三体Ⅱ·黑暗森林》《三体Ⅲ·死神永生》中的描写创作。水滴长 3.5 米，圆头尖尾，全封闭。曲线、内部布置与拆解方式为同人推演，不是原著工程图。</p>
+  </dialog>
+  <dialog id="list-sheet">
+    <button class="icon-btn dismiss" aria-label="关闭目录"><svg class="icon"><use href="#i-close"/></svg></button>
+    <h2>部件目录</h2>
+    <div id="compact-list"></div>
+  </dialog>
+  <!-- viewer -->
+</body>
+</html>
