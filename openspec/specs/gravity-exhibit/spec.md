@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change migrate-gravity-to-shell. Update Purpose after archive.
+万有引力号观测台展示威慑纪元恒星级战舰万有引力号的白色圆柱舰体、六组舱段与三联聚变喷口，支持整体、四维剖视、结构拆解与单件查看，并可开启引力波广播。展品接入共享观测台外壳，以离线单文件交付。
 
 ## Requirements
 
