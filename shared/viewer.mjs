@@ -152,7 +152,7 @@ function run(exhibit) {
     buttons.forEach(button => button.setAttribute('aria-pressed', String(mode === button.dataset.view)));
     if (detail) {
       const part = catalog[selected];
-      $('part-id').textContent = `${part.digit} / 06`;
+      $('part-id').textContent = `${part.digit} / ${String(catalog.length).padStart(2, '0')}`;
       $('source').textContent = part.tag;
       $('part-title').textContent = part.title;
       $('description').textContent = part.detail;
