@@ -216,19 +216,36 @@
   <section id="exhibits">
     <div class="section-head">
       <h2>展厅</h2>
-      <span class="tag" id="exhibit-count">2 件展品</span>
+      <span class="tag" id="exhibit-count"></span>
       <p>每件展品都是独立的三维观测台，可以在手机和电脑上打开。</p>
     </div>
 
     <div class="era-tabs" role="tablist" aria-label="按时代筛选展品">
-      <button class="era-tab" role="tab" type="button" data-era="all" aria-selected="true">全部<span class="cnt">2</span></button>
-      <button class="era-tab" role="tab" type="button" data-era="earth" aria-selected="false">地球时代<span class="cnt">0</span></button>
-      <button class="era-tab" role="tab" type="button" data-era="crisis" aria-selected="false">危机纪元<span class="cnt">1</span></button>
-      <button class="era-tab" role="tab" type="button" data-era="deterrence" aria-selected="false">威慑纪元<span class="cnt">1</span></button>
-      <button class="era-tab" role="tab" type="button" data-era="bunker" aria-selected="false">掩体与银河纪元<span class="cnt">0</span></button>
+      <button class="era-tab" role="tab" type="button" data-era="all" aria-selected="true">全部<span class="cnt"></span></button>
+      <button class="era-tab" role="tab" type="button" data-era="earth" aria-selected="false">地球时代<span class="cnt"></span></button>
+      <button class="era-tab" role="tab" type="button" data-era="crisis" aria-selected="false">危机纪元<span class="cnt"></span></button>
+      <button class="era-tab" role="tab" type="button" data-era="deterrence" aria-selected="false">威慑纪元<span class="cnt"></span></button>
+      <button class="era-tab" role="tab" type="button" data-era="bunker" aria-selected="false">掩体与银河纪元<span class="cnt"></span></button>
     </div>
 
     <div class="halls" id="halls">
+      <a class="hall" href="exhibits/red-coast/index.html" data-era="earth">
+        <span class="era-pill">地球时代</span>
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 100 100" fill="none" stroke="#7fd3ff" stroke-width="1.6">
+            <path d="M22 30 A 34 34 0 0 0 70 78" />
+            <line x1="46" y1="54" x2="66" y2="34" opacity=".6"/>
+            <circle cx="68" cy="32" r="3" fill="#ff6a5c" stroke="none"/>
+            <path d="M46 62 L40 84 M46 62 L54 84" opacity=".7"/>
+            <path d="M14 86 H86" opacity=".45"/>
+          </svg>
+        </div>
+        <h3>红岸基地</h3>
+        <div class="sub">雷达峰观测台</div>
+        <p>大兴安岭峰顶的巨型抛物面天线、发射主控室与监听部。可以剖开山顶胶泥层，开启 25 MW 微波发射。</p>
+        <span class="enter">进入展厅 →</span>
+      </a>
+
       <a class="hall" href="exhibits/droplet/index.html" data-era="crisis">
         <span class="era-pill">危机纪元</span>
         <div class="badge" aria-hidden="true">
@@ -299,6 +316,11 @@
   const emptyTitle = document.getElementById('empty-title');
   const emptySub = document.getElementById('empty-sub');
   const emptyDesc = document.getElementById('empty-desc');
+
+  tabs.forEach(tab => {
+    const era = tab.dataset.era;
+    tab.querySelector('.cnt').textContent = cards.filter(card => era === 'all' || card.dataset.era === era).length;
+  });
 
   function applyEra(era, pushUrl = false) {
     let visible = 0;

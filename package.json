@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "npm --prefix exhibits/droplet run build && npm --prefix exhibits/gravity run build",
-    "test": "npm --prefix exhibits/droplet test && npm --prefix exhibits/gravity test",
+    "build": "npm --prefix exhibits/droplet run build && npm --prefix exhibits/gravity run build && npm --prefix exhibits/red-coast run build",
+    "test": "npm --prefix exhibits/droplet test && npm --prefix exhibits/gravity test && npm --prefix exhibits/red-coast test",
     "serve": "python3 -m http.server 8790"
   }
 }
