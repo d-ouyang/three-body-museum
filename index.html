@@ -27,9 +27,9 @@
   }
   a { color: inherit; }
 
-  /* ---------- 星空背景：纯 CSS 生成，不依赖图片 ---------- */
+  /* ---------- 首屏背景：LineSpiral 螺旋光带（WebGL2），星空渐变作为降级底图 ---------- */
   .sky {
-    position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    position: fixed; inset: 0; z-index: -2; pointer-events: none;
     background:
       radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%),
       radial-gradient(1px 1px at 68% 9%, #cfe6ff 50%, transparent 51%),
@@ -41,6 +41,14 @@
       radial-gradient(ellipse at 70% 20%, rgba(60, 110, 180, .18), transparent 60%),
       radial-gradient(ellipse at 15% 90%, rgba(120, 30, 40, .14), transparent 55%),
       var(--ink);
+  }
+  .spiral-bg {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    overflow: hidden; opacity: 0; transition: opacity 1.2s ease;
+  }
+  .spiral-bg.is-ready { opacity: 1; }
+  .spiral-bg .line-spiral-canvas {
+    position: absolute; inset: 0; display: block; width: 100%; height: 100%;
   }
 
   /* ---------- 顶部导航 ---------- */
@@ -57,11 +65,17 @@
 
   /* ---------- 首屏 ---------- */
   .hero {
+    position: relative;
     min-height: 100vh; min-height: 100svh;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
     text-align: center; max-width: 100%;
     padding: 96px 24px 72px;
   }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: radial-gradient(ellipse 60% 50% at 50% 46%, rgba(5,7,11,.84) 0%, rgba(5,7,11,.58) 42%, rgba(5,7,11,0) 74%);
+  }
+  .hero > * { position: relative; z-index: 1; }
   .eyebrow { font-size: 13px; letter-spacing: .4em; color: var(--glow); margin: 0 0 18px; }
   h1 {
     margin: 0; font-weight: 600;
@@ -190,11 +204,13 @@
     html { scroll-behavior: auto; }
     .scroll-hint::after { animation: none; }
     .hall { transition: none; }
+    .spiral-bg { transition: none; }
   }
 </style>
 </head>
 <body>
 <div class="sky" aria-hidden="true"></div>
+<div class="spiral-bg" id="spiral-bg" aria-hidden="true"></div>
 
 <header>
   <a class="brand" href="#top" id="top">三体博物馆</a>
@@ -202,7 +218,6 @@
     <a class="keep" href="story/index.html">剧情时间线</a>
     <a class="keep" href="story/relations.html">人物关系图</a>
     <a class="keep" href="#exhibits">展厅</a>
-    <a href="#links">外部链接</a>
     <a href="https://www.3body.com/" target="_blank" rel="noopener">三体官网</a>
   </nav>
 </header>
@@ -713,6 +728,45 @@
   <p>本站为《三体》同人展示作品，由粉丝自发制作，与三体宇宙（上海）文化发展有限公司及官方网站无关联。站内模型与文字均为原创设计，书中角色、设定与名称的版权归原作者及权利方所有。</p>
 </footer>
 
+<script src="shared/line-spiral.js"></script>
+<script>
+(() => {
+  const host = document.getElementById('spiral-bg');
+  if (!host || !window.LineSpiral) return;
+  const spiral = window.LineSpiral.mount(host, {
+    colors: ['#e8f2ff', '#7fd3ff', '#2a5fd0'],
+    colorSpread: 1,
+    colorSpeed: 0.12,
+    lines: 5,
+    layers: 3,
+    twist: 1,
+    direction: 'clockwise',
+    speed: 0.55,
+    spin: 0.15,
+    thickness: 1,
+    warp: 0.5,
+    streaks: 0.55,
+    depth: 1,
+    blur: 0.4,
+    glow: 0.45,
+    brightness: 0.9,
+    grain: 0,
+    fade: 0.5,
+    opacity: 0.58,
+    intro: true,
+    mouseInteraction: true,
+    mouseStrength: 0.8,
+    clickBurst: true,
+    lightMode: false,
+    paused: false
+  });
+  if (spiral) {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) host.classList.add('is-ready');
+    else requestAnimationFrame(() => host.classList.add('is-ready'));
+  }
+})();
+</script>
 <script>
 (() => {
   const tabs = Array.from(document.querySelectorAll('.era-tab'));
