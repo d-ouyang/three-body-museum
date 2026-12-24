@@ -6,7 +6,7 @@ TARGET="${DEPLOY_TARGET:-ubuntu@42.192.111.82}"
 REMOTE_DIR="${DEPLOY_DIR:-/var/www/3body}"
 SITE_URL="${DEPLOY_URL:-https://3body.nianan.site}"
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-ASSETS=(index.html exhibits shared story)
+ASSETS=(index.html exhibits shared story favicon.ico favicon.svg apple-touch-icon.png og-cover.png robots.txt sitemap.xml)
 DRY_RUN=0
 DO_DELETE=0
 

@@ -3,8 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>三体博物馆 · 三维展厅</title>
-<meta name="description" content="用三维模型陈列《三体》中的器物与舰船。同人作品，与三体官方无关联。">
+<title>三体博物馆 · 三维展厅｜《三体》3D 模型与世界观展示</title>
+<meta name="description" content="《三体》同人三维展厅：可旋转、剖视、拆解水滴探测器、万有引力号、星环号等 37 件 3D 模型，附三体剧情时间线与人物关系图。">
+<meta name="keywords" content="三体,三体博物馆,三体3D模型,三体三维展厅,三体世界观,三体剧情时间线,三体人物关系图,水滴探测器,万有引力号,自然选择号,蓝色空间号,星环号,红岸基地,墨子宇宙铜球,三体同人,刘慈欣">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#05070b">
+<link rel="canonical" href="https://3body.nianan.site/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="三体博物馆">
+<meta property="og:title" content="三体博物馆 · 三维展厅｜《三体》3D 模型与世界观展示">
+<meta property="og:description" content="《三体》同人三维展厅：可旋转、剖视、拆解水滴探测器、万有引力号、星环号等 37 件 3D 模型，附三体剧情时间线与人物关系图。">
+<meta property="og:url" content="https://3body.nianan.site/">
+<meta property="og:image" content="https://3body.nianan.site/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="三体博物馆：螺旋光带背景上的首页标题与展厅入口">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="三体博物馆 · 三维展厅｜《三体》3D 模型与世界观展示">
+<meta name="twitter:description" content="《三体》同人三维展厅：可旋转、剖视、拆解水滴探测器、万有引力号、星环号等 37 件 3D 模型，附三体剧情时间线与人物关系图。">
+<meta name="twitter:image" content="https://3body.nianan.site/og-cover.png">
 <style>
   :root {
     --ink: #05070b;
@@ -101,9 +122,13 @@
 
   /* ---------- 展厅 ---------- */
   section { padding: clamp(64px, 10vh, 120px) clamp(20px, 5vw, 80px); }
-  .section-head { display: flex; align-items: baseline; gap: 18px; margin-bottom: 40px; flex-wrap: wrap; }
+  .section-head {
+    display: flex; flex-direction: column; align-items: center;
+    gap: 12px; margin-bottom: 40px; text-align: center;
+  }
+  .section-title { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
   .section-head h2 { margin: 0; font-size: 26px; font-weight: 600; letter-spacing: .12em; }
-  .section-head p { margin: 0; color: var(--muted); font-size: 14px; }
+  .section-head p { margin: 0 auto; max-width: 40em; color: var(--muted); font-size: 14px; }
   .tag {
     font-size: 12px; letter-spacing: .18em; color: var(--glow);
     border: 1px solid rgba(127,211,255,.35); border-radius: 999px; padding: 2px 10px;
@@ -207,6 +232,75 @@
     .spiral-bg { transition: none; }
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://3body.nianan.site/#website",
+      "url": "https://3body.nianan.site/",
+      "name": "三体博物馆",
+      "alternateName": ["三体博物馆 · 三维展厅", "三体 3D 模型展厅"],
+      "description": "《三体》同人三维展厅：可旋转、剖视、拆解水滴探测器、万有引力号、星环号等 37 件 3D 模型，附三体剧情时间线与人物关系图。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://3body.nianan.site/#webpage",
+      "url": "https://3body.nianan.site/",
+      "name": "三体博物馆 · 三维展厅｜《三体》3D 模型与世界观展示",
+      "description": "《三体》同人三维展厅：可旋转、剖视、拆解水滴探测器、万有引力号、星环号等 37 件 3D 模型，附三体剧情时间线与人物关系图。",
+      "isPartOf": { "@id": "https://3body.nianan.site/#website" },
+      "inLanguage": "zh-CN",
+      "about": { "@type": "Book", "name": "三体", "author": { "@type": "Person", "name": "刘慈欣" } },
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 37,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "红岸基地", "url": "https://3body.nianan.site/exhibits/red-coast/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "审判日号", "url": "https://3body.nianan.site/exhibits/judgment-day/index.html" },
+          { "@type": "ListItem", "position": 3, "name": "水滴探测器", "url": "https://3body.nianan.site/exhibits/droplet/index.html" },
+          { "@type": "ListItem", "position": 4, "name": "自然选择号", "url": "https://3body.nianan.site/exhibits/natural-selection/index.html" },
+          { "@type": "ListItem", "position": 5, "name": "万有引力号", "url": "https://3body.nianan.site/exhibits/gravity/index.html" },
+          { "@type": "ListItem", "position": 6, "name": "蓝色空间号", "url": "https://3body.nianan.site/exhibits/blue-space/index.html" },
+          { "@type": "ListItem", "position": 7, "name": "星环号", "url": "https://3body.nianan.site/exhibits/halo/index.html" },
+          { "@type": "ListItem", "position": 8, "name": "V装具", "url": "https://3body.nianan.site/exhibits/v-suit/index.html" },
+          { "@type": "ListItem", "position": 9, "name": "墨子的宇宙铜球", "url": "https://3body.nianan.site/exhibits/mozi-sphere/index.html" },
+          { "@type": "ListItem", "position": 10, "name": "三体星系", "url": "https://3body.nianan.site/exhibits/trisolar-system/index.html" },
+          { "@type": "ListItem", "position": 11, "name": "宇宙闪烁", "url": "https://3body.nianan.site/exhibits/cosmic-flicker/index.html" },
+          { "@type": "ListItem", "position": 12, "name": "三体运动模型", "url": "https://3body.nianan.site/exhibits/trisolaran-model/index.html" },
+          { "@type": "ListItem", "position": 13, "name": "巨摆", "url": "https://3body.nianan.site/exhibits/giant-pendulum/index.html" },
+          { "@type": "ListItem", "position": 14, "name": "智子", "url": "https://3body.nianan.site/exhibits/sophon/index.html" },
+          { "@type": "ListItem", "position": 15, "name": "秦一号", "url": "https://3body.nianan.site/exhibits/qin-one/index.html" },
+          { "@type": "ListItem", "position": 16, "name": "幽灵倒计时", "url": "https://3body.nianan.site/exhibits/leica-countdown/index.html" },
+          { "@type": "ListItem", "position": 17, "name": "哈勃二号", "url": "https://3body.nianan.site/exhibits/hubble-two/index.html" },
+          { "@type": "ListItem", "position": 18, "name": "树形建筑", "url": "https://3body.nianan.site/exhibits/tree-building/index.html" },
+          { "@type": "ListItem", "position": 19, "name": "摇篮系统", "url": "https://3body.nianan.site/exhibits/cradle/index.html" },
+          { "@type": "ListItem", "position": 20, "name": "太空电梯", "url": "https://3body.nianan.site/exhibits/space-elevator/index.html" },
+          { "@type": "ListItem", "position": 21, "name": "恒星型氢弹", "url": "https://3body.nianan.site/exhibits/stellar-bomb/index.html" },
+          { "@type": "ListItem", "position": 22, "name": "思想钢印", "url": "https://3body.nianan.site/exhibits/thought-stamp/index.html" },
+          { "@type": "ListItem", "position": 23, "name": "冬眠舱", "url": "https://3body.nianan.site/exhibits/hibernation-pod/index.html" },
+          { "@type": "ListItem", "position": 24, "name": "青铜时代号", "url": "https://3body.nianan.site/exhibits/bronze-age/index.html" },
+          { "@type": "ListItem", "position": 25, "name": "阶梯飞行器", "url": "https://3body.nianan.site/exhibits/staircase-probe/index.html" },
+          { "@type": "ListItem", "position": 26, "name": "拉格朗日会面舱", "url": "https://3body.nianan.site/exhibits/meeting-pod/index.html" },
+          { "@type": "ListItem", "position": 27, "name": "引力波发射台", "url": "https://3body.nianan.site/exhibits/gravity-antenna/index.html" },
+          { "@type": "ListItem", "position": 28, "name": "执剑人的红色开关", "url": "https://3body.nianan.site/exhibits/swordholder-switch/index.html" },
+          { "@type": "ListItem", "position": 29, "name": "魔戒", "url": "https://3body.nianan.site/exhibits/magic-ring/index.html" },
+          { "@type": "ListItem", "position": 30, "name": "香皂小船", "url": "https://3body.nianan.site/exhibits/soap-boat/index.html" },
+          { "@type": "ListItem", "position": 31, "name": "星环城", "url": "https://3body.nianan.site/exhibits/ring-city/index.html" },
+          { "@type": "ListItem", "position": 32, "name": "曲率驱动实验", "url": "https://3body.nianan.site/exhibits/curvature-platform/index.html" },
+          { "@type": "ListItem", "position": 33, "name": "亨特号", "url": "https://3body.nianan.site/exhibits/hunter-ship/index.html" },
+          { "@type": "ListItem", "position": 34, "name": "亚洲一号", "url": "https://3body.nianan.site/exhibits/asia-one/index.html" },
+          { "@type": "ListItem", "position": 35, "name": "冥王星方碑", "url": "https://3body.nianan.site/exhibits/pluto-monument/index.html" },
+          { "@type": "ListItem", "position": 36, "name": "生态球", "url": "https://3body.nianan.site/exhibits/ecosphere/index.html" },
+          { "@type": "ListItem", "position": 37, "name": "二向箔", "url": "https://3body.nianan.site/exhibits/dual-vector-foil/index.html" }
+        ]
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="sky" aria-hidden="true"></div>
@@ -226,14 +320,16 @@
   <div class="hero">
     <p class="eyebrow">三体 · 三维展厅</p>
     <h1>三体博物馆</h1>
-    <p class="lede">把小说里的器物与舰船放进三维空间。可以旋转、剖开、拆解，逐件看清它们的结构。</p>
+    <p class="lede">把《三体》里的器物与舰船做成可旋转、可剖开、可拆解的 3D 模型，逐件看清它们的结构。</p>
     <a class="scroll-hint" href="#exhibits">向下滑动进入展厅</a>
   </div>
 
   <section id="exhibits">
     <div class="section-head">
-      <h2>展厅</h2>
-      <span class="tag" id="exhibit-count"></span>
+      <div class="section-title">
+        <h2>展厅</h2>
+        <span class="tag" id="exhibit-count"></span>
+      </div>
       <p>每件展品都是独立的三维观测台，可以在手机和电脑上打开。</p>
     </div>
 
