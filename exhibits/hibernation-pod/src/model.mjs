@@ -1,4 +1,7 @@
-import { Box3, Group, Mesh, Vector3 } from 'three';
+import {
+  Box3, BufferGeometry, Float32BufferAttribute, Group, LineDashedMaterial, LineSegments,
+  Matrix4, Mesh, Quaternion, Vector3
+} from 'three';
 import { base, canopy, consolePanel, cooler, pump, tub } from './components.mjs';
 import { optics } from './optics.mjs';
 import { CANOPY, PUMP, cutFor } from './layout.mjs';
@@ -39,6 +42,13 @@ export const catalog = [
 ];
 
 const builders = [canopy, tub, pump, cooler, consolePanel, base];
+export const CANOPY_OPEN_ANGLE = -0.28;
+export const CANOPY_PIVOT = new Vector3(0, 0.03, 0);
+export function canopyMatrix(spread = 1) {
+  const q = new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), CANOPY_OPEN_ANGLE * spread);
+  const offset = CANOPY_PIVOT.clone().sub(CANOPY_PIVOT.clone().applyQuaternion(q));
+  return new Matrix4().compose(offset.addScaledVector(new Vector3(...catalog[0].travel), spread), q, new Vector3(1, 1, 1));
+}
 const GLASS = [
   { gain: 1, low: 0.03, high: 0.03 + CANOPY.height },
   null,
@@ -60,6 +70,41 @@ let assembled;
 export function bounds() {
   if (!assembled) assembled = builders.map(build => boxOf(build()));
   return assembled;
+}
+
+function separationGuides(root) {
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new Float32BufferAttribute(new Float32Array(8 * 3), 3));
+  const lines = new LineSegments(geometry, new LineDashedMaterial({
+    color: 0x83d9f2, transparent: true, opacity: 0.48, dashSize: 0.035,
+    gapSize: 0.024, depthWrite: false, toneMapped: false
+  }));
+  lines.raycast = () => {};
+  lines.renderOrder = 1;
+  root.add(lines);
+  const a = new Vector3(), b = new Vector3();
+  function update(spread, hidden) {
+    const positions = geometry.attributes.position;
+    let k = 0;
+    for (const x of [-0.55, 0.55]) {
+      a.set(x, 0.025, 0);
+      b.copy(a).applyMatrix4(canopyMatrix(spread));
+      positions.setXYZ(k++, a.x, a.y, a.z);
+      positions.setXYZ(k++, b.x, b.y, b.z);
+    }
+    for (const x of [-1.05, 1.05]) {
+      a.set(x, -0.34, 0);
+      b.set(x, -0.34 + catalog[5].travel[1] * spread, 0);
+      positions.setXYZ(k++, a.x, a.y, a.z);
+      positions.setXYZ(k++, b.x, b.y, b.z);
+    }
+    positions.needsUpdate = true;
+    geometry.computeBoundingSphere();
+    lines.computeLineDistances();
+    lines.visible = spread > 0.025 && !hidden;
+  }
+  update(0, true);
+  return { lines, update };
 }
 
 export function createProbe() {
@@ -92,7 +137,8 @@ export function createProbe() {
     return part;
   });
   assembled ??= boxes;
-  const test = new Vector3();
+  const guides = separationGuides(root);
+  const test = new Vector3(), rotatedPivot = new Vector3();
 
   function pose({
     spread = 0, slice = 0, time = 0, steady = false,
@@ -107,12 +153,23 @@ export function createProbe() {
       const other = isolated !== -1 && isolated !== i;
       const scale = other ? Math.max(0.0001, 1 - isolation) : 1;
       part.scale.setScalar(scale);
-      part.position.copy(part.userData.center).multiplyScalar(1 - scale)
-        .addScaledVector(part.userData.travel, spread);
+      if (i === 0) part.quaternion.setFromAxisAngle(new Vector3(1, 0, 0), CANOPY_OPEN_ANGLE * spread);
+      else part.quaternion.identity();
+      const pivot = i === 0 ? CANOPY_PIVOT : part.userData.center;
+      rotatedPivot.copy(pivot).multiplyScalar(scale).applyQuaternion(part.quaternion);
+      part.position.copy(pivot).sub(rotatedPivot).addScaledVector(part.userData.travel, spread);
       part.visible = !(other && isolation > 0.997);
       const glow = selected === i && isolation < 0.05 ? 1 : hover === i ? 0.46 : 0;
       for (const look of part.userData.looks) look.uniforms.chosen.value = glow;
+      part.updateMatrix();
+      for (const child of part.children) {
+        if (!child.isMesh) continue;
+        child.updateMatrix();
+        const local = child.material.uniforms?.local;
+        if (local) local.value.copy(part.matrix).multiply(child.matrix);
+      }
     }
+    guides.update(spread, isolated !== -1 && isolation > 0.05);
   }
 
   // Only part meshes carry userData.index; effect meshes hung on the groups
@@ -123,7 +180,7 @@ export function createProbe() {
     for (const hit of hits) {
       if (hit.object.userData.index === undefined || !hit.object.visible) continue;
       if (cut < 8) {
-        hit.object.worldToLocal(test.copy(hit.point));
+        root.worldToLocal(test.copy(hit.point));
         if (test.z > cut + 1e-5) continue;
       }
       return hit.object.userData.index;
@@ -132,5 +189,5 @@ export function createProbe() {
   }
 
   pose();
-  return { root, parts, boxes, pose, pick, section: finishes.cutZ, finishes };
+  return { root, parts, boxes, pose, pick, guides: guides.lines, section: finishes.cutZ, finishes };
 }

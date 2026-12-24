@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { Raycaster, Vector3 } from 'three';
 import { assertRoundTrip } from '@three-body/shell/testing.mjs';
 import { catalog, createProbe, cutFor } from '../src/model.mjs';
+import { CURVE, GLASS, SCREEN, SHELL, SOLID, THRUSTER, paint } from '../src/kit.mjs';
 
 test('部件目录：6 组部件，编号 01–06 依次排列，档案字段齐全', () => {
   assert.equal(catalog.length, 6);
@@ -26,6 +27,19 @@ test('部件目录：不把具体尺寸数字当作原著事实', () => {
 
 test('往复：拆解、剖切、隔离 4 次后无漂移（共享 assertRoundTrip）', () => {
   assertRoundTrip(createProbe);
+});
+
+test('拆解：四片厚壁壳瓣绕各自棱边外翻，复位后旋转归零', () => {
+  const probe = createProbe(), petals = probe.parts[0].userData.petals;
+  assert.equal(petals.length, 4);
+  probe.pose({ spread: 1 });
+  for (const { hinge } of petals) assert.ok(Math.abs(2 * Math.acos(hinge.quaternion.w)) > .7, '壳瓣未外翻');
+  probe.pose({ spread: 0 });
+  for (const { hinge } of petals) assert.ok(Math.abs(hinge.quaternion.x) + Math.abs(hinge.quaternion.y) + Math.abs(hinge.quaternion.z) < 1e-9);
+});
+
+test('材质：舰壳、金属、发光、推进、玻璃、曲率与全景显示分通道', () => {
+  assert.ok([SHELL, SOLID, THRUSTER, GLASS, CURVE, SCREEN].every(role => Object.values(paint).some(m => Array.isArray(m) && m[5] === role)));
 });
 
 test('拆解：部件组位移等于 travel × spread', () => {

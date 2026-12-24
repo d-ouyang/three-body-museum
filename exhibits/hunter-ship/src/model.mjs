@@ -1,5 +1,6 @@
-import { Group, Mesh, Vector3 } from 'three';
-import { curvature, dock, fusion, hull, pods, sensors } from './components.mjs';
+import { Box3, Group, Mesh, Vector3 } from 'three';
+import { HULL_HINGES, curvature, dock, fusion, hull, hullPieces, pods, sensors } from './components.mjs';
+import { faceCenter, faceNormal, tetraVertices } from './layout.mjs';
 import { optics } from './optics.mjs';
 
 export const catalog = [
@@ -55,6 +56,17 @@ export function bounds() {
   return assembled;
 }
 
+let openedHull;
+export function openedHullBounds() {
+  if (!openedHull) {
+    const probe = createProbe();
+    probe.pose({ spread: 1 });
+    probe.root.updateMatrixWorld(true);
+    openedHull = new Box3().setFromObject(probe.parts[0]);
+  }
+  return openedHull.clone();
+}
+
 export function createProbe() {
   const root = new Group();
   const finishes = optics();
@@ -65,10 +77,35 @@ export function createProbe() {
     const geometry = build();
     geometry.computeBoundingBox();
     const look = finishes.material();
-    const body = new Mesh(geometry, look);
-    body.userData.index = i;
-    part.add(body);
     part.userData.looks = [look];
+    if (i === 0) {
+      const pieces = hullPieces(), verts = tetraVertices(1).map(v => new Vector3(...v));
+      part.userData.petals = pieces.panels.map((panel, face) => {
+        const [ia, ib] = HULL_HINGES[face];
+        const pivot = verts[ia].clone().add(verts[ib]).multiplyScalar(.5);
+        const axis = verts[ib].clone().sub(verts[ia]).normalize();
+        const hinge = new Group();
+        hinge.name = `壳瓣 ${face + 1}`;
+        hinge.position.copy(pivot);
+        const body = new Mesh(panel, look);
+        body.position.copy(pivot).negate();
+        body.userData.index = 0;
+        hinge.add(body);
+        part.add(hinge);
+        const center = new Vector3(...faceCenter(tetraVertices(1), face)).sub(pivot);
+        const normal = new Vector3(...faceNormal(tetraVertices(1), face));
+        const turned = center.clone().applyAxisAngle(axis, 1.18);
+        return { hinge, axis, sign: turned.dot(normal) > center.dot(normal) ? 1 : -1 };
+      });
+      const frame = new Mesh(pieces.frame, look);
+      frame.userData.index = 0;
+      part.add(frame);
+      geometry.dispose();
+    } else {
+      const body = new Mesh(geometry, look);
+      body.userData.index = i;
+      part.add(body);
+    }
     part.userData.center = geometry.boundingBox.getCenter(new Vector3());
     part.userData.travel = new Vector3(...catalog[i].travel);
     boxes.push(geometry.boundingBox.clone());
@@ -84,7 +121,8 @@ export function createProbe() {
   } = {}) {
     finishes.clock.value = steady ? 0 : time;
     finishes.tomb.value = effect;
-    finishes.lights.value = 1 - effect;
+    const flameFade = Math.max(0, Math.min(1, (effect - .62) / .34));
+    finishes.lights.value = 1 - flameFade * flameFade * (3 - 2 * flameFade);
     finishes.steady.value = steady ? 1 : 0;
     const cut = finishes.cutZ.value = cutFor(slice);
     for (let i = 0; i < parts.length; i++) {
@@ -96,6 +134,12 @@ export function createProbe() {
       part.position.copy(part.userData.center).multiplyScalar(1 - scale)
         .addScaledVector(part.userData.travel, spread);
       part.visible = !(other && isolation > 0.997);
+      if (i === 0) {
+        const open = spread * spread * (3 - 2 * spread);
+        for (const { hinge, axis, sign } of part.userData.petals) {
+          hinge.quaternion.setFromAxisAngle(axis, sign * open * 1.18);
+        }
+      }
       const glow = selected === i && isolation < 0.05 ? 1 : hover === i ? 0.46 : 0;
       for (const look of part.userData.looks) look.uniforms.chosen.value = glow;
     }

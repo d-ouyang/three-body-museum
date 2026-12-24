@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Vector3 } from 'three';
-import { bridge, drive, habitat, hull, nozzles, seaTank, weapons } from '../src/components.mjs';
+import { bridge, drive, habitat, hull, hullHalf, nozzles, seaTank, weapons } from '../src/components.mjs';
 import { DRIVE, HULL, TANK, hullRadius } from '../src/layout.mjs';
 
 function points(geometry) {
@@ -42,6 +42,26 @@ test('主舰体：外壳贴合轮廓函数，横截面为圆形（不是箭形�
   const all = points(hull());
   assert.ok(Math.max(...all.map(v => v.x)) <= HULL.mast + 1e-6 && Math.max(...all.map(v => v.x)) > HULL.bow);
   assert.ok(Math.min(...xs) < HULL.stern + 0.1);
+});
+
+test('主舰体：上下半壳均为高细分解析曲面，并带连续解析法线', () => {
+  for (const upper of [true, false]) {
+    const shell = hullHalf(upper), p = shell.getAttribute('position'), n = shell.getAttribute('normal');
+    assert.ok(p.count > 12000 && n.count === p.count);
+    for (let i = 0; i < p.count; i++) {
+      const v = new Vector3().fromBufferAttribute(p, i);
+      if (v.x < HULL.stern || v.x > HULL.bow || Math.hypot(v.y, v.z) < .02) continue;
+      assert.ok(Math.abs(Math.hypot(v.y, v.z) - hullRadius(v.x)) < .045);
+      assert.ok(Math.abs(n.getX(i) ** 2 + n.getY(i) ** 2 + n.getZ(i) ** 2 - 1) < 1e-5);
+    }
+  }
+});
+
+test('生态环：几何包含透光穹顶、分层农田与独立发光窗点材质通道', () => {
+  const finish = habitat().getAttribute('finish');
+  const channels = new Set(Array.from({ length: finish.count }, (_, i) => finish.getZ(i)));
+  assert.ok(channels.has(6) && channels.has(7) && channels.has(0));
+  assert.ok(!channels.has(5), '不再使用整块像素绿鼓面');
 });
 
 const inboard = [['舰桥与作战指挥舱', bridge], ['深海加速液舱', () => seaTank().body], ['生态与居住环', habitat]];

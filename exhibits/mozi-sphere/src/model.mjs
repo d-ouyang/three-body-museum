@@ -42,6 +42,16 @@ export function cutFor(slice) {
   return slice < 0.0001 ? 9 : 1.1 - slice * 2.2;
 }
 
+// Three ordered ignition layers: copper-wall strips -> star-hole transmission
+// -> reflected cold light on the lining and nearby machinery.
+const ramp = (value, start, end) => {
+  const t = Math.max(0, Math.min(1, (value - start) / (end - start)));
+  return t * t * (3 - 2 * t);
+};
+export function coldLightStages(effect) {
+  return [ramp(effect, 0, .42), ramp(effect, .22, .75), ramp(effect, .5, 1)];
+}
+
 // Machine motion, driven by an accumulated phase that only advances while the
 // sun is lit; phase 0 is the rest pose.
 const euler = new Euler(0, 0, 0, 'YXZ');
@@ -86,7 +96,7 @@ export function createProbe() {
     part.userData.pieces = build().map(({ geometry, motion, place }) => {
       geometry.computeBoundingBox();
       box.union(geometry.boundingBox.clone().applyMatrix4(place));
-      const look = finishes.material(i === 4 ? 1 : 0);
+      const look = finishes.material(i === 4 ? 1 : 0, [0, .08, .9, .72, .9, .06][i]);
       const mesh = new Mesh(geometry, look);
       mesh.matrixAutoUpdate = false;
       mesh.matrix.copy(place);
@@ -115,6 +125,7 @@ export function createProbe() {
     finishes.clock.value = steady ? 0 : time;
     finishes.glow.value = effect;
     finishes.steady.value = steady ? 1 : 0;
+    finishes.stages.value.set(...coldLightStages(effect));
     finishes.sun.value.copy(LAMP_DIR).transformDirection(outerMotion(phase, shell));
     const cut = finishes.cutZ.value = cutFor(slice);
     for (let i = 0; i < parts.length; i++) {
@@ -155,5 +166,5 @@ export function createProbe() {
   }
 
   pose();
-  return { root, parts, boxes, pose, pick, section: finishes.cutZ, sun: finishes.sun };
+  return { root, parts, boxes, pose, pick, section: finishes.cutZ, sun: finishes.sun, stages: finishes.stages };
 }

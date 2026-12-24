@@ -42,6 +42,15 @@ test('引擎环：环带位于 x∈[-w/2, w/2] 的扁平环形区域，辐条连
   assert.ok(hubPoints.length > 0, '缺少轮毂套环');
 });
 
+test('引擎环：周向至少 128 段，并具备 24 组独立能量节点几何', () => {
+  assert.ok(RING.segments >= 128);
+  assert.ok(band().getAttribute('position').count >= RING.segments * 80);
+  const finish = parts.ring.getAttribute('finish');
+  let emitterVertices = 0;
+  for (let i = 0; i < finish.count; i++) if (finish.getZ(i) === 2) emitterVertices++;
+  assert.equal(emitterVertices, RING.emitters * 24, '每个盒状发光嵌件应有 24 个顶点');
+});
+
 test('布局：各部件位于设计范围内', () => {
   const inside = (name, vs, xRange, rMax) => {
     for (const v of vs) {

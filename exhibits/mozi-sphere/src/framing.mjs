@@ -14,8 +14,10 @@ export function pivotFor(solo) {
   return solo >= 0 ? bounds()[solo].getCenter(new Vector3()) : new Vector3();
 }
 
-// Euler XYZ: tilt about x (look down onto the floor), yaw about y.
-const SOLO = [[-0.5, 0.3], [-0.4, 0.3], [0.25, -0.15], [-0.55, 0.42], [-0.7, 0.2], [-0.5, 0.5]];
+// Euler XYZ: six independently art-directed views. The lamp turns its bowl
+// toward us, the cradle and pit look down onto their mechanisms, and the
+// recorder keeps the figure, pulleys and desk readable around its own centre.
+const SOLO = [[-0.58, 0.24], [-0.36, 0.3], [0.48, 0.12], [-0.68, 0.48], [-0.82, 0.24], [-0.46, 0.62]];
 export function orientationFor(mode, tall, solo = -1) {
   let yaw = -0.55, tilt = tall ? 0.3 : 0.26;
   if (solo >= 0) [yaw, tilt] = SOLO[solo];

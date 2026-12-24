@@ -8,33 +8,34 @@ import {
 
 const UP = new Vector3(0, 1, 0);
 const AFT = new Vector3(-1, 0, 0);
-// [r, g, b, reflectance, emission, special]
+// [r, g, b, reflectance, emission, role]
+// role 0 machined metal, 1 ceramic armour, 2 radiator, 3 transmitting glass.
 export const paint = {
-  ridge: [.06, .14, .34, .55, 0, 0],
-  shoulder: [.1, .22, .46, .6, 0, 0],
-  silver: [.82, .86, .92, .85, 0, 0],
-  belly: [.05, .08, .16, .4, 0, 0],
-  gun: [.18, .21, .26, .5, 0, 0],
-  steel: [.55, .6, .68, .7, 0, 0],
-  lining: [.3, .36, .44, .4, 0, 0],
-  frame: [.62, .7, .8, .7, 0, 0],
-  window: [.5, .8, .95, .3, .8, 0],
-  pod: [.25, .62, 1, .3, .8, 0],
-  plant: [.3, .78, .38, .1, .55, 0],
-  leaf: [.14, .46, .24, .1, .35, 0],
-  soil: [.24, .2, .16, .1, 0, 0],
-  water: [.2, .56, .95, .5, .6, 0],
-  warm: [1, .86, .62, .1, .95, 0],
-  plasma: [.52, .82, 1, .1, 1, 0],
-  glass: [.32, .62, .72, .9, 0, 0],
-  radiator: [.86, .89, .93, .8, 0, 0],
-  radiatorAlt: [.6, .7, .82, .75, 0, 0],
-  copper: [.72, .45, .26, .6, 0, 0],
-  lamp: [.62, .92, 1, .2, 1, 0],
-  screen: [.4, .85, 1, .2, .9, 0],
-  panel: [.08, .13, .24, .75, 0, 0],
-  canister: [.6, .62, .6, .5, 0, 0],
-  stripe: [.92, .72, .22, .3, .2, 0]
+  ridge: [.28, .35, .43, .62, 0, 1],
+  shoulder: [.22, .30, .39, .66, 0, 1],
+  silver: [.62, .70, .76, .90, 0, 0],
+  belly: [.12, .17, .23, .48, 0, 1],
+  gun: [.09, .12, .16, .75, 0, 0],
+  steel: [.42, .50, .59, .85, 0, 0],
+  lining: [.22, .29, .36, .50, 0, 0],
+  frame: [.48, .58, .66, .82, 0, 0],
+  window: [1, .72, .39, .35, .90, 0],
+  pod: [.25, .58, .82, .42, .70, 0],
+  plant: [.25, .43, .30, .15, .12, 0],
+  leaf: [.12, .29, .20, .12, .06, 0],
+  soil: [.20, .17, .13, .12, 0, 0],
+  water: [.18, .48, .67, .70, .45, 0],
+  warm: [1, .78, .48, .18, .95, 0],
+  plasma: [.38, .70, 1, .30, 1, 0],
+  glass: [.24, .43, .46, .95, 0, 3],
+  radiator: [.48, .57, .66, .82, 0, 2],
+  radiatorAlt: [.34, .43, .53, .76, 0, 2],
+  copper: [.48, .30, .17, .75, 0, 0],
+  lamp: [.62, .92, 1, .28, 1, 0],
+  screen: [.34, .72, .88, .30, .85, 0],
+  panel: [.07, .12, .18, .82, 0, 0],
+  canister: [.46, .49, .50, .65, 0, 0],
+  stripe: [.78, .56, .19, .45, .12, 0]
 };
 
 const a = new Vector3(), b = new Vector3(), n = new Vector3(), m = new Vector3();
@@ -270,13 +271,13 @@ function random(seed) {
   };
 }
 
-const ellipse = (rx, rz) => new CylinderGeometry(1, 1, 1, 40).scale(rx, 1, rz);
+const ellipse = (rx, rz) => new CylinderGeometry(1, 1, 1, 64).scale(rx, 1, rz);
 
 // 03 生态循环舱：背负式椭球玻璃穹顶与肋架；舱内三层种植梯田、水循环环、人造日光柱与树木
 export function ecology() {
   const { x: cx, y: cy, rx, ry, rz } = ECO;
   const glass = workshop();
-  glass.add(new SphereGeometry(1, 40, 20).scale(rx, ry, rz).translate(cx, cy, 0), paint.glass);
+  glass.add(new SphereGeometry(1, 64, 32).scale(rx, ry, rz).translate(cx, cy, 0), paint.glass);
 
   const ribs = workshop();
   const on = (u, v, k = 1.006) => v3(cx + rx * k * Math.cos(v) * Math.cos(u), cy + ry * k * Math.sin(v), rz * k * Math.cos(v) * Math.sin(u));
@@ -367,10 +368,10 @@ function nozzle(kit, z, r) {
     return new Vector2(k * r * (0.55 + 0.45 * Math.pow(t, 0.7)), -t * NOZZLE_LENGTH);
   });
   const turn = new Quaternion().setFromUnitVectors(UP, AFT.clone().negate());
-  kit.add(new LatheGeometry(bell(1), 24).applyQuaternion(turn).translate(x0, 0, z), paint.gun);
-  kit.add(new LatheGeometry(bell(0.93), 24).applyQuaternion(turn).translate(x0, 0, z), paint.plasma);
-  kit.ring(v3(x0 - NOZZLE_LENGTH, 0, z), AFT, r * 1.0, 0.006, paint.steel, 24);
-  kit.ring(v3(x0 - NOZZLE_LENGTH * 0.45, 0, z), AFT, r * 0.82, 0.005, paint.copper, 24);
+  kit.add(new LatheGeometry(bell(1), 64).applyQuaternion(turn).translate(x0, 0, z), paint.gun);
+  kit.add(new LatheGeometry(bell(0.93), 64).applyQuaternion(turn).translate(x0, 0, z), paint.plasma);
+  kit.ring(v3(x0 - NOZZLE_LENGTH, 0, z), AFT, r * 1.0, 0.006, paint.steel, 48);
+  kit.ring(v3(x0 - NOZZLE_LENGTH * 0.45, 0, z), AFT, r * 0.82, 0.005, paint.copper, 48);
 }
 
 // 05 聚变推进段：反应堆、输能管、舰尾推力板与一排四个喷口
@@ -417,7 +418,7 @@ export function commArray() {
     const r = 0.01 + (R - 0.01) * i / 12;
     return new Vector2(r, r * r / (4 * f));
   });
-  kit.add(new LatheGeometry(dish, 32).applyQuaternion(turn).translate(vertex.x, vertex.y, vertex.z), paint.silver);
+  kit.add(new LatheGeometry(dish, 64).applyQuaternion(turn).translate(vertex.x, vertex.y, vertex.z), paint.silver);
   kit.ring(vertex.clone().addScaledVector(axis, R * R / (4 * f)), axis, R, 0.005, paint.gun, 40);
   kit.strut(vertex, vertex.clone().addScaledVector(axis, f), 0.004, paint.steel, 6);
   kit.ball(vertex.clone().addScaledVector(axis, f), 0.01, paint.lamp, 8);

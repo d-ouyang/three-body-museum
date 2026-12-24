@@ -10,5 +10,10 @@
   "dependencies": {
     "@three-body/shell": "1.0.0",
     "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "jpeg-js": "0.4.4",
+    "simplex-noise": "4.0.3"
   }
 }

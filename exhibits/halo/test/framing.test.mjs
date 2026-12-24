@@ -7,7 +7,9 @@ import { bounds, catalog } from '../src/model.mjs';
 
 test('取景：六种视口 × 整体 / 剖视 / 拆解 / 单件，模型都完整落在可视区域内', () => {
   assertFramed(frame, extents, [
-    ['whole', -1], ['cut', -1], ['apart', -1], ['whole', 0], ['whole', 1], ['apart', 4], ['cut', 5]
+    ['whole', -1], ['cut', -1], ['apart', -1],
+    ...Array.from({ length: 6 }, (_, i) => ['whole', i]),
+    ['apart', 4], ['cut', 5]
   ]);
 });
 

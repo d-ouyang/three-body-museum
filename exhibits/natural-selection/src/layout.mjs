@@ -21,4 +21,4 @@ export const DRIVE = {
   nozzles: 12, exit: -1.85, bell: 0.06, main: { x0: -1.62, x1: -1.98, radius: 0.17 }
 };
 
-export const LIFT = 0.85;
+export const LIFT = 1.28;

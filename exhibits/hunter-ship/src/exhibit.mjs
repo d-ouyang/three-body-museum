@@ -4,6 +4,8 @@ import { frame } from './framing.mjs';
 import { tombEffects } from './effects.mjs';
 import { CORE, faceCenter, tetraVertices } from './layout.mjs';
 
+// Spell the asset token dynamically so the baked plate is not inlined twice.
+const SKY_PLATE = ['SKY', 'PLATE'].join('_');
 const icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23040912'/%3E%3Cpath d='M20 7 L33 31 H7 Z' fill='none' stroke='%23e8f2ff' stroke-width='2.2'/%3E%3Cpath d='M20 7 L20 31' stroke='%23e8f2ff' stroke-width='1.4'/%3E%3Ccircle cx='20' cy='22' r='2.4' fill='%237fd3ff'/%3E%3C/svg%3E";
 
 export const text = {
@@ -39,11 +41,12 @@ export const text = {
   },
   about: {
     paragraphs: [
-      '拖动飞船旋转，滚轮或双指缩放。轻点舰体，冬眠舱、推进器、曲率引擎、对接口与监视系统会向外分开；点选任一部件可以单独放大查看。',
-      '在「四维剖视」里拖动滑块，竖直剖面从舰体前方推向后方。剖到一半时，四面体舱壳只剩后半，露出占去大部分空间的冬眠舱、加速座椅和中央的曲率场核；实心结构的切口显示为斜线剖面。开启左下角「光墓」，舱外罩上一层变暗的低光速天幕，前方星光偏蓝、后方偏红，聚变尾焰熄灭，航行灯一并死去。'
+      '拖动飞船旋转，滚轮或双指缩放。轻点舰体，四片舰壳会绕棱边外翻，冬眠舱、推进器、曲率引擎、对接口与监视系统沿分层引导线展开；点选任一部件可以单独放大查看。',
+      '在「四维剖视」里拖动滑块，竖直剖面从舰体前方推向后方。剖到一半时，后半舱壳露出加强筋、管线与冷光导轨，开放的冬眠舱内可见床位和束缚结构，实心切口保留斜线与材质分层。开启左下角「光墓」，舰壳反射先衰减，黑域边缘辉光随后浮现，全景显示切换成蓝红星点，聚变尾焰最后熄灭。'
     ],
     credit: '依据刘慈欣《死神永生》创作。亨特号是关一帆停泊在蓝星同步轨道上的小型光速飞船，外形为四面体、像一座小金字塔，内部狭窄、没有装饰，四人冬眠舱占去大部分空间。它同时配备曲率驱动与聚变发动机，并带有能在低光速下运行的神经元计算机。灰星死线扩散后，DX3906 星系落入黑域；当时程心与关一帆在穿梭机里，亨特号也成了死船。原著没有描写舱内设备的具体外形与尺寸，喷管、对接环、传感器与场核均为同人推演。本页为非官方同人作品。'
-  }
+  },
+  sky: `<img id="sky" alt="" src="${SKY_PLATE}" draggable="false">`
 };
 
 const verts = tetraVertices(1);

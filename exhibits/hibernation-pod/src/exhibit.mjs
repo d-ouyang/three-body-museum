@@ -5,12 +5,16 @@ import { hibernateEffects } from './effects.mjs';
 import { screenMatrix } from './components.mjs';
 import { CANOPY, COOLER, PUMP, SCREEN } from './layout.mjs';
 
+// Splitting the key prevents the bundled module from retaining a second plate.
+const SKY_PLATE = ['SKY', 'PLATE'].join('_');
+
 const icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23040b14'/%3E%3Cpath d='M7 22h26v3a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4z' fill='none' stroke='%23e6f2fa' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M8 22c1-6 6-9 12-9s11 3 12 9' fill='none' stroke='%23e6f2fa' stroke-width='2.2'/%3E%3Ccircle cx='27' cy='18' r='2.4' fill='%239fe6ff'/%3E%3C/svg%3E";
 
 export const text = {
   title: '冬眠舱 · 人体冬眠观测台｜三体档案',
   description: '观察《三体》危机纪元的人体冬眠舱：旋转、四维剖视、拆解舱盖、舱体、体外循环、冷却机组、控制面板与底座，并启动冬眠程序，看舱内凝雾、读数降到零下五十度、舱盖结霜。',
   icon,
+  sky: `<img id="sky" alt="" src="${SKY_PLATE}" draggable="false">`,
   dossier: '冬眠舱档案',
   eyebrow: '危机纪元 · 跨越时间的设备',
   name: '冬眠舱',

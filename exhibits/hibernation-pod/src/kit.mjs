@@ -5,26 +5,26 @@ import {
 
 const UP = new Vector3(0, 1, 0);
 export const SHELL = 0, SOLID = 1, FLUID = 2, SKIN = 3, LAMP = 4, COIL = 5;
-// [r, g, b, reflectance, emission, kind]; kind: 0 thin shell (back faces are
-// lit as inner walls), 1 solid (back faces show as hatched section), 2 body
-// fluid that turns from blood to antifreeze, 3 sleeper, 4 status lamp,
-// 5 cooling coil that frosts over. Kinds 2–5 are solid too.
+export const COMPOSITE = 6, DISPLAY = 7, WEBBING = 8;
+// [r, g, b, reflectance, emission, role]. Separate alloy, ceramic, composite,
+// display, fluid, skin and luminous roles keep reflection/emission independent.
 export const paint = {
-  white: [.9, .92, .94, .5, 0, SOLID],
-  shellWhite: [.88, .91, .94, .5, 0, SHELL],
-  pearl: [.78, .84, .9, .6, 0, SOLID],
-  steel: [.56, .62, .7, .75, 0, SOLID],
-  steelShell: [.56, .62, .7, .7, 0, SHELL],
-  gun: [.24, .28, .34, .55, 0, SOLID],
-  dark: [.09, .11, .15, .35, 0, SOLID],
-  rubber: [.16, .18, .22, .15, 0, SOLID],
-  mattress: [.62, .7, .78, .15, 0, SOLID],
-  pillow: [.74, .8, .86, .15, 0, SOLID],
-  screen: [.05, .09, .14, .9, .1, SOLID],
+  white: [.82, .88, .93, .68, 0, SOLID],
+  shellWhite: [.78, .85, .91, .48, 0, SHELL],
+  pearl: [.68, .77, .86, .72, 0, SOLID],
+  steel: [.48, .57, .67, .88, 0, SOLID],
+  steelShell: [.48, .57, .67, .82, 0, SHELL],
+  gun: [.16, .21, .28, .64, 0, SOLID],
+  dark: [.055, .075, .105, .4, 0, SOLID],
+  rubber: [.09, .12, .16, .1, 0, COMPOSITE],
+  mattress: [.42, .54, .65, .12, 0, COMPOSITE],
+  pillow: [.64, .73, .82, .14, 0, COMPOSITE],
+  webbing: [.055, .11, .16, .18, 0, WEBBING],
+  screen: [.025, .065, .105, .72, .16, DISPLAY],
   fluid: [.7, .12, .14, .5, .2, FLUID],
   skin: [.8, .72, .66, .25, 0, SKIN],
   lamp: [1, .62, .3, .2, .9, LAMP],
-  coil: [.62, .68, .74, .7, 0, COIL]
+  coil: [.55, .65, .75, .82, 0, COIL]
 };
 
 export function workshop() {
@@ -50,26 +50,27 @@ export function workshop() {
     add(new BoxGeometry(sx, sy, sz).translate(x, y, z), mat);
   }
   // Upright cylinder from y0 to y1.
-  function post(x, z, y0, y1, r0, r1, mat, seg = 24) {
-    add(new CylinderGeometry(r1, r0, y1 - y0, seg).translate(x, (y0 + y1) / 2, z), mat);
+  function post(x, z, y0, y1, r0, r1, mat, seg = 64) {
+    add(new CylinderGeometry(r1, r0, y1 - y0, Math.max(64, seg)).translate(x, (y0 + y1) / 2, z), mat);
   }
-  function strut(a, b, r, mat, seg = 10) {
+  function strut(a, b, r, mat, seg = 64) {
     const d = new Vector3().subVectors(b, a);
-    const geometry = new CylinderGeometry(r, r, d.length(), seg)
+    const geometry = new CylinderGeometry(r, r, d.length(), Math.max(64, seg))
       .applyQuaternion(new Quaternion().setFromUnitVectors(UP, d.clone().normalize()));
     geometry.translate((a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2);
     add(geometry, mat);
   }
-  function ball(c, r, mat, scale = [1, 1, 1], seg = 20) {
-    add(new SphereGeometry(1, seg, Math.ceil(seg * 0.6)).scale(r * scale[0], r * scale[1], r * scale[2]).translate(c.x, c.y, c.z), mat);
+  function ball(c, r, mat, scale = [1, 1, 1], seg = 64) {
+    const width = Math.max(64, seg);
+    add(new SphereGeometry(1, width, Math.max(40, Math.ceil(width * 0.625))).scale(r * scale[0], r * scale[1], r * scale[2]).translate(c.x, c.y, c.z), mat);
   }
-  function hoop(center, normal, r, wire, mat, seg = 48, tube = 8) {
-    const geometry = new TorusGeometry(r, wire, tube, seg)
+  function hoop(center, normal, r, wire, mat, seg = 128, tube = 16) {
+    const geometry = new TorusGeometry(r, wire, Math.max(16, tube), Math.max(128, seg))
       .applyQuaternion(new Quaternion().setFromUnitVectors(new Vector3(0, 0, 1), normal.clone().normalize()));
     add(geometry.translate(center.x, center.y, center.z), mat);
   }
-  function tube(curve, r, mat, seg = 64, flowing = false) {
-    add(new TubeGeometry(curve, seg, r, 10, false), mat, flowing ? curve.getLength() : 0);
+  function tube(curve, r, mat, seg = 96, flowing = false) {
+    add(new TubeGeometry(curve, Math.max(64, seg), r, 24, false), mat, flowing ? curve.getLength() : 0);
   }
   function mesh() {
     const data = new BufferGeometry();
@@ -94,7 +95,7 @@ function outline(t, a, b, n) {
 // (cx, cz). Rings share vertices, so the profile shades smoothly. Listing the
 // profile like a LatheGeometry profile (climbing the outside, descending the
 // inside) makes the normals face out of the solid.
-export function loft(rings, { n = 4, segments = 96, cx = 0, cz = 0 } = {}) {
+export function loft(rings, { n = 4, segments = 160, cx = 0, cz = 0 } = {}) {
   const pos = [], index = [];
   for (const [a, b, y] of rings) {
     for (let k = 0; k <= segments; k++) {

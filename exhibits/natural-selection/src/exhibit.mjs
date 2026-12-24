@@ -4,6 +4,8 @@ import { frame } from './framing.mjs';
 import { forwardFour } from './effects.mjs';
 import { BRIDGE, DRIVE, HAB, RAIL, TANK, hullRadius } from './layout.mjs';
 
+// Spell the asset token dynamically so the baked plate is not inlined twice.
+const SKY_PLATE = ['SKY', 'PLATE'].join('_');
 const icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23050b16'/%3E%3Cpath d='M13 20c4-4.2 13-4.2 22 0c-9 4.2-18 4.2-22 0z' fill='none' stroke='%23e8f2ff' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cellipse cx='11' cy='20' rx='3' ry='9' fill='none' stroke='%23e8f2ff' stroke-width='2.2'/%3E%3Ccircle cx='5' cy='20' r='2.4' fill='%237fd3ff'/%3E%3C/svg%3E";
 
 const text = {
@@ -34,16 +36,17 @@ const text = {
     tipOn: '恢复巡航',
     stateOff: '巡航',
     stateOn: '前进四',
-    notifyOn: '前进四！聚变推进段全功率点火，深海加速液注满液舱。',
+    notifyOn: '前进四！聚变推进段全功率点火，舰体共振流光与扩散环出现，深海加速液注满液舱。',
     notifyOff: '推进段降回巡航功率，加速液排空。'
   },
   about: {
     paragraphs: [
       '拖动舰体旋转，滚轮或双指缩放。轻点舰体，舰桥、深海加速液舱与生态环会向上抽出，武器系统向下脱离，聚变推进段向后退开；点选任一部件可单独放大查看。',
-      '在「四维剖视」里拖动滑块，剖切面会从舰体一侧推向另一侧，剖开外壳露出舱内结构。开启左下角「前进四」，尾部推进环的喷口全功率点火并拖出尾焰，加速液舱注满发光的深海加速液。'
+      '在「四维剖视」里拖动滑块，朝向观察者的径向楔形外壳会连续掀开，露出完整的舱内结构与发光内衬。开启左下角「前进四」，尾部推进环的喷口全功率点火并拖出尾焰与扩散环，舰体出现共振流光，加速液舱注满发光的深海加速液。'
     ],
     credit: '依据刘慈欣《三体Ⅱ·黑暗森林》中的描写创作。自然选择号是危机纪元的恒星级战舰，章北海以“前进四”劫持它脱离舰队、驶离太阳系；高加速时舰员需进入浸没在深海加速液中的“深海状态”。原著几乎没有描写舰体外形，舰体外形、尺寸、舱室与武器布局均为同人推演。本页为非官方同人作品。'
-  }
+  },
+  sky: `<img id="sky" alt="" src="${SKY_PLATE}" draggable="false">`
 };
 
 // Number anchors sit on surfaces that stay visible at the 50 % cut (z <= 0).
@@ -64,7 +67,11 @@ export default {
   effects: forwardFour,
   anchors: {
     center: new Vector3(0.3, 0, 0),
-    part: id => partAnchors[id],
+    part: (id, groups) => {
+      const point = partAnchors[id].clone();
+      if (id === 0) point.y += groups[0].children[0].position.y;
+      return point;
+    },
     exterior: [
       { id: 5, label: '聚变推进段', labelOn: '全功率聚变推进段', side: 'left', point: new Vector3(DRIVE.ring.x1, DRIVE.ring.radius + DRIVE.ring.lip, 0) },
       { id: 0, label: '主舰体外壳', side: 'right', point: new Vector3(1.2, hullRadius(1.2), 0) }

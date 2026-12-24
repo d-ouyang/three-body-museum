@@ -3,6 +3,10 @@ import { catalog, createProbe } from './model.mjs';
 import { frame } from './framing.mjs';
 import { foldEffects } from './effects.mjs';
 
+// The literal key occurs only in the final page. Splitting it here prevents the
+// bundled module copy from retaining a second multi-hundred-kilobyte sky plate.
+const SKY_PLATE = ['SKY', 'PLATE'].join('_');
+
 const icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23050b16'/%3E%3Cpath d='M33 20 13 13.5 8 15.5v9l5 2z' fill='none' stroke='%23e8f2ff' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M15 14 10 5M15 26l-5 9' stroke='%237fd3ff' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='20' r='2.2' fill='%237fd3ff'/%3E%3C/svg%3E";
 
 const text = {
@@ -43,7 +47,7 @@ const text = {
     ],
     credit: '依据刘慈欣《黑暗森林》《死神永生》中的情节创作：蓝色空间号在末日战役中幸存并驶离太阳系，舰长褚岩；威慑纪元末期，它与万有引力号一同遭遇四维碎片，舰员在四维空间中能看到一切物体的内部。原著几乎没有描写它的外形、尺寸与舱室布局，本页舰体造型、尺寸与各舱段结构均为同人推演，外观为原创设计。本页为非官方同人作品。'
   },
-  sky: '<div id="sky" aria-hidden="true"><i class="nebula"></i></div>'
+  sky: `<img id="sky" alt="" src="${SKY_PLATE}" draggable="false">`
 };
 
 // Number anchors sit on surfaces that stay visible at the 50 % cut (z <= 0).

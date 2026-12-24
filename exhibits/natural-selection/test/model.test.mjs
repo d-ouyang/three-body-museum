@@ -87,12 +87,25 @@ test('剖视拾取：同一条穿过加速液舱的射线，未剖切命中外�
   probe.root.updateMatrixWorld(true);
   assert.equal(probe.pick(ray), 0);
   probe.pose({ slice: 0.5 });
-  assert.equal(cutFor(0.5), 0);
+  assert.ok(Math.abs(cutFor(0.5)) < 1e-12);
   probe.root.updateMatrixWorld(true);
   assert.equal(probe.pick(ray), 2);
   probe.pose({ slice: 0.5, effect: 1 });
   probe.root.updateMatrixWorld(true);
   assert.equal(probe.pick(ray), 2, '前进四开启后拾取结果不变');
+});
+
+test('拆解：01 两瓣外壳反向抬起并外翻，内部舱壁不随壳瓣移动', () => {
+  const probe = createProbe();
+  const [top, bottom, spine] = probe.parts[0].children;
+  probe.pose({ spread: 1 });
+  assert.ok(top.position.y > .6 && bottom.position.y < -.6);
+  assert.ok(top.rotation.x < -.4 && bottom.rotation.x > .4);
+  assert.equal(spine.position.length(), 0);
+  assert.equal(spine.rotation.x, 0);
+  probe.pose({ spread: 0 });
+  assert.equal(top.position.length(), 0);
+  assert.equal(bottom.position.length(), 0);
 });
 
 test('剖视拾取：剖切 50% 时舰桥与生态环同样能透过剖开的外壳被选中', () => {

@@ -8,14 +8,15 @@ import {
 
 const UP = new Vector3(0, 1, 0), Z = new Vector3(0, 0, 1);
 export const KIND = { SHELL: 0, SOLID: 1, COPPER: 2, PLASTER: 3, SEAM: 4, LAMP: 5, FIRE: 6, STONE: 7 };
-// [r, g, b, reflectance, emission, kind]; every kind above 0 is a closed solid
-// whose back faces only show through the section, painted as hatch.
+// [r, g, b, reflectance, emission, kind]; every kind above 0 is a closed solid.
+// The shader gives cut metal a machined relief and plaster a porous mineral
+// section; COPPER additionally carries four-octave patina and a ribbed lining.
 export const paint = {
-  copper: [.78, .46, .27, .75, 0, KIND.COPPER],
-  copperIn: [.62, .38, .24, .3, 0, KIND.COPPER],
-  bronze: [.72, .56, .32, .7, 0, KIND.SOLID],
-  seam: [.8, .6, .34, .8, 0, KIND.SEAM],
-  darkBronze: [.36, .27, .17, .45, 0, KIND.SOLID],
+  copper: [.74, .4, .21, .9, 0, KIND.COPPER],
+  copperIn: [.56, .31, .17, .52, 0, KIND.COPPER],
+  bronze: [.7, .51, .28, .88, 0, KIND.SOLID],
+  seam: [.78, .56, .31, .92, .04, KIND.SEAM],
+  darkBronze: [.34, .245, .145, .68, 0, KIND.SOLID],
   plaster: [.9, .88, .82, .12, 0, KIND.PLASTER],
   wood: [.46, .3, .18, .15, 0, KIND.SOLID],
   paleWood: [.66, .5, .32, .12, 0, KIND.SOLID],
@@ -29,7 +30,7 @@ export const paint = {
   bowl: [.74, .56, .3, .8, 0, KIND.SHELL],
   capShell: [.72, .56, .32, .7, 0, KIND.SHELL],
   ember: [1, .55, .2, .1, 0, KIND.FIRE],
-  iron: [.24, .22, .21, .4, 0, KIND.SOLID]
+  iron: [.22, .235, .25, .86, 0, KIND.SOLID]
 };
 
 export function workshop() {

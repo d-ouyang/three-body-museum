@@ -14,12 +14,12 @@ export function pivotFor(solo) {
   return solo >= 0 ? bounds()[solo].getCenter(new Vector3()) : new Vector3();
 }
 
-// Euler XYZ: yaw about y first, then tilt about x so the painted top face of
-// the plane leans toward the viewer.
-const SOLO = [[-0.2, 0.25], [-0.35, 0.3], [-0.45, 0.25], [-0.6, 0.32], [-0.3, 0.72]];
+// [yaw, tilt] art-directed per component: foil face, field lattice, tentacle
+// curve, boat cockpit / broadside and the painted plane respectively.
+export const SOLO_VIEWS = [[-0.12, 0.18], [-0.7, 0.48], [-0.5, 0.3], [-0.68, 0.48], [-0.3, 0.78]];
 export function orientationFor(mode, tall, solo = -1) {
   let yaw = -0.32, tilt = tall ? 0.62 : 0.5;
-  if (solo >= 0) [yaw, tilt] = SOLO[solo];
+  if (solo >= 0) [yaw, tilt] = SOLO_VIEWS[solo];
   else if (mode === 'cut') { yaw = -0.22; tilt = tall ? 0.5 : 0.44; }
   else if (mode === 'apart') { yaw = -0.28; tilt = tall ? 0.5 : 0.4; }
   return new Quaternion().setFromEuler(new Euler(tilt, yaw, 0, 'XYZ'));

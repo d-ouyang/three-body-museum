@@ -1,8 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFile, stat } from 'node:fs/promises';
 import { Mesh, Raycaster, Scene, Vector3 } from 'three';
 import exhibit from '../src/exhibit.mjs';
+import { paint } from '../src/components.mjs';
 import { createProbe } from '../src/model.mjs';
+import { optics } from '../src/optics.mjs';
+import { orientationFor, pivotFor, SOLO_VIEWS } from '../src/framing.mjs';
+import { skyPlate } from '../sky.mjs';
 
 test('文案：区分星环号与星环城，标注推演并声明非官方同人作品', () => {
   const { text } = exhibit;
@@ -97,4 +102,74 @@ test('曲率驱动特效：减少动态效果时画面不随时间变化', () =>
   const a = capture();
   update({ effect: 1, spread: 0 }, { solo: -1, time: 7.3, steady: true });
   assert.deepEqual(capture(), a);
+});
+
+test('参考级材质：环金属、陶瓷、发光体、散热翼与玻璃分通道', () => {
+  const roles = new Set(Object.values(paint).map(entry => entry[5]));
+  for (const role of [0, 2, 3, 4, 5, 6, 8]) assert.ok(roles.has(role), `缺少材质角色 ${role}`);
+  const shader = optics().material().fragmentShader;
+  for (const token of ['lightField', 'fresnel', 'ringAlloy', 'sequential', 'distortion', 'vec3 lining', 'sectionSurface']) {
+    assert.ok(shader.includes(token), `着色器缺少 ${token}`);
+  }
+  assert.ok(Object.values(paint).filter(entry => entry[4] > 0).length >= 5);
+});
+
+test('机位：六组 solo 具有不同 yaw/tilt 与各自 pivot', () => {
+  assert.equal(SOLO_VIEWS.length, 6);
+  assert.equal(new Set(SOLO_VIEWS.map(view => view.join(','))).size, 6);
+  const rotations = new Set(), pivots = new Set();
+  for (let i = 0; i < 6; i++) {
+    const q = orientationFor('whole', false, i);
+    rotations.add(q.toArray().map(v => v.toFixed(6)).join(','));
+    pivots.add(pivotFor(i).toArray().map(v => v.toFixed(5)).join(','));
+  }
+  assert.equal(rotations.size, 6);
+  assert.equal(pivots.size, 6);
+});
+
+test('曲率驱动时序：节点先点亮，扭曲其次，航迹形成后尾焰熄灭', () => {
+  const probe = createProbe();
+  const update = exhibit.effects(probe, new Scene());
+  const trail = probe.root.children.find(node => node.isMesh && node.userData.overlay);
+  const crown = probe.parts[0].children.find(node => node.isMesh && node.userData.overlay);
+  const plume = probe.parts[3].children.find(node => node.isMesh && node.userData.overlay);
+  update({ effect: .12, spread: 0 }, { solo: -1, time: 1, steady: true });
+  assert.ok(!crown.visible && !trail.visible && plume.visible);
+  update({ effect: .5, spread: 0 }, { solo: -1, time: 1, steady: true });
+  assert.ok(crown.visible && !trail.visible && plume.visible);
+  update({ effect: 1, spread: 0 }, { solo: -1, time: 1, steady: true });
+  assert.ok(crown.visible && trail.visible && !plume.visible);
+  assert.equal(trail.material.uniforms.strength.value, 1);
+});
+
+test('拆解：五条引导虚线随位移出现，不拾取且合拢即隐藏', () => {
+  const probe = createProbe();
+  const update = exhibit.effects(probe, new Scene());
+  const guides = probe.root.children.filter(node => node.isLine);
+  assert.equal(guides.length, 5);
+  probe.pose({ spread: 1 });
+  update({ effect: 0, spread: 1 }, { solo: -1, mode: 'apart' });
+  for (const line of guides) {
+    assert.ok(line.visible);
+    assert.notEqual(line.raycast, Mesh.prototype.raycast);
+    const p = line.geometry.getAttribute('position');
+    assert.ok(Math.hypot(p.getX(1) - p.getX(0), p.getY(1) - p.getY(0), p.getZ(1) - p.getZ(0)) > .1);
+  }
+  probe.pose({ spread: 0 });
+  update({ effect: 0, spread: 0 }, { solo: -1, mode: 'whole' });
+  assert.ok(guides.every(line => !line.visible));
+});
+
+test('交付：离线天幕合法，单 HTML 小于 2 MB 且无外部资源', async () => {
+  const image = skyPlate(96, 60);
+  assert.equal(image[0], 0xff);
+  assert.equal(image[1], 0xd8);
+  assert.equal(image[image.length - 2], 0xff);
+  assert.equal(image[image.length - 1], 0xd9);
+  const file = new URL('../index.html', import.meta.url);
+  const html = await readFile(file, 'utf8');
+  assert.ok((await stat(file)).size < 2 * 1024 * 1024);
+  assert.equal((html.match(/data:image\/jpeg;base64,/g) ?? []).length, 1);
+  assert.doesNotMatch(html, /src=["']SKY_PLATE["']/);
+  assert.doesNotMatch(html, /(?:src|href)=["']https?:\/\//i);
 });

@@ -1,13 +1,14 @@
 import { Euler, Quaternion, Vector3 } from 'three';
 import { fitBoxes } from '@three-body/shell/framing.mjs';
-import { bounds, catalog } from './model.mjs';
+import { bounds, canopyMatrix, catalog } from './model.mjs';
 
 // Boxes that must stay on screen for a view, in model space before pivoting.
 export function extents(mode, solo = -1) {
   const all = bounds();
   if (solo >= 0) return [all[solo].clone()];
   if (mode !== 'apart') return all.map(box => box.clone());
-  return all.map((box, i) => box.clone().translate(new Vector3(...catalog[i].travel)));
+  return all.map((box, i) => i === 0 ? box.clone().applyMatrix4(canopyMatrix(1)) :
+    box.clone().translate(new Vector3(...catalog[i].travel)));
 }
 
 export function pivotFor(solo) {

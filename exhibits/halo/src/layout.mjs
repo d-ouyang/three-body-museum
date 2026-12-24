@@ -4,7 +4,10 @@
 
 // Engine ring: a broad flat band in the y–z plane, centred on the origin.
 // Cross-section is a superellipse around radius `mid`.
-export const RING = { mid: 0.97, inner: 0.9, outer: 1.04, width: 0.34, round: 0.5, emitters: 24 };
+export const RING = {
+  mid: 0.97, inner: 0.9, outer: 1.04, width: 0.34, round: 0.5,
+  emitters: 24, panels: 48, segments: 256
+};
 export const HUB = { inner: 0.19, outer: 0.26, width: 0.16 };
 export const SPOKES = [90, 210, 330].map(d => d * Math.PI / 180);
 

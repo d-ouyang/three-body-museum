@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { Mesh, Raycaster, Scene, Vector3 } from 'three';
+import { Mesh, Points, Raycaster, Scene, Vector3 } from 'three';
 import exhibit from '../src/exhibit.mjs';
 import { createProbe } from '../src/model.mjs';
 import { COLD, WARM, temperatureFor } from '../src/effects.mjs';
@@ -114,13 +114,34 @@ test('进入冬眠特效：雾气只在冬眠时出现，单件查看其他部�
   assert.ok(!fan.visible);
 });
 
+test('进入冬眠特效：冷光、冷凝、霜纹分阶段推进，霜晶粒子同步生长', () => {
+  const probe = createProbe();
+  const update = exhibit.effects(probe, new Scene());
+  const frost = probe.parts[0].children.find(c => c.isPoints);
+  assert.ok(frost && frost.geometry.attributes.position.count >= 200);
+  assert.notEqual(frost.raycast, Points.prototype.raycast);
+  update({ effect: 1 }, { time: 0 });
+  for (let t = .05; t <= 1; t += .05) update({ effect: 1 }, { time: t });
+  assert.ok(probe.finishes.stages.value.x > 0);
+  assert.equal(probe.finishes.stages.value.y, 0);
+  assert.equal(probe.finishes.stages.value.z, 0);
+  for (let t = 1.05; t <= 3.; t += .05) update({ effect: 1 }, { time: t });
+  assert.ok(probe.finishes.stages.value.y > 0 && probe.finishes.stages.value.z === 0);
+  update({ effect: 1 }, { time: 4, steady: true });
+  assert.deepEqual(probe.finishes.stages.value.toArray(), [1, 1, 1]);
+  assert.ok(frost.visible && frost.material.uniforms.amount.value === 1);
+  for (let t = 4.1; t <= 8; t += .05) update({ effect: 0 }, { time: t });
+  assert.deepEqual(probe.finishes.stages.value.toArray(), [0, 0, 0]);
+  assert.ok(!frost.visible);
+});
+
 test('进入冬眠特效：减少动态效果时画面不随时间变化', () => {
   const probe = createProbe();
   const update = exhibit.effects(probe, new Scene());
   const capture = () => {
     const values = [];
     probe.root.traverse(node => {
-      if (!node.isMesh || node.userData.index !== undefined) return;
+      if (!node.isMesh && !node.isPoints || node.userData.index !== undefined) return;
       values.push(node.rotation.y, node.visible);
       for (const [key, u] of Object.entries(node.material.uniforms)) if (typeof u.value === 'number') values.push(key, u.value);
     });

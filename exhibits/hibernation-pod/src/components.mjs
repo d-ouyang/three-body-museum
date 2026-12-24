@@ -8,7 +8,7 @@ const curve = points => new CatmullRomCurve3(points.map(p => v(...p)), false, 'c
 
 // Canopy rings from the rim to the crown: superellipse plan shrinking along a
 // rounded profile. Shared by the glass, the ribs and the fog inside.
-export function domeRings(inset = 0, steps = 16) {
+export function domeRings(inset = 0, steps = 32) {
   const { a, b, height } = CANOPY;
   return Array.from({ length: steps + 1 }, (_, k) => {
     const phi = k / steps * Math.PI / 2;
@@ -26,7 +26,7 @@ export function canopy() {
 
   for (const g of block([[0.955, 0.315, 0], [1.0, 0.36, 0], [1.0, 0.36, 0.035], [0.955, 0.315, 0.035], [0.955, 0.315, 0]], { n })) kit.add(g, paint.steel);
   for (const x of ribs) {
-    const rings = domeRings(-0.006, 40).filter(([ra]) => ra > Math.abs(x) + 1e-3);
+    const rings = domeRings(-0.006, 64).filter(([ra]) => ra > Math.abs(x) + 1e-3);
     const front = rings.map(([ra, rb, y]) => [x, y, across(x, ra, rb, n)]);
     const back = [...front].reverse().map(([px, py, pz]) => [px, py, -pz]);
     kit.tube(curve([...front, ...back]), 0.011, paint.steel, 96);
@@ -35,14 +35,14 @@ export function canopy() {
   for (const x of [-0.11, 0.11]) kit.box(x, 0.03, b + 0.02, 0.022, 0.04, 0.04, paint.gun);
   for (const x of [-0.6, 0.6]) {
     kit.box(x, 0.03, -b - 0.025, 0.12, 0.05, 0.05, paint.gun);
-    kit.add(new CylinderGeometry(0.018, 0.018, 0.16, 16).rotateZ(Math.PI / 2).translate(x, 0.04, -b - 0.045), paint.steel);
+    kit.add(new CylinderGeometry(0.018, 0.018, 0.16, 64).rotateZ(Math.PI / 2).translate(x, 0.04, -b - 0.045), paint.steel);
   }
   return { body: kit.mesh(), glass: glass.mesh() };
 }
 
 // 02 舱体与卧床：圆角浴盆形舱体（实心壁）、环舱状态灯带、床垫、枕头与冬眠者
 export function tub() {
-  const { add, ball, strut, mesh } = workshop();
+  const { add, ball, strut, box, post, mesh } = workshop();
   const { n } = TUB;
   add(loft([[0, 0, TUB.bottom], [0.9, 0.28, TUB.bottom]], { n }), paint.white);
   add(loft([[0.9, 0.28, TUB.bottom], [0.95, 0.32, -0.27], [0.985, 0.35, -0.16], [1, 0.36, -0.02]], { n }), paint.white);
@@ -53,6 +53,18 @@ export function tub() {
 
   for (const g of block([[0, 0, TUB.floor], [0.84, 0.215, TUB.floor], [0.84, 0.215, -0.168], [0.815, 0.19, -0.15], [0, 0, -0.15]], { n: 6 })) add(g, paint.mattress);
   ball(v(0.68, -0.138, 0), 1, paint.pillow, [0.1, 0.026, 0.15]);
+  // Contoured headrest cheeks, woven restraint straps and raised metal buckles.
+  for (const z of [-0.112, 0.112]) ball(v(0.68, -0.116, z), 1, paint.pillow, [0.092, 0.036, 0.034], 64);
+  box(0.25, -0.034, 0, 0.043, 0.014, 0.315, paint.webbing);
+  box(-0.38, -0.061, 0, 0.046, 0.012, 0.19, paint.webbing);
+  for (const [x, y, z] of [[0.25, -0.024, 0.108], [-0.38, -0.052, 0.058]]) {
+    box(x, y, z, 0.052, 0.012, 0.039, paint.steel);
+    box(x, y + 0.007, z, 0.029, 0.005, 0.02, paint.dark);
+  }
+  // Flush titanium fasteners along the rim catch narrow highlights in solo view.
+  for (const x of [-0.78, -0.42, 0, 0.42, 0.78]) for (const side of [-1, 1]) {
+    post(x, side * across(x, 0.972, 0.332, n), -0.008, 0.002, 0.007, 0.007, paint.steel, 64);
+  }
 
   // Sleeper, head toward the circulation tower.
   const s = paint.skin;
@@ -91,11 +103,19 @@ export function pump() {
       const t = k / 3 * Math.PI * 2 + 0.5;
       strut(v(x + Math.cos(t) * 0.07, -0.32, z + Math.sin(t) * 0.07), v(x + Math.cos(t) * 0.07, PUMP.high - 0.04, z + Math.sin(t) * 0.07), 0.006, paint.steel, 6);
     }
-    for (const y of [-0.12, 0.06]) hoop(v(x, y, z), Y, PUMP.radius + 0.004, 0.006, paint.gun, 32, 6);
-    glass.add(new CylinderGeometry(PUMP.radius, PUMP.radius, PUMP.high - 0.04 + 0.32, 32, 1, true).translate(x, (PUMP.high - 0.04 - 0.32) / 2, z), paint.white);
+    for (const y of [-0.12, 0.06]) hoop(v(x, y, z), Y, PUMP.radius + 0.004, 0.006, paint.gun, 128, 16);
+    // Compression fittings, graduated collars and a real four-spoke valve wheel.
+    post(x, z, 0.13, 0.17, 0.026, 0.026, paint.steel, 64);
+    hoop(v(x, 0.178, z), Y, 0.034, 0.005, paint.coil, 128, 16);
+    for (let k = 0; k < 4; k++) {
+      const t = k * Math.PI / 4;
+      strut(v(x - Math.cos(t) * 0.03, 0.178, z - Math.sin(t) * 0.03), v(x + Math.cos(t) * 0.03, 0.178, z + Math.sin(t) * 0.03), 0.0035, paint.steel, 64);
+    }
+    for (const y of [-0.26, -0.2, -0.02]) hoop(v(x, y, z), Y, PUMP.radius + 0.001, 0.0018, paint.steel, 128, 16);
+    glass.add(new CylinderGeometry(PUMP.radius, PUMP.radius, PUMP.high - 0.04 + 0.32, 64, 1, true).translate(x, (PUMP.high - 0.04 - 0.32) / 2, z), paint.white);
   }
   // Pump drum on the front of the base block.
-  kit.add(new CylinderGeometry(0.058, 0.058, 0.26, 28).rotateZ(Math.PI / 2).translate(cx, -0.49, 0.02), paint.steel);
+  kit.add(new CylinderGeometry(0.058, 0.058, 0.26, 64).rotateZ(Math.PI / 2).translate(cx, -0.49, 0.02), paint.steel);
   for (const x of [cx - 0.13, cx + 0.13]) hoop(v(x, -0.49, 0.02), X, 0.058, 0.01, paint.gun, 28, 6);
   post(cx, 0.02, -0.44, -0.37, 0.02, 0.02, paint.gun, 12);
 
@@ -128,9 +148,21 @@ export function cooler() {
   for (let y = -0.52; y < -0.08; y += 0.042) box(cx, y, b + 0.004, 0.3, 0.014, 0.012, paint.gun);
   box(cx, -0.03, b + 0.003, 0.26, 0.022, 0.008, paint.lamp);
   for (const z of [-0.18, 0, 0.18]) box(cx - a - 0.003, -0.3, z, 0.008, 0.46, 0.06, paint.steel);
+  for (const x of [cx - 0.145, cx + 0.145]) for (const y of [-0.535, -0.065]) {
+    add(new CylinderGeometry(0.008, 0.008, 0.008, 64).rotateX(Math.PI / 2).translate(x, y, b + 0.012), paint.steel);
+  }
 
-  post(cx - 0.04, -0.1, BASE.top, -0.36, 0.085, 0.085, paint.gun, 28);
-  post(cx - 0.04, -0.1, -0.36, -0.33, 0.06, 0.05, paint.steel, 20);
+  // Horizontal hermetic compressor: rolled shell, end caps, cooling fins,
+  // mounting feet and a copper manifold remain readable in the z=0 section.
+  add(new CylinderGeometry(0.075, 0.075, 0.25, 64).rotateZ(Math.PI / 2).translate(cx - 0.025, -0.44, -0.075), paint.gun);
+  for (const x of [cx - 0.15, cx + 0.1]) {
+    hoop(v(x, -0.44, -0.075), X, 0.075, 0.008, paint.steel, 128, 16);
+    box(x, -0.535, -0.075, 0.045, 0.035, 0.15, paint.steel);
+  }
+  for (let k = 0; k < 6; k++) {
+    add(new CylinderGeometry(0.081, 0.081, 0.007, 64).rotateZ(Math.PI / 2).translate(cx - 0.115 + k * 0.036, -0.44, -0.075), paint.steel);
+  }
+  tube(curve([[cx - 0.12, -0.37, -0.075], [cx - 0.14, -0.32, -0.08], [cx - 0.14, -0.29, -0.14]]), 0.014, paint.coil, 64);
   for (const z of [-0.16, 0.14]) {
     const points = [];
     for (let k = 0; k <= 6; k++) {
@@ -141,7 +173,7 @@ export function cooler() {
   }
   const wall = -0.985;
   for (const z of [-0.12, 0.12]) {
-    add(new CylinderGeometry(0.024, 0.024, cx + a - wall + 0.05, 20).rotateZ(Math.PI / 2).translate((cx + a + wall) / 2 - 0.02, -0.14, z), paint.coil);
+    add(new CylinderGeometry(0.024, 0.024, cx + a - wall + 0.05, 64).rotateZ(Math.PI / 2).translate((cx + a + wall) / 2 - 0.02, -0.14, z), paint.coil);
     for (const x of [cx + a + 0.01, wall - 0.012]) hoop(v(x, -0.14, z), X, 0.026, 0.008, paint.steel, 20, 6);
   }
   return { body: mesh() };
@@ -174,8 +206,17 @@ export function consolePanel() {
   const piece = (geometry, mat) => add(geometry.applyMatrix4(mount), mat);
   piece(new BoxGeometry(w, h, 0.03), paint.gun);
   piece(new BoxGeometry(0.1, 0.07, 0.04).translate(0, 0, -0.035), paint.gun);
-  piece(new BoxGeometry(w - 0.03, h - 0.06, 0.004).translate(0, 0.012, 0.016), paint.screen);
-  for (let k = 0; k < 5; k++) piece(new BoxGeometry(0.03, 0.012, 0.008).translate(-0.12 + k * 0.06, -h / 2 + 0.016, 0.016), k === 4 ? paint.lamp : paint.steel);
+  // Separate elastomer gasket, machined bezel, glass display and tactile keys.
+  piece(new BoxGeometry(w - 0.018, h - 0.04, 0.007).translate(0, 0.01, 0.015), paint.rubber);
+  piece(new BoxGeometry(w - 0.03, h - 0.06, 0.004).translate(0, 0.012, 0.02), paint.screen);
+  for (const y of [-h / 2 + 0.009, h / 2 - 0.009]) piece(new BoxGeometry(w - 0.012, 0.014, 0.013).translate(0, y, 0.021), paint.steel);
+  for (const x of [-w / 2 + 0.009, w / 2 - 0.009]) piece(new BoxGeometry(0.014, h - 0.025, 0.013).translate(x, 0, 0.021), paint.steel);
+  for (let k = 0; k < 5; k++) {
+    piece(new CylinderGeometry(0.012, 0.014, 0.009, 64).rotateX(Math.PI / 2).translate(-0.12 + k * 0.06, -h / 2 + 0.022, 0.033), k === 4 ? paint.lamp : paint.gun);
+  }
+  for (const x of [-w / 2 + 0.024, w / 2 - 0.024]) for (const y of [-h / 2 + 0.025, h / 2 - 0.025]) {
+    piece(new CylinderGeometry(0.0045, 0.0045, 0.006, 64).rotateX(Math.PI / 2).translate(x, y, 0.03), paint.dark);
+  }
   return { body: mesh() };
 }
 

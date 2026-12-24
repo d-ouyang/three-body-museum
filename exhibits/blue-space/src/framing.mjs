@@ -19,14 +19,15 @@ export function pivotFor(solo) {
   return solo >= 0 ? bounds()[solo].getCenter(new Vector3()) : new Vector3();
 }
 
-// [tilt, yaw] per view; portrait screens turn the bow toward the viewer so the
-// arrowhead fills the tall frame.
-const SOLO = [[0.55, -0.5], [0.38, -0.6], [0.42, -0.45], [0.95, -0.35], [0.3, -2.3], [0.25, -0.7]];
+// [tilt, yaw] per view. Solo cameras are art-directed separately: ceramic
+// broadside, bridge windows, ecology interior, radiator cells, nozzle bells,
+// and the communication dish. pivotFor supplies each part's own centre.
+export const SOLO_VIEWS = [[0.55, -0.42], [0.42, -0.78], [0.62, -0.25], [1.08, -0.28], [0.34, -2.42], [0.32, -0.85]];
 export function orientationFor(mode, tall, solo = -1) {
   let [tilt, yaw] = tall ? [0.78, -1.05] : [0.5, -0.5];
   if (mode === 'cut' && solo < 0) [tilt, yaw] = tall ? [0.62, -0.85] : [0.46, -0.72];
   if (mode === 'apart' && solo < 0) [tilt, yaw] = tall ? [0.62, -0.95] : [0.42, -0.48];
-  if (solo >= 0) [tilt, yaw] = SOLO[solo];
+  if (solo >= 0) [tilt, yaw] = SOLO_VIEWS[solo];
   return new Quaternion().setFromEuler(new Euler(tilt, yaw, 0, 'XYZ'));
 }
 

@@ -21,7 +21,7 @@ export function orientationFor(mode, tall, solo = -1) {
   if (mode === 'cut' && solo < 0) { tilt = 0.24; yaw = 0.3; }
   if (mode === 'apart' && solo < 0) { tilt = 0.22; yaw = 0.38; }
   if (solo >= 0) {
-    yaw = [0.5, 0.6, 0.45, 0.45, 0.4, 0.75][solo];
+    yaw = [0.5, 0.6, 0.45, 0.62, 0.4, 0.75][solo];
     tilt = [0.32, 0.4, 0.35, 0.35, -0.3, 0.3][solo];
     roll = tall && [0, 2, 3, 4].includes(solo) ? 1.15 : 0;
   }

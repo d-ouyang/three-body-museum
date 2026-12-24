@@ -1,16 +1,17 @@
 import {
-  AddEquation, CustomBlending, CylinderGeometry, DoubleSide, Mesh, OneFactor, ShaderMaterial, ZeroFactor
+  AddEquation, AdditiveBlending, BufferGeometry, Color, CustomBlending, CylinderGeometry,
+  DoubleSide, Line, LineDashedMaterial, Mesh, MeshBasicMaterial, OneFactor,
+  ShaderMaterial, TorusGeometry, Vector3, ZeroFactor
 } from 'three';
 import { nozzles, seaTank } from './components.mjs';
+import { DRIVE } from './layout.mjs';
 
-// Glow adds light without raising canvas alpha, so the CSS starfield behind the
-// transparent canvas is brightened instead of being covered.
+// Additive light brightens the baked sky without covering the canvas alpha.
 const glow = {
   transparent: true, depthWrite: false, blending: CustomBlending, blendEquation: AddEquation,
   blendSrc: OneFactor, blendDst: OneFactor, blendSrcAlpha: ZeroFactor, blendDstAlpha: OneFactor,
   side: DoubleSide, toneMapped: false
 };
-
 const vertex = /* glsl */`
   varying vec3 p, n;
   varying vec2 v;
@@ -20,27 +21,30 @@ const vertex = /* glsl */`
     n = normalMatrix * normal;
     gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.);
   }`;
-
+const wedge = /* glsl */`
+  float longitude = p.z / max(length(p.yz), .00001);
+  if (cut < 1. && longitude > cut) discard;
+`;
 const plumeShader = /* glsl */`
   varying vec3 p, n;
   varying vec2 v;
-  uniform float cutZ, clock, strength, heat;
+  uniform float cut, clock, strength, heat;
   void main() {
-    if (p.z > cutZ + 1e-4) discard;
+    ${wedge}
     float along = v.y;
     float face = pow(abs(normalize(n).z), 1.4);
     float streak = .55 + .45 * sin((along * 7. + clock * 2.2) * 6.2832);
     float fade = smoothstep(0., .55, along) * (1. - smoothstep(.97, 1., along) * .4);
-    vec3 tint = mix(vec3(.25, .5, 1.), vec3(.85, .95, 1.), along * heat);
-    gl_FragColor = vec4(tint * strength * fade * face * (.16 + .14 * streak) * heat, 1.);
+    vec3 tint = mix(vec3(.2, .46, 1.), vec3(.85, .95, 1.), along * heat);
+    gl_FragColor = vec4(tint * strength * fade * face * (.15 + .14 * streak) * heat, 1.);
   }`;
-
 const liquidShader = /* glsl */`
   varying vec3 p, n;
   varying vec2 v;
-  uniform float cutZ, clock, strength, level;
+  uniform float cut, clock, strength, level;
   void main() {
-    if (p.z > cutZ + 1e-4 || p.y > level) discard;
+    ${wedge}
+    if (p.y > level) discard;
     float caustic = .5 + .5 * sin(p.x * 55. + sin(p.y * 31. + clock * 1.7) * 2. - clock * 1.3);
     float surface = 1. - smoothstep(0., .02, level - p.y);
     vec3 c = vec3(.08, .4, .85) * (.22 + .12 * caustic) + vec3(.5, .95, 1.) * surface * .35;
@@ -56,23 +60,21 @@ function inert(mesh, kind, part) {
   return mesh;
 }
 
-// 前进四: full-power plumes behind every nozzle and luminous acceleration fluid
-// filling the deep-sea tank. Both hang off their parts so they follow the pose
-// and share the section plane with the hull.
+// 前进四：尾焰、液舱与舰尾扩散环；拆解时另有中轴虚线。
 export function forwardFour(probe) {
-  const { cutZ, level } = probe.uniforms;
+  const { cut, level } = probe.uniforms;
   const drive = probe.parts[5], tank = probe.parts[2];
   const clock = { value: 0 }, strength = { value: 0 };
   const plumeLook = heat => new ShaderMaterial({
-    uniforms: { cutZ, clock, strength, heat: { value: heat } },
+    uniforms: { cut, clock, strength, heat: { value: heat } },
     vertexShader: vertex, fragmentShader: plumeShader, ...glow
   });
-  const ring = plumeLook(0.85), core = plumeLook(1.3);
+  const ring = plumeLook(.85), core = plumeLook(1.3);
   const plumes = nozzles().flatMap(({ x, y, z, r }, i, all) => {
     const main = i === all.length - 1;
-    const cones = main ? [[r * 0.95, 1.7, ring], [r * 0.5, 1.0, core]] : [[r * 0.92, 0.85, ring]];
+    const cones = main ? [[r * .95, 1.7, ring], [r * .5, 1., core]] : [[r * .92, .85, ring]];
     return cones.map(([radius, length, look]) => {
-      const geometry = new CylinderGeometry(radius, radius * 0.25, length, 28, 1, true)
+      const geometry = new CylinderGeometry(radius, radius * .25, length, 32, 1, true)
         .rotateZ(-Math.PI / 2).translate(x - length / 2, y, z);
       return inert(new Mesh(geometry, look), 'plume', drive);
     });
@@ -80,20 +82,46 @@ export function forwardFour(probe) {
 
   const { liquid } = seaTank();
   const fluid = inert(new Mesh(
-    new CylinderGeometry(liquid.radius, liquid.radius, liquid.x1 - liquid.x0, 48)
+    new CylinderGeometry(liquid.radius, liquid.radius, liquid.x1 - liquid.x0, 56)
       .rotateZ(Math.PI / 2).translate((liquid.x0 + liquid.x1) / 2, 0, 0),
     new ShaderMaterial({
-      uniforms: { cutZ, clock, strength, level },
+      uniforms: { cut, clock, strength, level },
       vertexShader: vertex, fragmentShader: liquidShader, ...glow
     })
   ), 'liquid', tank);
 
+  const axis = new Line(
+    new BufferGeometry().setFromPoints([new Vector3(-3.05, 0, 0), new Vector3(2.55, 0, 0)]),
+    new LineDashedMaterial({ color: 0x8fdcff, dashSize: .045, gapSize: .055, transparent: true, opacity: 0, depthWrite: false })
+  );
+  axis.computeLineDistances();
+  axis.raycast = () => {};
+  axis.userData.effect = 'axis';
+  axis.visible = false;
+  probe.root.add(axis);
+
+  const ringGeometry = new TorusGeometry(1, .008, 8, 96).rotateY(Math.PI / 2);
+  const cold = new Color(0x48bfff), hot = new Color(0xe8f8ff);
+  const waves = Array.from({ length: 6 }, () => inert(new Mesh(ringGeometry, new MeshBasicMaterial({
+    color: cold.clone(), transparent: true, opacity: 0, depthWrite: false, blending: AdditiveBlending
+  })), 'wave', drive));
+
   return (v, { solo, time, steady }) => {
-    const on = v.effect > 0.01;
+    const on = v.effect > .01, spread = v.spread ?? 0;
+    axis.visible = spread > .12 && solo < 0;
+    axis.material.opacity = spread * .48;
     for (const plume of plumes) plume.visible = on && (solo < 0 || solo === 5);
     fluid.visible = on && (solo < 0 || solo === 2);
-    if (!on) return;
     clock.value = steady ? 0 : time;
     strength.value = v.effect;
+    for (let i = 0; i < waves.length; i++) {
+      const wave = waves[i];
+      wave.visible = on && (solo < 0 || solo === 5);
+      const phase = ((steady ? 0 : time) * .48 + i / waves.length) % 1;
+      wave.position.x = DRIVE.main.x1 - .08 - phase * 1.28;
+      wave.scale.setScalar(.24 + phase * .88);
+      wave.material.color.copy(cold).lerp(hot, phase * .5);
+      wave.material.opacity = Math.sin(Math.PI * phase) * .42 * v.effect;
+    }
   };
 }

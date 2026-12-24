@@ -24,7 +24,8 @@ export const paint = {
   window: [.2, .3, .38, .5, 0, 3],
   tank: [.4, .45, .51, .6, 0, 4],
   drum: [.48, .52, .57, .5, 0, 5],
-  crop: [.26, .52, .26, .15, .22, 0],
+  crop: [.22, .38, .18, .15, .08, 7],
+  dome: [.32, .65, .82, .85, .08, 6],
   sun: [1, .9, .66, .1, 1, 0],
   coil: [.62, .42, .26, .6, 0, 0],
   glow: [.55, .8, 1, .2, 0, 2],
@@ -106,50 +107,75 @@ export function around(x, r, angle) {
 
 const BULKHEADS = [HAB.x0 - 0.07, (HAB.x1 + TANK.x0) / 2, (TANK.x1 + BRIDGE.x - BRIDGE.radius * BRIDGE.stretch) / 2];
 
-// 01 主舰体外壳：纺锤形陶瓷合金外壳、外部肋环、背脊、舷窗与航行灯、艏部传感桅杆，内部舱壁与环形肋骨
-export function hull() {
-  const { box, strut, lathe, ring, disc, ball, mesh } = workshop();
-  const steps = 96;
-  const profile = Array.from({ length: steps + 1 }, (_, k) => {
-    const x = HULL.stern + (HULL.bow - HULL.stern) * k / steps;
-    return [x, hullRadius(x)];
-  });
-  lathe(profile, paint.hull, 72);
+function analyticHalf(upper) {
+  const axial = 160, around = 80;
+  const positions = [], normals = [], indices = [];
+  for (let i = 0; i <= axial; i++) {
+    const x = HULL.stern + (HULL.bow - HULL.stern) * i / axial;
+    const r = hullRadius(x), eps = .0005;
+    const dr = (hullRadius(Math.min(HULL.bow, x + eps)) - hullRadius(Math.max(HULL.stern, x - eps))) / (2 * eps);
+    const scale = 1 / Math.hypot(1, dr);
+    for (let j = 0; j <= around; j++) {
+      const theta = (j / around + (upper ? 0 : 1)) * Math.PI;
+      const sn = j === 0 || j === around ? 0 : Math.sin(theta), cs = Math.cos(theta);
+      positions.push(x, r * sn, r * cs);
+      normals.push(-dr * scale, sn * scale, cs * scale);
+      if (i === axial || j === around) continue;
+      const a = i * (around + 1) + j, b = a + around + 1;
+      indices.push(a, b, b + 1, a, b + 1, a + 1);
+    }
+  }
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new Float32BufferAttribute(positions, 3));
+  geometry.setAttribute('normal', new Float32BufferAttribute(normals, 3));
+  geometry.setIndex(indices);
+  return geometry;
+}
 
+// 01 主舰体外壳：160×80 解析半壳与连续解析法线；分缝和舷窗由着色器生成。
+export function hullHalf(upper) {
+  const { add, box, strut, ring, ball, mesh } = workshop();
+  add(analyticHalf(upper), paint.hull);
   for (const x of [-0.85, -0.35, 0.15, 0.65, 1.15, 1.6]) {
     const r = hullRadius(x);
-    ring(new Vector3(x, 0, 0), AXIS, r + 0.004, 0.007, paint.graphite, 72, 6);
-    ring(new Vector3(x, 0, 0), AXIS, r - 0.014, 0.009, paint.lining, 72, 6);
+    const rim = new TorusGeometry(r + .004, .006, 6, 56, Math.PI).rotateY(Math.PI / 2);
+    if (!upper) rim.rotateX(Math.PI);
+    add(rim.translate(x, 0, 0), paint.graphite);
   }
-  for (const x of BULKHEADS) disc(x, hullRadius(x) * 0.62, hullRadius(x) - 0.006, paint.lining);
-  ring(new Vector3(HULL.stern + 0.012, 0, 0), AXIS, hullRadius(HULL.stern + 0.012), 0.012, paint.graphite, 72, 6);
-
-  for (let x = -0.95; x < 1.45; x += 0.1) {
-    const r = hullRadius(x + 0.05);
-    box(x + 0.05, r + 0.008, 0, 0.088, 0.022, 0.05, paint.graphite);
-    if (Math.round(x * 10) % 3 === 0) box(x + 0.05, r + 0.022, 0, 0.03, 0.008, 0.07, paint.steel);
-  }
-  for (const s of [-1, 1]) {
-    for (let x = HAB.x0 + 0.04; x < HAB.x1 - 0.02; x += 0.045) {
-      box(x, 0, s * (hullRadius(x) + 0.001), 0.026, 0.012, 0.004, paint.warm);
-      box(x + 0.02, -0.05, s * (hullRadius(x) - 0.003), 0.016, 0.01, 0.004, paint.warm);
+  if (upper) {
+    for (let x = -0.95; x < 1.45; x += 0.1) {
+      const r = hullRadius(x + 0.05);
+      box(x + 0.05, r + 0.008, 0, 0.088, 0.018, 0.045, paint.graphite);
+      if (Math.round(x * 10) % 3 === 0) box(x + 0.05, r + 0.019, 0, 0.03, 0.006, 0.06, paint.steel);
     }
-    for (let x = TANK.x0 + 0.06; x < TANK.x1; x += 0.11) {
-      box(x, 0.03, s * (hullRadius(x) + 0.001), 0.05, 0.008, 0.004, paint.dark);
-    }
-    ball(new Vector3(0.6, 0, s * (hullRadius(0.6) + 0.008)), 0.012, s > 0 ? paint.green : paint.red);
+    for (const s of [-1, 1]) ball(new Vector3(.6, 0, s * (hullRadius(.6) + .008)), .012, s > 0 ? paint.green : paint.red);
+    const tip = new Vector3(HULL.mast, 0, 0);
+    strut(new Vector3(HULL.bow - .08, 0, 0), tip, .008, paint.steel, 12);
+    ring(new Vector3(2.15, 0, 0), AXIS, .03, .004, paint.steel, 40, 6);
+    ring(new Vector3(2.22, 0, 0), AXIS, .02, .003, paint.steel, 40, 6);
+    ball(tip.clone().setX(HULL.mast - .008), .008, paint.lamp);
   }
-  for (let k = 0; k < 4; k++) {
-    const x = BRIDGE.x - 0.07 + k * 0.045;
-    box(x, hullRadius(x) + 0.001, 0, 0.03, 0.004, 0.07, paint.console);
-  }
-
-  const tip = new Vector3(HULL.mast, 0, 0);
-  strut(new Vector3(HULL.bow - 0.08, 0, 0), tip, 0.008, paint.steel, 8);
-  ring(new Vector3(2.15, 0, 0), AXIS, 0.03, 0.004, paint.steel, 32, 4);
-  ring(new Vector3(2.22, 0, 0), AXIS, 0.02, 0.003, paint.steel, 32, 4);
-  ball(tip.clone().setX(HULL.mast - 0.008), 0.008, paint.lamp);
   return mesh();
+}
+
+// Three pressure bulkheads and their inner ribs stay intact during the cutaway.
+export function hullSpine() {
+  const { ring, disc, mesh } = workshop();
+  for (const x of BULKHEADS) {
+    disc(x, hullRadius(x) * .62, hullRadius(x) - .006, paint.lining);
+    ring(new Vector3(x, 0, 0), AXIS, hullRadius(x) - .014, .009, paint.steel, 72, 8);
+  }
+  ring(new Vector3(HULL.stern + .012, 0, 0), AXIS, hullRadius(HULL.stern + .012), .012, paint.graphite, 72, 8);
+  return mesh();
+}
+
+// Combined geometry is used for measurements and conservative camera bounds.
+export function hull() {
+  const kit = workshop();
+  kit.add(hullHalf(true), paint.hull);
+  kit.add(hullHalf(false), paint.hull);
+  kit.add(hullSpine(), paint.lining);
+  return kit.mesh();
 }
 
 // 02 舰桥与作战指挥舱：椭球指挥舱、甲板、环形控制台与座椅、中央全息台、前视屏与后部通道
@@ -184,9 +210,12 @@ export function bridge() {
 
 // 03 深海加速液舱：圆柱液舱、外部肋环与观察窗、中央管柱、3 排 × 6 个舰员浸没舱
 export function seaTank() {
-  const { tube, ring, disc, box, strut, capsule, mesh } = workshop();
+  const { add, tube, ring, disc, box, strut, capsule, mesh } = workshop();
   const { x0, x1, radius: r, rows, around: count, pod } = TANK;
-  tube(x0, x1, r, r, paint.tank, 64, true);
+  // A framed observation opening keeps all 18 immersion pods visible without
+  // cutting the internal module itself.
+  add(new CylinderGeometry(r, r, x1 - x0, 72, 1, true, .52, Math.PI * 2 - 1.04)
+    .rotateZ(-Math.PI / 2).translate((x0 + x1) / 2, 0, 0), paint.tank);
   disc(x0, 0.03, r, paint.tank, 64, true);
   disc(x1, 0.03, r, paint.tank);
   for (let k = 0; k <= 4; k++) ring(new Vector3(x0 + (x1 - x0) * k / 4, 0, 0), AXIS, r + 0.004, 0.008, paint.graphite, 64, 6);
@@ -214,26 +243,36 @@ export function seaTank() {
 
 // 04 生态与居住环：鼓形环壁（内壁农田）、居住楼群、两端轮辐、轴心人造日光带
 export function habitat() {
-  const { tube, ring, strut, block, mesh } = workshop();
+  const { add, tube, lathe, ring, strut, block, mesh } = workshop();
   const { x0, x1, radius: r } = HAB;
-  tube(x0, x1, r, r, paint.drum, 72, true);
-  for (const x of [x0, x1]) ring(new Vector3(x, 0, 0), AXIS, r, 0.012, paint.graphite, 72, 6);
-  ring(new Vector3((x0 + x1) / 2, 0, 0), AXIS, r + 0.004, 0.007, paint.graphite, 72, 6);
-  for (const x of [x0 + 0.02, x1 - 0.02]) {
-    for (let k = 0; k < 6; k++) strut(around(x, 0.03, k * Math.PI / 3), around(x, r - 0.005, k * Math.PI / 3), 0.007, paint.steel, 6);
-    ring(new Vector3(x, 0, 0), AXIS, 0.034, 0.008, paint.graphite, 24, 4);
+  // Three stepped agricultural decks. Their open observation sectors reveal
+  // successive terraces instead of a single pixel-green drum face.
+  for (let k = 0; k < 3; k++) {
+    const radius = r - k * .023, gap = .78 + k * .18;
+    add(new CylinderGeometry(radius, radius, x1 - x0 - .055, 80, 1, true,
+      gap, Math.PI * 2 - gap * 2).rotateZ(-Math.PI / 2).translate((x0 + x1) / 2, 0, 0), paint.crop);
+    for (const x of [x0 + .04, x1 - .04]) ring(new Vector3(x, 0, 0), AXIS, radius, .004, k === 0 ? paint.steel : paint.warm, 72, 6);
   }
-  tube(x0 - 0.03, x0 + 0.05, 0.026, 0.026, paint.steel, 20);
-  tube(x1 - 0.05, x1 + 0.03, 0.026, 0.026, paint.steel, 20);
-  tube(x0 + 0.05, x1 - 0.05, 0.03, 0.03, paint.sun, 24);
-  for (let k = 0; k < 6; k++) {
-    const a = (k / 6 + 1 / 12) * Math.PI * 2;
+  // Thin transparent vaulted ends and a structural equatorial collar.
+  lathe([[x0 + .015, r * .96], [x0 + .045, r * .75], [x0 + .09, .025]], paint.dome, 72);
+  lathe([[x1 - .09, .025], [x1 - .045, r * .75], [x1 - .015, r * .96]], paint.dome, 72);
+  for (const x of [x0, x1]) ring(new Vector3(x, 0, 0), AXIS, r, .012, paint.graphite, 72, 8);
+  ring(new Vector3((x0 + x1) / 2, 0, 0), AXIS, r + .004, .007, paint.graphite, 72, 6);
+  for (const x of [x0 + .02, x1 - .02]) {
+    for (let k = 0; k < 6; k++) strut(around(x, .03, k * Math.PI / 3), around(x, r - .005, k * Math.PI / 3), .007, paint.steel, 8);
+    ring(new Vector3(x, 0, 0), AXIS, .034, .008, paint.graphite, 32, 6);
+  }
+  tube(x0 - .03, x0 + .05, .026, .026, paint.steel, 24);
+  tube(x1 - .05, x1 + .03, .026, .026, paint.steel, 24);
+  tube(x0 + .05, x1 - .05, .03, .03, paint.sun, 32);
+  for (let k = 0; k < 8; k++) {
+    const a = (k / 8 + 1 / 16) * Math.PI * 2;
     for (let j = 0; j < 5; j++) {
-      const x = x0 + 0.08 + j * 0.135;
-      const tall = 0.03 + 0.025 * ((j * 7 + k * 3) % 4) / 3;
-      block(x, r - 0.002, a, 0.05, tall, 0.045, paint.pale);
-      block(x + 0.035, r - 0.002, a + 0.12, 0.03, tall * 0.6, 0.03, paint.pale);
-      block(x, r - tall - 0.002, a, 0.04, 0.004, 0.035, paint.warm);
+      const x = x0 + .08 + j * .135;
+      const tall = .025 + .022 * ((j * 7 + k * 3) % 4) / 3;
+      block(x, r - .004, a, .045, tall, .038, paint.pale);
+      block(x + .032, r - .004, a + .1, .025, tall * .62, .026, paint.pale);
+      block(x, r - tall - .004, a, .034, .003, .029, paint.warm);
     }
   }
   return mesh();

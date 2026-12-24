@@ -3,6 +3,7 @@ import {
   FrontSide, Matrix4, Mesh, OneFactor, Quaternion, ShaderMaterial, SphereGeometry, Vector3, ZeroFactor
 } from 'three';
 import { INNER, LAMP, LAMP_DIR, PIT, STARS } from './layout.mjs';
+import { coldLightStages } from './model.mjs';
 
 const UP = new Vector3(0, 1, 0);
 // Additive light that leaves canvas alpha alone, so the CSS sky behind the
@@ -44,7 +45,7 @@ const hazeFragment = head + /* glsl */`
     if (lp.z > cutZ + 1e-4) discard;
     float facing = abs(normalize(vn).z);
     float toward = pow(max(dot(normalize(lp), sun), 0.), 3.);
-    float a = strength * (.035 + .22 * toward) * (.35 + .65 * (1. - facing));
+    float a = strength * (.025 + .16 * toward) * (.35 + .65 * (1. - facing));
     gl_FragColor = vec4(tint * a, 1.);
   }`;
 
@@ -54,7 +55,7 @@ const beamFragment = head + /* glsl */`
     if (lp.z > cutZ + 1e-4) discard;
     float t = clamp(length(op) / ${INNER.inner.toFixed(3)}, 0., 1.);
     float facing = abs(normalize(vn).z);
-    gl_FragColor = vec4(tint * strength * pow(t, 2.2) * (.35 + .65 * facing) * .5, 1.);
+    gl_FragColor = vec4(tint * strength * pow(t, 2.2) * (.35 + .65 * facing) * .36, 1.);
   }`;
 
 // The "sun": a soft cone from the bright spot on the plaster toward the centre.
@@ -63,7 +64,7 @@ const sunFragment = head + /* glsl */`
     if (lp.z > cutZ + 1e-4) discard;
     float t = clamp((op.y - .1) / .65, 0., 1.);
     float facing = abs(normalize(vn).z);
-    gl_FragColor = vec4(tint * strength * pow(t, 1.6) * pow(facing, 1.5) * .42, 1.);
+    gl_FragColor = vec4(tint * strength * pow(t, 1.6) * pow(facing, 1.5) * .32, 1.);
   }`;
 
 const lampFragment = head + /* glsl */`
@@ -113,9 +114,9 @@ function merge(list) {
 
 export const BEAMS = STARS.filter(star => star.size > 0.018);
 
-// 「点燃太阳」: the cold lamp lights up, the gap between the shells fills with
-// light, star holes send beams to the centre, the sun spot casts a cone, seams
-// glow and the pit fires flare. Effect meshes hang on the part they belong to
+// 「点燃太阳」: wall strips ignite first, then star holes transmit light and
+// finally the lining bounces cold light onto the mechanism. The gap haze, beams
+// and sun cone share those stages. Effect meshes hang on the part they belong to
 // (or on that part's turning mesh) so they follow disassembly, isolation and
 // motion; none is pickable and all share the section plane.
 export function sunEffects(probe) {
@@ -136,35 +137,46 @@ export function sunEffects(probe) {
   const COLD = [0.55, 1, 0.75];
 
   const aura = place(new Mesh(new SphereGeometry(1.06, 64, 32), shader(auraFragment, COLD, cutZ, sun, FrontSide)), outerPart, 0);
-  const haze = [0.82, 0.87, 0.92].map(r => place(new Mesh(new SphereGeometry(r, 64, 32), shader(hazeFragment, [0.75, 1, 0.82], cutZ, sun)), innerPart, 1));
+  aura.name = 'cold-aura';
+  const haze = [0.82, 0.87, 0.92].map((r, i) => {
+    const mesh = place(new Mesh(new SphereGeometry(r, 64, 32), shader(hazeFragment, [0.75, 1, 0.82], cutZ, sun)), innerPart, 1);
+    mesh.name = `cold-haze-${i}`;
+    return mesh;
+  });
 
   const beams = place(new Mesh(merge(BEAMS.map(({ dir, size }) => {
     const length = INNER.inner - 0.12;
     return new CylinderGeometry(size * INNER.inner * 0.8, 0.002, length, 8, 1, true)
       .translate(0, 0.12 + length / 2, 0)
       .applyQuaternion(new Quaternion().setFromUnitVectors(UP, dir));
-  })), shader(beamFragment, [0.85, 1, 0.9], cutZ, sun)), innerMesh, 1);
+  })), shader(beamFragment, [0.65, 1, 0.82], cutZ, sun)), innerMesh, 1);
+  beams.name = 'star-beams';
 
   const sunCone = place(new Mesh(new CylinderGeometry(0.13, 0.025, 0.65, 40, 1, true).translate(0, 0.1 + 0.325, 0),
-    shader(sunFragment, [1, 0.95, 0.8], cutZ, sun)), innerPart, 1);
+    shader(sunFragment, [0.7, 1, 0.86], cutZ, sun)), innerPart, 1);
+  sunCone.name = 'sun-cone';
 
   const glowAt = LAMP_DIR.clone().multiplyScalar(LAMP.seat - 0.05);
   const inward = LAMP_DIR.clone().negate();
   const lampGlow = place(new Mesh(new SphereGeometry(0.055, 32, 16).translate(glowAt.x, glowAt.y, glowAt.z),
     shader(lampFragment, COLD, cutZ, sun)), lampMesh, 2);
+  lampGlow.name = 'lamp-glow';
   const throwCone = place(new Mesh(new CylinderGeometry(0.045, 0.09, 0.12, 32, 1, true)
     .translate(0, -0.06, 0)
     .applyQuaternion(new Quaternion().setFromUnitVectors(UP, inward))
     .translate(glowAt.x, glowAt.y, glowAt.z), shader(lampFragment, COLD, cutZ, sun)), lampMesh, 2);
+  throwCone.name = 'lamp-throw';
 
   const flames = [-0.55, 0.55].map(x => place(new Mesh(new CylinderGeometry(0.005, 0.06, 0.26, 20, 1, true),
     shader(flameFragment, [1, 0.6, 0.2], cutZ, sun)), pitPart, 5));
+  flames.forEach((flame, i) => { flame.name = `pit-flame-${i}`; });
   flames.forEach((flame, k) => flame.matrix.makeTranslation(k ? 0.55 : -0.55, PIT.bottom + 0.34, -0.55));
 
   const turn = new Quaternion(), scratch = new Matrix4();
   function update(v, { solo = -1, time = 0, steady = false } = {}) {
     const clock = steady ? 0 : time;
     const lit = v.effect > 0.005;
+    const [wall, transmission, bounce] = coldLightStages(v.effect);
     const flicker = steady ? 1 : 0.85 + 0.15 * Math.sin(clock * 9.1) * Math.sin(clock * 4.3);
     sunCone.matrix.makeRotationFromQuaternion(turn.setFromUnitVectors(UP, sun.value));
     for (const { mesh, owner } of effects) {
@@ -175,12 +187,12 @@ export function sunEffects(probe) {
       mesh.matrixWorldNeedsUpdate = true;
       mesh.visible = (solo < 0 || solo === owner) && (owner === 5 || lit);
     }
-    aura.material.uniforms.strength.value = v.effect * (0.85 + 0.15 * flicker);
-    for (const h of haze) h.material.uniforms.strength.value = v.effect;
-    beams.material.uniforms.strength.value = v.effect;
-    sunCone.material.uniforms.strength.value = v.effect;
-    lampGlow.material.uniforms.strength.value = v.effect;
-    throwCone.material.uniforms.strength.value = v.effect * 0.45;
+    aura.material.uniforms.strength.value = wall * (0.72 + 0.28 * bounce) * (0.85 + 0.15 * flicker);
+    for (const h of haze) h.material.uniforms.strength.value = transmission * (0.35 + 0.65 * bounce);
+    beams.material.uniforms.strength.value = transmission;
+    sunCone.material.uniforms.strength.value = bounce;
+    lampGlow.material.uniforms.strength.value = wall;
+    throwCone.material.uniforms.strength.value = wall * 0.45;
     for (const flame of flames) flame.material.uniforms.strength.value = 0.45 + 0.55 * v.effect;
   }
   update({ effect: 0 });

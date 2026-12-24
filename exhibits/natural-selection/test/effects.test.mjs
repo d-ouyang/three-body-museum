@@ -23,7 +23,8 @@ test('前进四：开启后尾焰与发光液体出现，关闭后消失', () =>
   assert.equal(liquid.length, 1);
   probe.pose({ effect: 1 });
   update({ effect: 1 }, { solo: -1, time: 1, steady: true });
-  assert.ok(fx.every(m => m.visible));
+  assert.ok(fx.filter(m => m.userData.effect !== 'axis').every(m => m.visible));
+  assert.equal(fx.find(m => m.userData.effect === 'axis').visible, false);
   update({ effect: 0 }, { solo: -1, time: 1, steady: true });
   assert.ok(fx.every(m => !m.visible));
 });
@@ -51,8 +52,23 @@ test('前进四：尾焰不拦截拾取，穿过尾焰的射线未命中部件�
   assert.equal(probe.pick(ray), -1);
 });
 
-test('前进四：特效材质与部件共用同一个剖切 uniform', () => {
+test('前进四：特效材质与部件共用同一个径向剖切 uniform', () => {
   const { probe, fx } = setup();
-  for (const m of fx) assert.equal(m.material.uniforms.cutZ, probe.uniforms.cutZ);
+  for (const m of fx.filter(m => m.isMesh && m.material.uniforms)) {
+    assert.equal(m.material.uniforms.cut, probe.uniforms.cut);
+  }
   assert.equal(fx.find(m => m.userData.effect === 'liquid').material.uniforms.level, probe.uniforms.level);
+});
+
+test('结构拆解：中轴虚线随拆解出现，前进四带六级扩散环', () => {
+  const { probe, update, fx } = setup();
+  const axis = fx.find(m => m.userData.effect === 'axis');
+  probe.pose({ spread: 1 });
+  update({ spread: 1, effect: 0 }, { solo: -1, time: 0, steady: true });
+  assert.ok(axis.visible && axis.material.opacity > .4);
+  const waves = fx.filter(m => m.userData.effect === 'wave');
+  assert.equal(waves.length, 6);
+  update({ spread: 1, effect: 1 }, { solo: -1, time: 1, steady: true });
+  assert.ok(waves.every(m => m.visible && m.material.opacity >= 0));
+  assert.ok(waves.some(m => m.material.opacity > .1));
 });

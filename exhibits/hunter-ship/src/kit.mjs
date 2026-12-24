@@ -5,20 +5,21 @@ import {
 import { FACES, INNER_SCALE, tetraVertices } from './layout.mjs';
 
 const UP = new Vector3(0, 1, 0);
-export const SHELL = 0, SOLID = 1, LIGHT = 2, THRUSTER = 3, GLASS = 4, CURVE = 5;
+export const SHELL = 0, SOLID = 1, LIGHT = 2, THRUSTER = 3, GLASS = 4, CURVE = 5, SCREEN = 6;
 
 // [r, g, b, reflectance, emission, kind]
 export const paint = {
-  hull: [.28, .32, .36, .62, 0, SHELL],
-  hullB: [.34, .38, .42, .58, 0, SHELL],
-  hullC: [.24, .28, .33, .64, 0, SHELL],
-  hullD: [.31, .34, .3, .5, 0, SHELL],
-  armor: [.22, .25, .28, .55, 0, SOLID],
-  edge: [.7, .74, .78, .78, 0, SOLID],
-  plate: [.55, .58, .62, .5, 0, SOLID],
-  inner: [.22, .24, .27, .22, 0, SHELL],
+  hull: [.72, .75, .78, .72, 0, SHELL],
+  hullB: [.78, .8, .82, .68, 0, SHELL],
+  hullC: [.62, .68, .74, .76, 0, SHELL],
+  hullD: [.66, .7, .66, .62, 0, SHELL],
+  armor: [.25, .29, .33, .62, 0, SOLID],
+  edge: [.72, .77, .81, .86, 0, SOLID],
+  plate: [.5, .56, .61, .68, 0, SOLID],
+  inner: [.18, .23, .29, .34, 0, SHELL],
   deck: [.28, .3, .33, .25, 0, SOLID],
   seat: [.18, .2, .22, .3, 0, SOLID],
+  mattress: [.34, .42, .46, .24, 0, SOLID],
   gun: [.16, .18, .2, .45, 0, SOLID],
   dark: [.07, .08, .1, .28, 0, SOLID],
   pod: [.55, .72, .78, .42, .18, SOLID],
@@ -33,7 +34,7 @@ export const paint = {
   lock: [.72, .76, .8, .7, 0, SOLID],
   sensor: [.38, .42, .48, .5, 0, SOLID],
   dish: [.7, .74, .78, .65, 0, SOLID],
-  screen: [.42, .86, 1, .12, .85, SOLID],
+  screen: [.32, .78, 1, .38, .9, SCREEN],
   light: level => [.55, .72, .9, .8, level, LIGHT],
   thruster: [.45, .7, 1, .2, 0, THRUSTER],
   glass: [.22, .4, .55, .92, .18, GLASS]
@@ -78,6 +79,13 @@ export function workshop() {
   function box(x, y, z, sx, sy, sz, mat) {
     add(new BoxGeometry(sx, sy, sz).translate(x, y, z), mat);
   }
+  function orientedBox(center, size, normal, mat, twist = 0) {
+    const c = center instanceof Vector3 ? center : new Vector3(...center);
+    const nrm = (normal instanceof Vector3 ? normal : new Vector3(...normal)).clone().normalize();
+    const q = new Quaternion().setFromUnitVectors(new Vector3(0, 0, 1), nrm);
+    if (twist) q.multiply(new Quaternion().setFromAxisAngle(new Vector3(0, 0, 1), twist));
+    add(new BoxGeometry(...size).applyQuaternion(q).translate(c.x, c.y, c.z), mat);
+  }
   function barrel(x0, x1, r0, r1, mat, seg = 18, y = 0, z = 0, axis = 'y') {
     const geometry = new CylinderGeometry(r1, r0, Math.abs(x1 - x0), seg);
     if (axis === 'y') geometry.translate(0, (x0 + x1) / 2, 0);
@@ -120,21 +128,24 @@ export function workshop() {
     const mid = a.clone().add(b).add(c).multiplyScalar(1 / 3);
     return mid;
   }
-  // Closed tetrahedral shell: outer faces, inner faces, and edge walls.
-  function tetraShell(outerMat, innerMat, edgeMat) {
-    const faces = Array.isArray(outerMat[0]) ? outerMat : FACES.map(() => outerMat);
-    FACES.forEach(([ia, ib, ic], f) => {
-      const a = outer[ia], b = outer[ib], c = outer[ic];
-      tri(a, b, c, hintOut(a, b, c), faces[f]);
-      const ia_ = inner[ia], ib_ = inner[ib], ic_ = inner[ic];
-      tri(ia_, ic_, ib_, hintOut(ia_, ib_, ic_).negate(), innerMat);
-    });
-    const edges = [[0, 1], [0, 2], [0, 3], [1, 2], [2, 3], [3, 1]];
-    for (const [i, j] of edges) {
-      const o0 = outer[i], o1 = outer[j], i0 = inner[i], i1 = inner[j];
+  // One thick triangular plate. Its local coordinates stay in assembled ship
+  // space so the z section plane and raycast rejection remain identical after
+  // the plate is rotated around a hinge by model.pose().
+  function tetraPanel(face, outerMat, innerMat, edgeMat) {
+    const [ia, ib, ic] = FACES[face];
+    const a = outer[ia], b = outer[ib], c = outer[ic];
+    tri(a, b, c, hintOut(a, b, c), outerMat);
+    const ai = inner[ia], bi = inner[ib], ci = inner[ic];
+    tri(ai, ci, bi, hintOut(ai, bi, ci).negate(), innerMat);
+    for (const [o0, o1, i0, i1] of [[a, b, ai, bi], [b, c, bi, ci], [c, a, ci, ai]]) {
       const mid = o0.clone().add(o1).multiplyScalar(0.5);
       quad(o0, o1, i1, i0, mid, edgeMat);
     }
+  }
+  // Closed tetrahedral shell, retained for the assembled bounds mesh.
+  function tetraShell(outerMat, innerMat, edgeMat) {
+    const faces = Array.isArray(outerMat[0]) ? outerMat : FACES.map(() => outerMat);
+    FACES.forEach((_, f) => tetraPanel(f, faces[f], innerMat, edgeMat));
   }
 
   function mesh() {
@@ -146,5 +157,21 @@ export function workshop() {
     data.computeBoundingSphere();
     return data;
   }
-  return { add, tri, quad, box, barrel, strut, hoop, ball, disc, tetraShell, mesh, outer, inner };
+  return { add, tri, quad, box, orientedBox, barrel, strut, hoop, ball, disc, tetraPanel, tetraShell, mesh, outer, inner };
+}
+
+// Merge already-painted workshop meshes without losing their material roles.
+export function mergePainted(geometries) {
+  const data = new BufferGeometry(), arrays = { position: [], normal: [], alloy: [], finish: [] }, indices = [];
+  let offset = 0;
+  for (const geometry of geometries) {
+    for (const key of Object.keys(arrays)) arrays[key].push(...geometry.attributes[key].array);
+    for (let i = 0; i < geometry.index.count; i++) indices.push(offset + geometry.index.getX(i));
+    offset += geometry.attributes.position.count;
+    geometry.dispose();
+  }
+  for (const [key, values] of Object.entries(arrays)) data.setAttribute(key, new Float32BufferAttribute(values, 3));
+  data.setIndex(indices);
+  data.computeBoundingSphere();
+  return data;
 }

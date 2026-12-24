@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Vector3 } from 'three';
 import { assertFramed } from '@three-body/shell/testing.mjs';
-import { extents, frame } from '../src/framing.mjs';
-import { bounds, catalog } from '../src/model.mjs';
+import { extents, frame, orientationFor, pivotFor } from '../src/framing.mjs';
+import { bounds, canopyMatrix, catalog } from '../src/model.mjs';
 
 test('取景：六种视口 × 整体 / 剖视 / 拆解 / 六个单件，模型都完整落在可视区域内', () => {
   assertFramed(frame, extents, [
@@ -14,9 +14,20 @@ test('取景：六种视口 × 整体 / 剖视 / 拆解 / 六个单件，模型�
 
 test('取景：拆解视图包含每个部件加上拆解位移后的包围盒', () => {
   extents('apart').forEach((box, i) => {
-    const moved = bounds()[i].clone().translate(new Vector3(...catalog[i].travel));
+    const moved = i === 0 ? bounds()[i].clone().applyMatrix4(canopyMatrix(1)) :
+      bounds()[i].clone().translate(new Vector3(...catalog[i].travel));
     assert.ok(box.equals(moved), `${catalog[i].digit} 拆解包围盒错误`);
   });
+});
+
+test('取景：六组单件使用不同 yaw/tilt 与各自 pivot', () => {
+  const poses = new Set();
+  for (let i = 0; i < 6; i++) {
+    const q = orientationFor('whole', false, i);
+    poses.add(q.toArray().map(v => v.toFixed(5)).join(','));
+    assert.ok(pivotFor(i).distanceTo(bounds()[i].getCenter(new Vector3())) < 1e-9);
+  }
+  assert.equal(poses.size, 6);
 });
 
 test('取景：单件模式以部件包围盒中心为旋转中心，并比整体视图放得更大', () => {

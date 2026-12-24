@@ -4,6 +4,8 @@ import { frame } from './framing.mjs';
 import { foldEffects } from './effects.mjs';
 import { BOAT, FIELD, FOIL, HULL, TENTACLE } from './layout.mjs';
 
+// Split the placeholder so the bundled module does not retain a second sky.
+const SKY_PLATE = ['SKY','PLATE'].join('_');
 const icon = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23050612'/%3E%3Cellipse cx='20' cy='29' rx='15' ry='5' fill='none' stroke='%23e8eeff' stroke-width='2'/%3E%3Cpath d='M13 8l13 3-2 8-13-3z' fill='%23f2f5ff'/%3E%3Ccircle cx='20' cy='29' r='2.6' fill='%23c79bff'/%3E%3C/svg%3E";
 
 export const text = {
@@ -43,7 +45,8 @@ export const text = {
       '在「四维剖视」里拖动滑块，竖直剖面从前向后推进。剖到一半时，封装力场的晶格外壳只剩后半，露出中间那张发光的纸条——纸条没有厚度，谈不上剖面，所以始终完整显示；太空艇被剖开，能看到舱内的两个座位和操纵台；实心结构的切口显示为斜线剖面。开启左下角「降维打击」，力场黯淡下去，空间像细雪一样落向平面，太空艇一层层沉入平面，熔化处的彩色溅痕在平面上不断扩大。'
     ],
     credit: '依据刘慈欣《死神永生》创作。二向箔是歌者向长老申请、用力场触角掷向太阳系的清理工具；人类在太阳系外围看到的是一张长 8.5 厘米、宽 5.2 厘米、没有厚度、自己发光的“小纸条”。它其实是一小片被封装力场隔开的二维空间，力场蒸发后三维空间开始向二维跌落，逃逸速度是光速。监视太空艇的跌落、二维化后互不重叠的铺展、二维太阳系与凡·高《星空》的重合，均出自原著。力场的晶格外形、触角形态、太空艇外形与平面上的画面为同人推演。本页为非官方同人作品。'
-  }
+  },
+  sky: `<img id="sky" alt="" src="${SKY_PLATE}" draggable="false">`
 };
 
 // Anchors sit on surfaces that survive the 50 % cut (z <= 0); a deeper cut

@@ -20,7 +20,7 @@ export const catalog = [
     note: '原著没有描写力场触角和歌者本身的形态。这条带环节、末端分出三根细指托住封装体的半透明紫色触须为同人推演。'
   },
   {
-    title: '监视太空艇', tag: '原著 / 推演', digit: '04', travel: [0.2, 0.72, 0],
+    title: '监视太空艇', tag: '原著 / 推演', digit: '04', travel: [0.32, 0.72, 0],
     detail: '“启示”号退到远处后，在纸条旁留下一艘太空艇监视，艇上有两名值班人员。纸条的光熄灭一小时后，艇底突然熔开，像放在看不见的热玻璃上的冰激凌一样向四周摊开，化作发出彩光的薄层；逃出的监视员也被拉回那个平面。“启示”号全速逃离，却有过载、无位移——周围的空间正流向平面。',
     note: '原著没有描写这艘太空艇的外形。座舱罩、双发动机舱、侧置机械臂、舱内两个座位均为同人推演；艇底被平面“吃掉”、熔化处发出彩光的方式依照原著描写。'
   },
@@ -70,8 +70,8 @@ export function createProbe() {
   const splash = new Vector2(...PLANE.splash);
   const looks = [
     [finishes.foil()],
-    [finishes.kit(), finishes.shell()],
-    [finishes.kit()],
+    [finishes.kit(), finishes.shell(0), finishes.shell(1)],
+    [finishes.kit(), finishes.veil()],
     [finishes.kit(true)],
     [finishes.plane(splash)]
   ];
@@ -84,10 +84,21 @@ export function createProbe() {
     body.userData.index = i;
     part.add(body);
     if (i === 1) {
-      const shell = new Mesh(fieldShell(), looks[i][1]);
-      shell.userData.index = i;
-      shell.renderOrder = 3;
-      part.add(shell);
+      for (const layer of [0, 1]) {
+        const shell = new Mesh(fieldShell(layer), looks[i][layer + 1]);
+        shell.userData.index = i;
+        shell.renderOrder = 2 + layer;
+        part.add(shell);
+      }
+    }
+    if (i === 2) {
+      const center = geometry.boundingBox.getCenter(new Vector3());
+      const sheathGeometry = geometry.clone().translate(-center.x, -center.y, -center.z)
+        .scale(1.045, 1.045, 1.045).translate(center.x, center.y, center.z);
+      const sheath = new Mesh(sheathGeometry, looks[i][1]);
+      sheath.userData.index = i;
+      sheath.renderOrder = 2;
+      part.add(sheath);
     }
     if (i === 4) body.renderOrder = 1;
     part.userData.looks = looks[i];
@@ -99,7 +110,8 @@ export function createProbe() {
   });
   assembled ??= boxes;
   const [foilLook] = looks[0];
-  const [, shellLook] = looks[1];
+  const shellLooks = looks[1].slice(1);
+  const [, tentacleVeil] = looks[2];
   const [boatLook] = looks[3];
   const [planeLook] = looks[4];
   const hull = parts[3].children[0];
@@ -115,10 +127,14 @@ export function createProbe() {
     hull.position.y = -sink;
     boatLook.uniforms.sink.value = sink;
     parts[3].userData.sink = sink;
+    const progress = Math.min(1, Math.max(0, (sink - BOAT.rest) / (BOAT.deep - BOAT.rest)));
+    finishes.decay.value = progress;
+    boatLook.uniforms.effect.value = effect;
     planeLook.uniforms.spill.value = spillRadius(sink);
     planeLook.uniforms.flow.value = steady ? 0 : effect;
-    shellLook.uniforms.strength.value = 1 - 0.7 * effect;
-    foilLook.uniforms.glow.value = 1 - 0.35 * effect;
+    for (const look of shellLooks) look.uniforms.strength.value = 1 - 0.78 * progress;
+    tentacleVeil.uniforms.strength.value = 1 - 0.55 * progress;
+    foilLook.uniforms.glow.value = 1 - 0.48 * progress;
     for (let i = 0; i < parts.length; i++) {
       const part = parts[i];
       part.userData.cut = cut;

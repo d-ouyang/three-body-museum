@@ -81,6 +81,25 @@ test('光墓特效：开启时出现天幕、尾焰熄灭；关闭时相反；�
   assert.equal(effectMeshes().filter(m => m.visible).length, 0, '单件查看冬眠舱时不显示特效');
 });
 
+test('光墓动效：反射衰减、边缘辉光、全景切换、尾焰熄灭按序发生', () => {
+  const probe = createProbe(), update = exhibit.effects(probe, new Scene());
+  const look = probe.parts[0].userData.looks[0];
+  probe.pose({ effect: .3 });
+  assert.equal(look.uniforms.tomb.value, .3);
+  assert.equal(look.uniforms.lights.value, 1, '前段不应提前熄火');
+  update({ effect: .3, spread: 0 }, { solo: -1 });
+  const veil = probe.root.children.find(c => c.isMesh && c.userData.index === undefined);
+  const plume = probe.parts[2].children.find(c => c.userData.index === undefined);
+  assert.ok(veil.visible && plume.visible);
+  probe.pose({ effect: .8 });
+  update({ effect: .8, spread: 0 }, { solo: -1 });
+  assert.ok(look.uniforms.lights.value < 1 && look.uniforms.lights.value > 0, '尾焰应在最后阶段渐熄');
+  probe.pose({ effect: 1 });
+  update({ effect: 1, spread: 0 }, { solo: -1 });
+  assert.equal(look.uniforms.lights.value, 0);
+  assert.ok(!plume.visible);
+});
+
 test('光墓特效：减少动态效果时画面不随时间变化', () => {
   const probe = createProbe();
   const update = exhibit.effects(probe, new Scene());

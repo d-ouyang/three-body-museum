@@ -1,5 +1,5 @@
 import { Box3, Group, Mesh, Vector3 } from 'three';
-import { bridge, drive, habitat, hull, seaTank, weapons } from './components.mjs';
+import { bridge, drive, habitat, hull, hullHalf, hullSpine, seaTank, weapons } from './components.mjs';
 import { LIFT, TANK } from './layout.mjs';
 import { optics } from './optics.mjs';
 
@@ -25,7 +25,7 @@ export const catalog = [
     note: '鼓形环、农田、楼群、轮辐与日光带全部为同人推演；为保持点选准确，环体在模型中保持静止。'
   },
   {
-    title: '武器系统', tag: '原著 / 推演', digit: '05', travel: new Vector3(0, -0.7, 0),
+    title: '武器系统', tag: '原著 / 推演', digit: '05', travel: new Vector3(0, -1.15, 0),
     detail: '危机纪元的恒星级战舰装备激光、电磁动能武器与核弹。在追击之后的黑暗战役里，蓝色空间号抢先以次声波氢弹发动攻击，自然选择号在这场战役中被摧毁。',
     note: '腹部双轨电磁炮、两舷下方激光炮塔与导弹舱盖的形制和位置均为同人推演。拆解时武器系统向下脱离。'
   },
@@ -45,9 +45,9 @@ const builders = [
   () => drive()
 ];
 
-// Section plane sweeps from the near flank (z = 0.78) to the far flank.
+// Cosine of the radial wedge: zero is closed, 50% opens the near half.
 export function cutFor(slice) {
-  return slice < 0.0001 ? 9 : 0.78 - slice * 1.56;
+  return slice < 0.0001 ? 1 : Math.cos(Math.PI * slice);
 }
 
 export const TANK_FLOOR = -TANK.radius, TANK_TOP = TANK.radius;
@@ -65,34 +65,44 @@ export function bounds() {
 export function createProbe() {
   const root = new Group();
   const finishes = optics();
-  const boxes = [];
+  const boxes = bounds().map(box => box.clone());
   const parts = builders.map((build, i) => {
     const part = new Group();
     part.name = catalog[i].title;
-    const geometry = build();
-    const look = finishes.material();
-    const body = new Mesh(geometry, look);
-    body.userData.index = i;
-    geometry.computeBoundingBox();
-    part.add(body);
-    part.userData.looks = [look];
-    part.userData.center = geometry.boundingBox.getCenter(new Vector3());
-    boxes.push(geometry.boundingBox.clone());
+    const geometries = i === 0
+      ? [[hullHalf(true), true], [hullHalf(false), true], [hullSpine(), false]]
+      : [[build(), false]];
+    const looks = [];
+    for (const [geometry, shell] of geometries) {
+      const look = shell && looks.length ? looks[0] : finishes.material(shell);
+      if (!looks.includes(look)) looks.push(look);
+      const body = new Mesh(geometry, look);
+      body.userData.index = i;
+      body.userData.cutShell = shell;
+      part.add(body);
+    }
+    part.userData.looks = looks;
+    part.userData.center = boxes[i].getCenter(new Vector3());
     root.add(part);
     return part;
   });
-  assembled ??= boxes;
+  const [top, bottom] = parts[0].children;
   const local = new Vector3();
 
   function pose({
     spread = 0, slice = 0, effect = 0, time = 0, steady = false,
     selected = -1, hover = -1, isolated = -1, isolation = 0
   } = {}) {
-    finishes.clock.value = time;
+    finishes.clock.value = steady ? 0 : time;
     finishes.emission.value = effect;
     finishes.steady.value = steady ? 1 : 0;
     finishes.level.value = effect < 0.001 ? TANK_FLOOR - 0.05 : TANK_FLOOR + (TANK_TOP - TANK_FLOOR + 0.02) * Math.min(1, effect);
-    finishes.cutZ.value = cutFor(slice);
+    finishes.cut.value = cutFor(slice);
+    finishes.spread.value = spread;
+    top.position.y = spread * .68;
+    bottom.position.y = -top.position.y;
+    top.rotation.x = -.42 * spread;
+    bottom.rotation.x = .42 * spread;
     for (let i = 0; i < parts.length; i++) {
       const part = parts[i];
       const other = isolated !== -1 && isolated !== i;
@@ -106,14 +116,13 @@ export function createProbe() {
   }
 
   function pick(ray) {
-    const cut = finishes.cutZ.value;
     const hits = ray.intersectObjects(parts.filter(part => part.visible), true);
     for (const hit of hits) {
       const index = hit.object.userData.index;
       if (index === undefined) continue;
-      if (cut < 8) {
+      if (hit.object.userData.cutShell && finishes.cut.value < 1) {
         hit.object.worldToLocal(local.copy(hit.point));
-        if (local.z > cut + 1e-5) continue;
+        if (local.z / Math.max(Math.hypot(local.y, local.z), 1e-5) > finishes.cut.value) continue;
       }
       return index;
     }

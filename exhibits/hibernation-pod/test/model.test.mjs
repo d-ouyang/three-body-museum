@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { Raycaster, Vector3 } from 'three';
+import { Quaternion, Raycaster, Vector3 } from 'three';
 import { assertRoundTrip } from '@three-body/shell/testing.mjs';
-import { catalog, createProbe, cutFor } from '../src/model.mjs';
+import { CANOPY_OPEN_ANGLE, canopyMatrix, catalog, createProbe, cutFor } from '../src/model.mjs';
 
 test('部件目录：6 组部件，编号 01–06 依次排列，档案字段齐全', () => {
   assert.equal(catalog.length, 6);
@@ -34,11 +34,18 @@ test('拆解：部件组位移等于 travel × spread，舱体保持不动', () 
   const probe = createProbe();
   probe.pose({ spread: 1 });
   probe.parts.forEach((part, i) => {
-    assert.ok(part.position.distanceTo(new Vector3(...catalog[i].travel)) < 1e-9, `${catalog[i].digit} 拆解位移错误`);
+    const expected = i === 0 ? new Vector3().setFromMatrixPosition(canopyMatrix(1)) : new Vector3(...catalog[i].travel);
+    assert.ok(part.position.distanceTo(expected) < 1e-9, `${catalog[i].digit} 拆解位移错误`);
   });
   assert.equal(probe.parts[1].position.length(), 0);
   probe.pose({ spread: 0.5 });
-  assert.ok(Math.abs(probe.parts[0].position.y - catalog[0].travel[1] / 2) < 1e-9);
+  assert.ok(Math.abs(probe.parts[0].quaternion.angleTo(new Quaternion()) - Math.abs(CANOPY_OPEN_ANGLE) / 2) < 1e-9);
+  const half = new Vector3().setFromMatrixPosition(canopyMatrix(0.5));
+  assert.ok(probe.parts[0].position.distanceTo(half) < 1e-9);
+  assert.ok(probe.guides.visible && probe.guides.isLineSegments);
+  probe.pose({ spread: 0 });
+  assert.ok(!probe.guides.visible && Math.abs(probe.parts[0].quaternion.angleTo(new Quaternion())) < 1e-9);
+  assert.equal(probe.parts[0].position.length(), 0);
 });
 
 function sweep(probe, direction, [x0, x1, y0, y1], step = 0.025) {

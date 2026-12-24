@@ -1,5 +1,6 @@
 import {
-  AddEquation, CustomBlending, DoubleSide, Mesh, OneFactor, PlaneGeometry, ShaderMaterial, ZeroFactor
+  AddEquation, BufferGeometry, CustomBlending, DoubleSide, Float32BufferAttribute, Matrix4,
+  Mesh, OneFactor, PlaneGeometry, Points, ShaderMaterial, ZeroFactor
 } from 'three';
 import { fanBlades, domeRings, screenMatrix } from './components.mjs';
 import { loft } from './kit.mjs';
@@ -18,10 +19,12 @@ const glow = {
 const unpickable = () => {};
 
 const vertex = /* glsl */`
-  varying vec3 lp, vn;
+  uniform mat4 local;
+  varying vec3 lp, mp, vn;
   varying vec2 vUv;
   void main() {
     lp = position;
+    mp = (local * vec4(position, 1.)).xyz;
     vn = normalMatrix * normal;
     vUv = uv;
     gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.);
@@ -30,7 +33,7 @@ const vertex = /* glsl */`
 // Fog: pools on the mattress first, then rises to fill the canopy. Opacity
 // follows |n·v| so the volume reads thickest through its middle.
 const fogFragment = /* glsl */`
-  varying vec3 lp, vn;
+  varying vec3 lp, mp, vn;
   uniform float amount, clock, cutZ;
   float hash(vec3 v) {
     v = fract(v * vec3(.1031, .1030, .0973));
@@ -46,7 +49,7 @@ const fogFragment = /* glsl */`
       f.z);
   }
   void main() {
-    if (lp.z > cutZ + 1e-4) discard;
+    if (mp.z > cutZ + 1e-4) discard;
     vec3 q = lp * vec3(3.2, 6., 4.5) + vec3(clock * .12, clock * .03, -clock * .07);
     float d = noise(q) * .6 + noise(q * 2.3 + 4.) * .3 + noise(q * 5.1) * .1;
     float level = mix(-.17, .36, amount);
@@ -125,6 +128,34 @@ const readoutFragment = /* glsl */`
     gl_FragColor = vec4(c, 1.);
   }`;
 
+const frostVertex = /* glsl */`
+  attribute float seed;
+  uniform mat4 local;
+  uniform float amount;
+  varying vec3 mp;
+  varying float seedOut, growth;
+  void main() {
+    mp = (local * vec4(position, 1.)).xyz;
+    seedOut = seed;
+    growth = smoothstep(seed, min(1., seed + .17), amount);
+    gl_PointSize = (1.3 + seed * 3.1) * growth;
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.);
+  }`;
+const frostFragment = /* glsl */`
+  uniform float cutZ, clock, steady;
+  varying vec3 mp;
+  varying float seedOut, growth;
+  void main() {
+    if (mp.z > cutZ + 1e-4 || growth < .01) discard;
+    vec2 p = gl_PointCoord - .5;
+    vec2 d = abs(p);
+    float radial = 1. - smoothstep(.12, .5, length(p));
+    float star = max(exp(-d.x * 42.) * exp(-d.y * 5.), exp(-d.y * 42.) * exp(-d.x * 5.));
+    float pulse = steady > .5 ? .82 : .82 + .18 * sin(clock * 1.7 + seedOut * 41.);
+    float a = (radial * .28 + star * .72) * growth * pulse;
+    gl_FragColor = vec4(vec3(.77, .92, 1.) * (1. + star * .35), a);
+  }`;
+
 function shader(fragmentShader, uniforms, options) {
   return new ShaderMaterial({ uniforms, vertexShader: vertex, fragmentShader, toneMapped: false, ...options });
 }
@@ -134,7 +165,7 @@ function shader(fragmentShader, uniforms, options) {
 // monitor readout and the cooler fan. No effect mesh is pickable; fog and
 // fan respect the section plane, the monitor sits wholly behind it at 50 %.
 export function hibernateEffects(probe) {
-  const [, tubPart, , coolerPart, consolePart] = probe.parts;
+  const [canopyPart, tubPart, , coolerPart, consolePart] = probe.parts;
   const finishes = probe.finishes;
   const cutZ = probe.section ?? { value: 9 };
   const place = (mesh, parent, order) => {
@@ -147,13 +178,36 @@ export function hibernateEffects(probe) {
   const inner = domeRings(0.03, 12).map(([a, b, y]) => [a, b, y]);
   const fog = place(new Mesh(
     loft([[0, 0, TUB.floor + 0.04], [0.86, 0.23, TUB.floor + 0.04], [0.92, 0.28, 0], ...inner], { n: CANOPY.n, segments: 72 }),
-    shader(fogFragment, { amount: { value: 0 }, clock: { value: 0 }, cutZ }, { transparent: true, depthWrite: false, side: DoubleSide })
+    shader(fogFragment, { amount: { value: 0 }, clock: { value: 0 }, cutZ, local: { value: new Matrix4() } }, { transparent: true, depthWrite: false, side: DoubleSide })
   ), tubPart, 2);
 
   const readout = place(new Mesh(
-    new PlaneGeometry(SCREEN.size[0] - 0.05, SCREEN.size[1] - 0.08).translate(0, 0.012, 0.0185).applyMatrix4(screenMatrix()),
-    shader(readoutFragment, { temp: { value: WARM }, cold: { value: 0 }, clock: { value: 0 } }, { ...glow })
+    new PlaneGeometry(SCREEN.size[0] - 0.05, SCREEN.size[1] - 0.08).translate(0, 0.012, 0.032).applyMatrix4(screenMatrix()),
+    shader(readoutFragment, { temp: { value: WARM }, cold: { value: 0 }, clock: { value: 0 }, local: { value: new Matrix4() } }, { ...glow })
   ), consolePart, 4);
+
+  // Independent crystal particles grow in a deterministic bottom-up sequence.
+  // They add geometric frost rather than relying on the glass shader alone.
+  let randomSeed = 7193;
+  const random = () => ((randomSeed = (Math.imul(randomSeed, 1664525) + 1013904223) >>> 0) / 4294967296);
+  const crystalPositions = [], crystalSeeds = [];
+  for (let i = 0; i < 260; i++) {
+    const u = random(), phi = u * Math.PI / 2, theta = random() * Math.PI * 2;
+    const s = Math.pow(Math.cos(phi), .8), c = Math.cos(theta), z = Math.sin(theta);
+    crystalPositions.push(
+      (CANOPY.a - .002) * s * Math.sign(c) * Math.pow(Math.abs(c), 2 / CANOPY.n),
+      .031 + (CANOPY.height - .002) * Math.pow(Math.sin(phi), .9),
+      (CANOPY.b - .002) * s * Math.sign(z) * Math.pow(Math.abs(z), 2 / CANOPY.n)
+    );
+    crystalSeeds.push(Math.min(.97, u * .82 + random() * .15));
+  }
+  const crystalGeometry = new BufferGeometry();
+  crystalGeometry.setAttribute('position', new Float32BufferAttribute(crystalPositions, 3));
+  crystalGeometry.setAttribute('seed', new Float32BufferAttribute(crystalSeeds, 1));
+  const frost = place(new Points(crystalGeometry, new ShaderMaterial({
+    uniforms: { amount: { value: 0 }, clock: { value: 0 }, steady: { value: 0 }, cutZ, local: { value: new Matrix4() } },
+    vertexShader: frostVertex, fragmentShader: frostFragment, toneMapped: false, ...glow
+  })), canopyPart, 5);
 
   const fan = place(new Mesh(fanBlades(), finishes.material()), coolerPart, 0);
   fan.position.set(COOLER.x, COOLER.top + 0.016, 0);
@@ -169,6 +223,11 @@ export function hibernateEffects(probe) {
 
     finishes.cold.value = cold;
     finishes.frost.value = cold;
+    const ramp = (a, b) => {
+      const t = Math.max(0, Math.min(1, (cold - a) / (b - a)));
+      return t * t * (3 - 2 * t);
+    };
+    finishes.stages.value.set(ramp(.04, .32), ramp(.22, .68), ramp(.48, 1));
     const clock = steady ? 0 : time;
     fog.visible = cold > 0.005 && (solo < 0 || solo === 1);
     fog.material.uniforms.amount.value = Math.min(1, cold * 1.25);
@@ -177,10 +236,19 @@ export function hibernateEffects(probe) {
     readout.material.uniforms.temp.value = temperatureFor(cold);
     readout.material.uniforms.cold.value = cold;
     readout.material.uniforms.clock.value = clock;
+    frost.visible = cold > .015 && (solo < 0 || solo === 0);
+    frost.material.uniforms.amount.value = cold;
+    frost.material.uniforms.clock.value = clock;
+    frost.material.uniforms.steady.value = steady ? 1 : 0;
     if (!steady) angle = (angle + dt * (1.5 + 14 * cold)) % (Math.PI * 2);
     fan.rotation.y = angle;
     // The rotor's object space spins, so it cannot share the section test.
     fan.visible = cutZ.value > COOLER.fan + 0.01;
+    for (const [object, parent] of [[fog, tubPart], [readout, consolePart], [frost, canopyPart], [fan, coolerPart]]) {
+      parent.updateMatrix();
+      object.updateMatrix();
+      object.material.uniforms.local.value.copy(parent.matrix).multiply(object.matrix);
+    }
     return !steady && Math.abs(cold - target) > 1e-4;
   }
   update({ effect: 0 }, { steady: true });
