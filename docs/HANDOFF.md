@@ -1,10 +1,10 @@
 # 三体博物馆 · 项目 Handoff
 
-> 更新：2026-12-24 晚。给下一个接手的同学/AI：先读这份，再按需读 `docs/3d-exhibit-quality-playbook.md` 与本轮记录 `docs/optimization-round-2026-12-24.md`。
+> 更新：2026-12-25。给下一个接手的同学/AI：先读这份，再按需读 `docs/3d-exhibit-quality-playbook.md` 与本轮记录 `docs/optimization-round-2026-12-24.md`。
 
 ## 一、项目是什么
 
-《三体》同人 3D 展厅（非官方，与三体宇宙无关联）。37 件可交互展品（旋转、四维剖视、结构拆解、单件查看、状态开关），外加剧情时间线与人物关系图，以及带 LineSpiral 螺旋光带背景的大厅首页。全部展品为**离线单 HTML 文件**（脚本、样式、three.js、烘焙天空板全部内联，无外部 http 资源）。
+《三体》同人 3D 展厅（非官方，与三体宇宙无关联）。38 件可交互展品（旋转、四维剖视、结构拆解、单件查看、状态开关），其中 `ring-lance`（环矛级重巡）是据 Tripo 百大战舰 NO.042 官方三视图程序化重制的共创特展，外加剧情时间线与人物关系图，以及带 LineSpiral 螺旋光带背景的大厅首页。全部展品为**离线单 HTML 文件**（脚本、样式、three.js、烘焙天空板全部内联，无外部 http 资源）。
 
 - 线上地址：**https://3body.nianan.site/**
 - GitHub：`git@github.com:d-ouyang/three-body-museum.git`（分支 `main`）
@@ -34,12 +34,12 @@ shared/
   line-spiral.js        首页背景：React Bits LineSpiral 的无框架原生 WebGL2 移植（LineSpiral.mount）
   shoot.mjs shot.html   无头截图助手（见下「截图」）
   test/                 shell 测试
-exhibits/<slug>/        37 件展品：src/*.mjs + exhibit.css + test/*.test.mjs + build.mjs + 产物 index.html
+exhibits/<slug>/        38 件展品：src/*.mjs + exhibit.css + test/*.test.mjs + build.mjs + 产物 index.html
 story/
   index.html relations.html    剧情时间线与人物关系（手写静态页，含 SEO meta/JSON-LD）
   data/ fragments/ src/ build.mjs test/  时间线数据与构建（JSON 数据源）
 openspec/
-  specs/*/spec.md       各能力规格（museum-hall、exhibit-shell、37 件 *-exhibit、story-*）
+  specs/*/spec.md       各能力规格（museum-hall、exhibit-shell、38 件 *-exhibit、story-*）
   changes/archive/      已归档变更（按日期-名称）
 docs/
   3d-exhibit-quality-playbook.md  3D 品质准则（16 分品质卡、剖视矩阵、反模式、六步配方）
@@ -53,7 +53,7 @@ docs/
 # 单件展品：构建 + 测试
 cd exhibits/<slug> && npm run build && npm test
 
-# 全仓库构建 / 测试（37 件，构建较慢）
+# 全仓库构建 / 测试（38 件，构建较慢）
 npm run build
 npm test
 
@@ -87,12 +87,14 @@ CHROME=/tmp/museum-chrome/chrome.sh node shared/shoot.mjs exhibits/<slug> /tmp/<
 
 ## 六、当前状态（截至 2026-12-24 晚）
 
-- **37 件展品全部在线**；其中 9 件做过「参考级质感」优化：标杆 `droplet`（水滴）、`gravity`（万有引力号）；批次 A `natural-selection`、`blue-space`、`mozi-sphere`；方案 A `hibernation-pod`、`dual-vector-foil`、`hunter-ship`、`halo`。测试分别 30/28/30/26/28/23/30 全绿，产物均 < 2 MB。
+- **37 件原有展品全部在线**，另新增共创特展 `ring-lance`（见下）；其中 9 件做过「参考级质感」优化：标杆 `droplet`（水滴）、`gravity`（万有引力号）；批次 A `natural-selection`、`blue-space`、`mozi-sphere`；方案 A `hibernation-pod`、`dual-vector-foil`、`hunter-ship`、`halo`。测试分别 30/28/30/26/28/23/30 全绿，产物均 < 2 MB。
 - **首页**：LineSpiral 螺旋光带背景 + `shared/line-spiral.js` 移植；导航精简为 4 项；首屏径向暗幕保证文字可读。
 - **本轮（SEO/布局/图标）**：首页与两个剧情页 SEO meta + JSON-LD + OG/Twitter；`robots.txt`、`sitemap.xml`（40 条）；水滴 favicon（svg/ico/180）；`og-cover.png`；展厅/外部链接标题居中；`deploy.sh` 已含新根目录文件。线上部署后均 200。
-- 最近提交：`2392cc7`（首页 LineSpiral）、本轮 SEO 提交见 `git log`。
+- 最近提交：`2392cc7`（首页 LineSpiral）、`223405b`（SEO/布局/图标）、`6da95ee`（百大战舰索引与三视图图册）；后续 ring-lance 提交见 `git log`。
 - **2026-12-25 新增**：`warships/index.html`「百大战舰 · 3D 共创图鉴」——按调研方案 A 做的官方外链索引：100 张卡片（编号/作者/身份/舰队/TOP 10），68 位创作者外链 Tripo 官方 3D 模型页、32 位 Ambassador 外链官方名册页，文字索引不展示图片；支持舰队/身份筛选（100/38/15/15/32）、作者搜索、纯数字编号精确搜索、仅看 TOP 10（NO.033–042）、URL 查询参数同步、键盘切换。首页宽屏导航与 `#links` 卡片加入口；`sitemap.xml` 41 条；`deploy.sh` 的 `ASSETS` 已加 `warships`。素材归档与版权/技术调研在 `docs/three-body-warship/`（`docs/` 不随 deploy 发布）。
-- **2026-12-25 新增·三视图图册**：`warships/gallery/index.html` + `warships/gallery/ships/`（100 作品 × 3 视角 = 300 张官方公开名册三视图，约 10.2 MB），按 NO.001–100 绑定编号/创作者/舰队/TOP 10 与官方模型页或名册外链；首屏含「来源与免责声明（非商业同人展示）」四段（不商用、不打包下载、不二次创作/裁切改绘、版权归创作者与三体宇宙 / Tripo、无隶属、经 GitHub Issues 可联系下架或更正）；68 模型外链 + 32 名册外链；筛选（含 TOP 10 10 件）、编号精确搜索、点图切三视图；`warships/index.html` 导航与提示加入口并改为「文字索引 + 图册」口径；`sitemap.xml` 42 条；`docs/three-body-warship/{ships,fleets,event}` 已 gitignore（版权素材只留本地）。OpenSpec 变更 `add-warship-gallery` 已归档（新规格 `warship-gallery` 4 条 + `warship-index` 1 条修改）。**A 方案与图册均尚未提交/推送/部署。**
+- **2026-12-25 新增·三视图图册**：`warships/gallery/index.html` + `warships/gallery/ships/`（100 作品 × 3 视角 = 300 张官方公开名册三视图，约 10.2 MB），按 NO.001–100 绑定编号/创作者/舰队/TOP 10 与官方模型页或名册外链；首屏含「来源与免责声明（非商业同人展示）」四段（不商用、不打包下载、不二次创作/裁切改绘、版权归创作者与三体宇宙 / Tripo、无隶属、经 GitHub Issues 可联系下架或更正）；68 模型外链 + 32 名册外链；筛选（含 TOP 10 10 件）、编号精确搜索、点图切三视图；`warships/index.html` 导航与提示加入口并改为「文字索引 + 图册」口径；`sitemap.xml` 42 条；`docs/three-body-warship/{ships,fleets,event}` 已 gitignore（版权素材只留本地）。OpenSpec 变更 `add-warship-gallery` 已归档（新规格 `warship-gallery` 4 条 + `warship-index` 1 条修改）。已随后提交 `6da95ee` 并推送、部署上线（`/warships/index.html` 与 `/warships/gallery/index.html` 均 200）。
+
+- **2026-12-25 新增·环矛级重巡（共创特展）**：`exhibits/ring-lance/` 参考百大战舰 NO.042（Anonymous1793155488，亚洲舰队，TOP 10）官方三视图，程序化简化重制。六组部件（01 中央环阵 / 02 球形核心舱 / 03 前矛主炮组 / 04 球形贮舱群 / 05 聚合推进舱 / 06 散热稳定翼）；径向楔形剖视（`cut = cos(π·slice)`，HULL 网格按经度裁剪，内衬肋条 + 冷光导轨 + 刀口）；光矛充能（环节点/环光/脉冲环 → 矛尖光团 → 双层面光束，尾焰渐熄）；六套 solo 机位、五条拆解虚线、无外部资源 1.03 MB 单文件 + 内联天幕；31 项测试全绿。首页新增第 38 张卡片与「共创特展」标签（38 件、1 特展），JSON-LD 38 项、`sitemap.xml` 43 条。OpenSpec 变更 `add-ring-lance-exhibit` 已归档（新规格 `ring-lance-exhibit` 7 条 + `museum-hall` 1 条）。署名/免责：非原作者资产、非官方同人、非商业；`docs/` 官方三视图仅本地参考不上线。
 
 ## 七、待办与可继续方向
 

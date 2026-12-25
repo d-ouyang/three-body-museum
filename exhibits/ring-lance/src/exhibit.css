@@ -1,0 +1,6 @@
+/* 环矛级重巡：钢蓝天幕、亚洲舰队红白识别色与冰蓝充能光。 */
+:root { --signal: #ffd27a; }
+#sky { object-fit: fill; pointer-events: none; }
+@media (max-aspect-ratio: 6/5), (max-width: 690px) and (min-height: 520px) {
+  #sky { object-fit: cover; object-position: 58% center; }
+}
