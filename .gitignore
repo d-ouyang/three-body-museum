@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 .workbuddy/
+docs/three-body-warship/ships/
+docs/three-body-warship/fleets/
+docs/three-body-warship/event/

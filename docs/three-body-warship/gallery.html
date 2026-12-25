@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三体百大战舰 · 本地素材归档（仅本地）</title>
+<style>
+  :root { --bg:#05070b; --text:#e8edf5; --muted:#8d9ab0; --line:rgba(160,190,230,.16); --glow:#7fd3ff; --gold:#ffd27a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 "PingFang SC","Noto Sans SC",system-ui,sans-serif; }
+  a { color:inherit; }
+  header { padding:26px clamp(16px,4vw,40px) 14px; border-bottom:1px solid var(--line); }
+  h1 { margin:0 0 6px; font-size:22px; letter-spacing:.06em; }
+  header p { margin:0; color:var(--muted); font-size:13px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; padding:14px clamp(16px,4vw,40px); position:sticky; top:0; z-index:5; background:rgba(5,7,11,.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar button { appearance:none; cursor:pointer; font:inherit; font-size:13px; padding:6px 12px; border-radius:999px; border:1px solid var(--line); background:rgba(11,17,27,.6); color:var(--muted); }
+  .bar button[aria-pressed="true"] { color:var(--text); border-color:rgba(127,211,255,.55); background:rgba(127,211,255,.11); }
+  .bar .info { margin-left:auto; color:var(--muted); font-size:12px; align-self:center; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; padding:18px clamp(16px,4vw,40px) 60px; }
+  .card { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:linear-gradient(160deg,rgba(16,23,36,.92),rgba(8,12,20,.94)); display:flex; flex-direction:column; }
+  .card.top { border-color:rgba(255,210,122,.4); }
+  .pic { position:relative; aspect-ratio:4/3; background:#0a0f18; cursor:pointer; }
+  .pic img { width:100%; height:100%; object-fit:cover; display:block; }
+  .view-tag { position:absolute; right:8px; bottom:8px; padding:1px 8px; font-size:11px; border-radius:999px; background:rgba(5,7,11,.72); border:1px solid var(--line); color:var(--muted); }
+  .meta { padding:10px 12px 12px; display:flex; flex-direction:column; gap:4px; }
+  .line1 { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .rank { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:12px; letter-spacing:.06em; color:var(--muted); font-weight:500; }
+  .badges { display:flex; flex-wrap:wrap; gap:5px; justify-content:flex-end; }
+  .badge { font-size:11px; padding:1px 8px; border-radius:999px; border:1px solid; white-space:nowrap; }
+  .badge.top { color:var(--gold); border-color:rgba(255,210,122,.45); background:rgba(255,210,122,.08); }
+  .badge.asia { color:#ff9b9e; border-color:rgba(255,112,117,.45); background:rgba(255,112,117,.08); }
+  .badge.na { color:#a8c8ff; border-color:rgba(111,168,255,.45); background:rgba(111,168,255,.08); }
+  .badge.eu { color:#ffd98f; border-color:rgba(244,193,93,.45); background:rgba(244,193,93,.08); }
+  .badge.amb { color:#cfc0ff; border-color:rgba(181,156,255,.45); background:rgba(181,156,255,.08); }
+  .creator { font-size:15px; font-weight:600; word-break:break-word; }
+  .kind { font-size:12px; color:var(--muted); }
+  .kind a { color:var(--glow); text-decoration:none; }
+  .card[hidden] { display:none; }
+  @media (max-width:560px){ .grid { grid-template-columns:1fr; } .bar .info { width:100%; margin-left:0; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>三体 · 全球 3D 战舰共创计划｜百大战舰本地素材归档</h1>
+  <p>仅本地查看，未上线。共 100 件 / 300 张三视图（1200×900 webp），排名与编号按官方名册 NO.001–NO.100 绑定；TOP 10 = NO.033–NO.042。</p>
+</header>
+<div class="bar" role="group" aria-label="筛选">
+  <button type="button" data-f="all" aria-pressed="true">全部 100</button>
+  <button type="button" data-f="top" aria-pressed="false">TOP 10</button>
+  <button type="button" data-f="asia" aria-pressed="false">亚洲舰队 38</button>
+  <button type="button" data-f="na" aria-pressed="false">北美舰队 15</button>
+  <button type="button" data-f="eu" aria-pressed="false">欧洲舰队 15</button>
+  <button type="button" data-f="amb" aria-pressed="false">Ambassador 32</button>
+  <span class="info" id="info"></span>
+</div>
+<main class="grid" id="grid">
+  <article class="card" data-no="001" data-name="Tony Jensen" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.001_Tony-Jensen/view-1.webp" alt="NO.001 Tony Jensen 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.001</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Tony Jensen</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="002" data-name="墨龙道" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.002_墨龙道/view-1.webp" alt="NO.002 墨龙道 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.002</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">墨龙道</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="003" data-name="Qi Zhang" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.003_Qi-Zhang/view-1.webp" alt="NO.003 Qi Zhang 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.003</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Qi Zhang</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="004" data-name="Team_Time Fragments" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.004_Team_Time-Fragments/view-1.webp" alt="NO.004 Team_Time Fragments 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.004</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Team_Time Fragments</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="005" data-name="YE233" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.005_YE233/view-1.webp" alt="NO.005 YE233 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.005</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">YE233</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="006" data-name="Benjamin John Natividad" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.006_Benjamin-John-Natividad/view-1.webp" alt="NO.006 Benjamin John Natividad 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.006</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Benjamin John Natividad</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="007" data-name="Hassan Zayed" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.007_Hassan-Zayed/view-1.webp" alt="NO.007 Hassan Zayed 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.007</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Hassan Zayed</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="008" data-name="KAT" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.008_KAT/view-1.webp" alt="NO.008 KAT 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.008</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">KAT</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="009" data-name="Krishna" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.009_Krishna/view-1.webp" alt="NO.009 Krishna 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.009</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Krishna</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="010" data-name="Gorgeousblox" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.010_Gorgeousblox/view-1.webp" alt="NO.010 Gorgeousblox 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.010</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Gorgeousblox</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="011" data-name="Naufaldi Rafif" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.011_Naufaldi-Rafif/view-1.webp" alt="NO.011 Naufaldi Rafif 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.011</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Naufaldi Rafif</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="012" data-name="Rishua" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.012_Rishua/view-1.webp" alt="NO.012 Rishua 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.012</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Rishua</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="013" data-name="Ali Can Meydan" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.013_Ali-Can-Meydan/view-1.webp" alt="NO.013 Ali Can Meydan 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.013</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Ali Can Meydan</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="014" data-name="Alex" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.014_Alex/view-1.webp" alt="NO.014 Alex 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.014</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Alex</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="015" data-name="Sayuri Artsy" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.015_Sayuri-Artsy/view-1.webp" alt="NO.015 Sayuri Artsy 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.015</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Sayuri Artsy</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="016" data-name="Patrick Tian" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.016_Patrick-Tian/view-1.webp" alt="NO.016 Patrick Tian 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.016</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Patrick Tian</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="017" data-name="沐阳" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.017_沐阳/view-1.webp" alt="NO.017 沐阳 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.017</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">沐阳</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="018" data-name="Chong-U" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.018_Chong-U/view-1.webp" alt="NO.018 Chong-U 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.018</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Chong-U</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="019" data-name="Vedant W" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.019_Vedant-W/view-1.webp" alt="NO.019 Vedant W 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.019</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Vedant W</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="020" data-name="Ahmad Waqar" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.020_Ahmad-Waqar/view-1.webp" alt="NO.020 Ahmad Waqar 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.020</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Ahmad Waqar</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="021" data-name="谢Bro" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.021_谢Bro/view-1.webp" alt="NO.021 谢Bro 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.021</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">谢Bro</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="022" data-name="Sujata" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.022_Sujata/view-1.webp" alt="NO.022 Sujata 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.022</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Sujata</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="023" data-name="磨太太的w（秦天翼）" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.023_磨太太的w（秦天翼）/view-1.webp" alt="NO.023 磨太太的w（秦天翼） 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.023</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">磨太太的w（秦天翼）</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="024" data-name="george" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.024_george/view-1.webp" alt="NO.024 george 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.024</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">george</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="025" data-name="Albi - BigStepsMedia" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.025_Albi---BigStepsMedia/view-1.webp" alt="NO.025 Albi - BigStepsMedia 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.025</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Albi - BigStepsMedia</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="026" data-name="lifcc" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.026_lifcc/view-1.webp" alt="NO.026 lifcc 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.026</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">lifcc</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="027" data-name="WEIJHIH CHENG" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.027_WEIJHIH-CHENG/view-1.webp" alt="NO.027 WEIJHIH CHENG 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.027</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">WEIJHIH CHENG</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="028" data-name="赤道逆流" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.028_赤道逆流/view-1.webp" alt="NO.028 赤道逆流 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.028</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">赤道逆流</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="029" data-name="aeonsparadise" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.029_aeonsparadise/view-1.webp" alt="NO.029 aeonsparadise 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.029</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">aeonsparadise</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="030" data-name="Unreal Sensei" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.030_Unreal-Sensei/view-1.webp" alt="NO.030 Unreal Sensei 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.030</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Unreal Sensei</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="031" data-name="Andrew Perry" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.031_Andrew-Perry/view-1.webp" alt="NO.031 Andrew Perry 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.031</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">Andrew Perry</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card" data-no="032" data-name="@chazz_gold" data-fleet="amb" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.032_@chazz_gold/view-1.webp" alt="NO.032 @chazz_gold 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.032</b><span class="badges"><span class="badge amb">Tripo Ambassador</span></span></div>
+      <div class="creator">@chazz_gold</div>
+      <div class="kind">Tripo Ambassador · 仅名册三视图</div>
+    </div>
+  </article>
+  <article class="card top" data-no="033" data-name="Anonymous1787920617" data-fleet="eu" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.033_Anonymous1787920617/view-1.webp" alt="NO.033 Anonymous1787920617 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.033</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Anonymous1787920617</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/cc6e1034-bf80-4074-b5ab-eb5d9a54e289" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="034" data-name="leao" data-fleet="eu" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.034_leao/view-1.webp" alt="NO.034 leao 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.034</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">leao</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/3d02a989-7564-4f7d-87fc-548942d6abbc" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="035" data-name="Anonymous1792215505" data-fleet="asia" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.035_Anonymous1792215505/view-1.webp" alt="NO.035 Anonymous1792215505 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.035</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1792215505</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/19eb8421-e9e7-41f5-8dd9-191e83891d08" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="036" data-name="riki.cahelex" data-fleet="asia" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.036_riki.cahelex/view-1.webp" alt="NO.036 riki.cahelex 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.036</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">riki.cahelex</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/b0c64dbb-1bea-4b2b-8d42-a5c10d36cc4c" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="037" data-name="桜木の枝" data-fleet="asia" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.037_桜木の枝/view-1.webp" alt="NO.037 桜木の枝 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.037</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">桜木の枝</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/83da25e9-87cb-4eb7-93a2-8736327163b2" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="038" data-name="foxx4ich" data-fleet="na" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.038_foxx4ich/view-1.webp" alt="NO.038 foxx4ich 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.038</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">foxx4ich</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/ffdd795b-a653-4b5f-be12-a06c87a664a8" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="039" data-name="ozkmhsb" data-fleet="asia" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.039_ozkmhsb/view-1.webp" alt="NO.039 ozkmhsb 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.039</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">ozkmhsb</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/3ce2788b-f052-4dd0-ab08-355b4208c737" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="040" data-name="Anonymous1795361101" data-fleet="asia" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.040_Anonymous1795361101/view-1.webp" alt="NO.040 Anonymous1795361101 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.040</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1795361101</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/bab2ea98-287f-43e2-b2a6-98730d27e520" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="041" data-name="h9j544yt4f" data-fleet="asia" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.041_h9j544yt4f/view-1.webp" alt="NO.041 h9j544yt4f 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.041</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">h9j544yt4f</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/b506b72d-fe1e-4f0a-8ec4-90cece3e8e8f" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card top" data-no="042" data-name="Anonymous1793155488" data-fleet="asia" data-tier="top">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.042_Anonymous1793155488/view-1.webp" alt="NO.042 Anonymous1793155488 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.042</b><span class="badges"><span class="badge top">TOP 10</span><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1793155488</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/2d8a0eaf-2967-44f6-b1b6-5e997d88a877" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="043" data-name="tumblefatboy" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.043_tumblefatboy/view-1.webp" alt="NO.043 tumblefatboy 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.043</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">tumblefatboy</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/fc281ef6-df24-496d-8433-5d2c4e336d05" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="044" data-name="D_Fate" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.044_D_Fate/view-1.webp" alt="NO.044 D_Fate 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.044</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">D_Fate</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/a95cf889-be92-4ed1-946b-723d877c8d2a" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="045" data-name="Anonymous1782979740" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.045_Anonymous1782979740/view-1.webp" alt="NO.045 Anonymous1782979740 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.045</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Anonymous1782979740</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/af6d9aaa-f78d-44de-830b-19f2feb84244" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="046" data-name="Kaesar3d" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.046_Kaesar3d/view-1.webp" alt="NO.046 Kaesar3d 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.046</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Kaesar3d</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/404fa5b1-117c-44cb-890b-2b9ec8756c46" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="047" data-name="Klaus" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.047_Klaus/view-1.webp" alt="NO.047 Klaus 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.047</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">Klaus</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/efca285f-2452-4d68-bcec-6a372d6d01e4" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="048" data-name="rene78634" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.048_rene78634/view-1.webp" alt="NO.048 rene78634 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.048</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">rene78634</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/e76b8a72-4a1d-48dd-b6f8-df119284522f" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="049" data-name="SESCA508" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.049_SESCA508/view-1.webp" alt="NO.049 SESCA508 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.049</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">SESCA508</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/2a53d40c-fa38-4783-8c35-64f804e0100a" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="050" data-name="Wolf_15" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.050_Wolf_15/view-1.webp" alt="NO.050 Wolf_15 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.050</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Wolf_15</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/180bc7d9-5752-416e-878f-6496614fd1c2" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="051" data-name="Anonymous1776469508" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.051_Anonymous1776469508/view-1.webp" alt="NO.051 Anonymous1776469508 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.051</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Anonymous1776469508</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/0c61d8c5-f0f5-44a0-b613-4e31d4536088" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="052" data-name="ahmed14456" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.052_ahmed14456/view-1.webp" alt="NO.052 ahmed14456 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.052</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">ahmed14456</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/3b6d3914-0dbc-4c65-8da6-7bf97c4737f3" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="053" data-name="猪哥握龙" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.053_猪哥握龙/view-1.webp" alt="NO.053 猪哥握龙 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.053</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">猪哥握龙</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/2ee7035e-9b10-43a1-a2f0-16e4ff2092d4" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="054" data-name="zzzzyyyy" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.054_zzzzyyyy/view-1.webp" alt="NO.054 zzzzyyyy 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.054</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">zzzzyyyy</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/c3e97f48-0172-414d-a483-9ccce327c1c6" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="055" data-name="tahi4" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.055_tahi4/view-1.webp" alt="NO.055 tahi4 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.055</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">tahi4</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/a0aeceee-81d8-4803-817b-1c438bb2bb81" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="056" data-name="mitchelq" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.056_mitchelq/view-1.webp" alt="NO.056 mitchelq 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.056</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">mitchelq</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/403a3f4c-1d96-4e05-a1d4-5683aabd0468" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="057" data-name="cpt.james.tiberious.kirk" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.057_cpt.james.tiberious.kirk/view-1.webp" alt="NO.057 cpt.james.tiberious.kirk 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.057</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">cpt.james.tiberious.kirk</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/efc27828-3e20-4f6c-9fc8-c441454e5893" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="058" data-name="mindatitsbig" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.058_mindatitsbig/view-1.webp" alt="NO.058 mindatitsbig 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.058</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">mindatitsbig</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/a6f162cb-ef8a-42cd-a27b-5cd9f4b3d48d" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="059" data-name="fransicfxus" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.059_fransicfxus/view-1.webp" alt="NO.059 fransicfxus 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.059</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">fransicfxus</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/692261d6-d387-43fb-b67d-dbe548e0938b" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="060" data-name="Zeedney" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.060_Zeedney/view-1.webp" alt="NO.060 Zeedney 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.060</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Zeedney</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/fed9c935-7e73-4029-b661-61507bdade2a" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="061" data-name="ICE" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.061_ICE/view-1.webp" alt="NO.061 ICE 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.061</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">ICE</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/16481580-d2ce-4aa8-9e29-8673d7d6b35a" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="062" data-name="steve.idealcs" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.062_steve.idealcs/view-1.webp" alt="NO.062 steve.idealcs 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.062</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">steve.idealcs</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/563e3b1e-a5ff-44ba-95e7-4405cc1f1b58" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="063" data-name="benji.mcdaniel" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.063_benji.mcdaniel/view-1.webp" alt="NO.063 benji.mcdaniel 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.063</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">benji.mcdaniel</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/2e16a94b-0f09-4862-87f7-0694775671e0" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="064" data-name="Anonymous1789958911" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.064_Anonymous1789958911/view-1.webp" alt="NO.064 Anonymous1789958911 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.064</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1789958911</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/ab28fb79-db49-418d-9315-15bbb2dd9006" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="065" data-name="RMG143" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.065_RMG143/view-1.webp" alt="NO.065 RMG143 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.065</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">RMG143</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/cc0ddf7a-5644-49e4-9a7e-5f1b06379d4f" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="066" data-name="Anonymous1775101504" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.066_Anonymous1775101504/view-1.webp" alt="NO.066 Anonymous1775101504 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.066</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">Anonymous1775101504</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/222396b1-e171-4956-b57b-c73b92b9fb4c" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="067" data-name="Dopersurf" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.067_Dopersurf/view-1.webp" alt="NO.067 Dopersurf 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.067</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Dopersurf</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/c98352de-68e0-4da1-bb3c-3d631555cf0f" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="068" data-name="Anonymous1776669678" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.068_Anonymous1776669678/view-1.webp" alt="NO.068 Anonymous1776669678 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.068</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1776669678</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/c3774d20-7439-4eb0-b671-7e6353ca999d" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="069" data-name="チビクロ" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.069_チビクロ/view-1.webp" alt="NO.069 チビクロ 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.069</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">チビクロ</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/6de752a8-b92f-4501-89cb-9e4688f1c0ec" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="070" data-name="ohhhhhhh" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.070_ohhhhhhh/view-1.webp" alt="NO.070 ohhhhhhh 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.070</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">ohhhhhhh</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/e0e776da-b037-46a6-ac72-30b41667c139" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="071" data-name="Cadavrex" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.071_Cadavrex/view-1.webp" alt="NO.071 Cadavrex 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.071</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Cadavrex</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/6296de7b-bbba-40cc-8f18-44938e9196de" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="072" data-name="Khitan." data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.072_Khitan./view-1.webp" alt="NO.072 Khitan. 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.072</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Khitan.</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/75ad9e92-72f9-4817-a9b6-bdb6b3fc6f87" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="073" data-name="Anonymous1785489695" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.073_Anonymous1785489695/view-1.webp" alt="NO.073 Anonymous1785489695 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.073</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1785489695</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/a3b25c1e-bddc-4a3f-8366-42b5c109ec1c" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="074" data-name="oaklandstudios4fun" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.074_oaklandstudios4fun/view-1.webp" alt="NO.074 oaklandstudios4fun 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.074</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">oaklandstudios4fun</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/b130796c-a7d8-4a37-a977-29d0d852d384" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="075" data-name="MONOxID" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.075_MONOxID/view-1.webp" alt="NO.075 MONOxID 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.075</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">MONOxID</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/e220677c-c96d-4543-99d3-919d2dca3fb4" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="076" data-name="Saiya_Saiya" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.076_Saiya_Saiya/view-1.webp" alt="NO.076 Saiya_Saiya 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.076</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Saiya_Saiya</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/e7a41f4e-800e-4a11-97fb-6c708881ca61" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="077" data-name="疯狂的制帽匠" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.077_疯狂的制帽匠/view-1.webp" alt="NO.077 疯狂的制帽匠 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.077</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">疯狂的制帽匠</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/96e83333-9909-459b-831c-b1b675cc995e" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="078" data-name="夜染苒" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.078_夜染苒/view-1.webp" alt="NO.078 夜染苒 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.078</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">夜染苒</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/ec59365c-62d6-42f9-af06-6e10a636275d" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="079" data-name="Anonymous1795339820" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.079_Anonymous1795339820/view-1.webp" alt="NO.079 Anonymous1795339820 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.079</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">Anonymous1795339820</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/7c9da1e8-7b96-4d05-9b0b-c8c1c6a473c7" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="080" data-name="Anonymous1787925389" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.080_Anonymous1787925389/view-1.webp" alt="NO.080 Anonymous1787925389 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.080</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1787925389</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/2f8a46e0-f7be-47ce-b83f-e6512982015f" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="081" data-name="Anonymous1794639119" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.081_Anonymous1794639119/view-1.webp" alt="NO.081 Anonymous1794639119 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.081</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1794639119</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/9b586557-1515-4568-8b87-01b1aaad4aee" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="082" data-name="cgicalligraphy" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.082_cgicalligraphy/view-1.webp" alt="NO.082 cgicalligraphy 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.082</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">cgicalligraphy</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/72a54cfa-ad54-4164-95fe-116c82b790f5" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="083" data-name="macrodose.ai" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.083_macrodose.ai/view-1.webp" alt="NO.083 macrodose.ai 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.083</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">macrodose.ai</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/bca2a347-ac86-4c08-b3fb-6ec5c1edcbd4" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="084" data-name="Nekrishi" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.084_Nekrishi/view-1.webp" alt="NO.084 Nekrishi 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.084</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">Nekrishi</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/0ef7f3dd-49be-4f92-81ef-e7086bbd9a49" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="085" data-name="josh.jstm" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.085_josh.jstm/view-1.webp" alt="NO.085 josh.jstm 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.085</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">josh.jstm</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/1ff7ed61-6781-47e5-bd98-ef31f4263821" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="086" data-name="madhatter8108" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.086_madhatter8108/view-1.webp" alt="NO.086 madhatter8108 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.086</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">madhatter8108</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/845d31f9-3bfd-48cc-9841-b7d803073922" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="087" data-name="MONSTER MAKER" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.087_MONSTER-MAKER/view-1.webp" alt="NO.087 MONSTER MAKER 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.087</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">MONSTER MAKER</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/64910e14-c092-47dc-9e14-9550f90317fc" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="088" data-name="Anonymous1794036659" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.088_Anonymous1794036659/view-1.webp" alt="NO.088 Anonymous1794036659 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.088</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1794036659</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/9da5148c-0af5-4ca6-8bca-011526a4a6bf" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="089" data-name="Dxtech909" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.089_Dxtech909/view-1.webp" alt="NO.089 Dxtech909 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.089</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Dxtech909</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/dc1161d0-88c9-4599-a000-e4ed04419952" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="090" data-name="Happy Accident" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.090_Happy-Accident/view-1.webp" alt="NO.090 Happy Accident 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.090</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Happy Accident</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/cf56a973-ba0d-48ca-953f-b36698a03b1f" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="091" data-name="Banana" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.091_Banana/view-1.webp" alt="NO.091 Banana 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.091</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Banana</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/4cd5b274-f24d-4245-98ee-48ca96f40683" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="092" data-name="njosi82" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.092_njosi82/view-1.webp" alt="NO.092 njosi82 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.092</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">njosi82</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/6bd9ba10-c5bc-460d-bf77-6417efd2dc4b" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="093" data-name="Nicnameという者" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.093_Nicnameという者/view-1.webp" alt="NO.093 Nicnameという者 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.093</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Nicnameという者</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/8ea59580-53a1-40db-be5c-a4c1de3b8246" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="094" data-name="空猫猫" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.094_空猫猫/view-1.webp" alt="NO.094 空猫猫 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.094</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">空猫猫</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/ca95e7b1-233d-4a3f-a0d8-9e374b81e71c" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="095" data-name="김김김" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.095_김김김/view-1.webp" alt="NO.095 김김김 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.095</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">김김김</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/36338c01-8c37-4625-8c13-7ad949cc5fa6" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="096" data-name="courtdad04" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.096_courtdad04/view-1.webp" alt="NO.096 courtdad04 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.096</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">courtdad04</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/f512dab1-e14c-438e-bc4e-fd259a9cd3be" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="097" data-name="Sr_Unreal_Studio" data-fleet="eu" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.097_Sr_Unreal_Studio/view-1.webp" alt="NO.097 Sr_Unreal_Studio 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.097</b><span class="badges"><span class="badge eu">欧洲舰队</span></span></div>
+      <div class="creator">Sr_Unreal_Studio</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.ai/3d-model/42b2ecd1-3a11-405e-a2a9-27a9bfa8d690" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="098" data-name="DnD" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.098_DnD/view-1.webp" alt="NO.098 DnD 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.098</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">DnD</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/f2729ad7-d3f6-4936-8b05-014879c5e50d" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="099" data-name="Anonymous1793033702" data-fleet="asia" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.099_Anonymous1793033702/view-1.webp" alt="NO.099 Anonymous1793033702 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.099</b><span class="badges"><span class="badge asia">亚洲舰队</span></span></div>
+      <div class="creator">Anonymous1793033702</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/9139bfae-252f-4405-b1e1-e327b50f861e" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+  <article class="card" data-no="100" data-name="Anonymous1792991030" data-fleet="na" data-tier="rest">
+    <div class="pic" title="点击切换三视图">
+      <img src="ships/NO.100_Anonymous1792991030/view-1.webp" alt="NO.100 Anonymous1792991030 三视图" loading="lazy" decoding="async" width="1200" height="900">
+      <span class="view-tag">1 / 3</span>
+    </div>
+    <div class="meta">
+      <div class="line1"><b class="rank">NO.100</b><span class="badges"><span class="badge na">北美舰队</span></span></div>
+      <div class="creator">Anonymous1792991030</div>
+      <div class="kind">创作者优质投稿 · <a href="https://studio.tripo3d.com/3d-model/cc70a6c3-8512-4349-819f-f2b249dca7eb" target="_blank" rel="noopener noreferrer">官方 3D 页 ↗</a></div>
+    </div>
+  </article>
+</main>
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.bar button'));
+  var info = document.getElementById('info');
+  function apply(f){
+    var n = 0;
+    cards.forEach(function(c){
+      var ok = f === 'all' || (f === 'top' ? c.dataset.tier === 'top' : c.dataset.fleet === f);
+      c.hidden = !ok; if (ok) n++;
+    });
+    btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.f === f)); });
+    info.textContent = '显示 ' + n + ' / 100 件';
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ apply(b.dataset.f); }); });
+  cards.forEach(function(c){
+    var img = c.querySelector('img'); var tag = c.querySelector('.view-tag'); var i = 0; var no = c.dataset.no;
+    c.querySelector('.pic').addEventListener('click', function(){
+      i = (i + 1) % 3; var n = i + 1;
+      img.src = img.src.replace(/view-\d\.webp$/, 'view-' + n + '.webp');
+      tag.textContent = n + ' / 3';
+    });
+  });
+  apply('all');
+})();
+</script>
+</body>
+</html>

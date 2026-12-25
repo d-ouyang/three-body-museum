@@ -1,0 +1,3050 @@
+{
+ "generatedAt": "2026-12-24",
+ "source": "https://studio.tripo3d.ai/sitehost-event/three-body-winner",
+ "data": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/data.js",
+ "ships": [
+  {
+   "no": "001",
+   "user": "Tony Jensen",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.001_Tony-Jensen",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/002-v1.webp",
+     "path": "ships/NO.001_Tony-Jensen/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/002-v2.webp",
+     "path": "ships/NO.001_Tony-Jensen/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/002-v3.webp",
+     "path": "ships/NO.001_Tony-Jensen/view-3.webp"
+    }
+   ],
+   "rankNo": 1,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.001_Tony-Jensen"
+  },
+  {
+   "no": "002",
+   "user": "墨龙道",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.002_墨龙道",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/003-v1.webp",
+     "path": "ships/NO.002_墨龙道/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/003-v2.webp",
+     "path": "ships/NO.002_墨龙道/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/003-v3.webp",
+     "path": "ships/NO.002_墨龙道/view-3.webp"
+    }
+   ],
+   "rankNo": 2,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.002_墨龙道"
+  },
+  {
+   "no": "003",
+   "user": "Qi Zhang",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.003_Qi-Zhang",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/004-v1.webp",
+     "path": "ships/NO.003_Qi-Zhang/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/004-v2.webp",
+     "path": "ships/NO.003_Qi-Zhang/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/004-v3.webp",
+     "path": "ships/NO.003_Qi-Zhang/view-3.webp"
+    }
+   ],
+   "rankNo": 3,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.003_Qi-Zhang"
+  },
+  {
+   "no": "004",
+   "user": "Team_Time Fragments",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.004_Team_Time-Fragments",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/005-v1.webp",
+     "path": "ships/NO.004_Team_Time-Fragments/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/005-v2.webp",
+     "path": "ships/NO.004_Team_Time-Fragments/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/005-v3.webp",
+     "path": "ships/NO.004_Team_Time-Fragments/view-3.webp"
+    }
+   ],
+   "rankNo": 4,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.004_Team_Time-Fragments"
+  },
+  {
+   "no": "005",
+   "user": "YE233",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.005_YE233",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/ye233-v1.webp",
+     "path": "ships/NO.005_YE233/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/ye233-v2.webp",
+     "path": "ships/NO.005_YE233/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/ye233-v3.webp",
+     "path": "ships/NO.005_YE233/view-3.webp"
+    }
+   ],
+   "rankNo": 5,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.005_YE233"
+  },
+  {
+   "no": "006",
+   "user": "Benjamin John Natividad",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.006_Benjamin-John-Natividad",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/007-v1.webp",
+     "path": "ships/NO.006_Benjamin-John-Natividad/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/007-v2.webp",
+     "path": "ships/NO.006_Benjamin-John-Natividad/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/007-v3.webp",
+     "path": "ships/NO.006_Benjamin-John-Natividad/view-3.webp"
+    }
+   ],
+   "rankNo": 6,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.006_Benjamin-John-Natividad"
+  },
+  {
+   "no": "007",
+   "user": "Hassan Zayed",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.007_Hassan-Zayed",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/008-v1.webp",
+     "path": "ships/NO.007_Hassan-Zayed/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/008-v2.webp",
+     "path": "ships/NO.007_Hassan-Zayed/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/008-v3.webp",
+     "path": "ships/NO.007_Hassan-Zayed/view-3.webp"
+    }
+   ],
+   "rankNo": 7,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.007_Hassan-Zayed"
+  },
+  {
+   "no": "008",
+   "user": "KAT",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.008_KAT",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/009-v1.webp",
+     "path": "ships/NO.008_KAT/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/009-v2.webp",
+     "path": "ships/NO.008_KAT/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/009-v3.webp",
+     "path": "ships/NO.008_KAT/view-3.webp"
+    }
+   ],
+   "rankNo": 8,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.008_KAT"
+  },
+  {
+   "no": "009",
+   "user": "Krishna",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.009_Krishna",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/010-v1.webp",
+     "path": "ships/NO.009_Krishna/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/010-v2.webp",
+     "path": "ships/NO.009_Krishna/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/010-v3.webp",
+     "path": "ships/NO.009_Krishna/view-3.webp"
+    }
+   ],
+   "rankNo": 9,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.009_Krishna"
+  },
+  {
+   "no": "010",
+   "user": "Gorgeousblox",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.010_Gorgeousblox",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/011-v1.webp",
+     "path": "ships/NO.010_Gorgeousblox/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/011-v2.webp",
+     "path": "ships/NO.010_Gorgeousblox/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/011-v3.webp",
+     "path": "ships/NO.010_Gorgeousblox/view-3.webp"
+    }
+   ],
+   "rankNo": 10,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.010_Gorgeousblox"
+  },
+  {
+   "no": "011",
+   "user": "Naufaldi Rafif",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.011_Naufaldi-Rafif",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/012-v1.webp",
+     "path": "ships/NO.011_Naufaldi-Rafif/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/012-v2.webp",
+     "path": "ships/NO.011_Naufaldi-Rafif/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/012-v3.webp",
+     "path": "ships/NO.011_Naufaldi-Rafif/view-3.webp"
+    }
+   ],
+   "rankNo": 11,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.011_Naufaldi-Rafif"
+  },
+  {
+   "no": "012",
+   "user": "Rishua",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.012_Rishua",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/013-v1.webp",
+     "path": "ships/NO.012_Rishua/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/013-v2.webp",
+     "path": "ships/NO.012_Rishua/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/013-v3.webp",
+     "path": "ships/NO.012_Rishua/view-3.webp"
+    }
+   ],
+   "rankNo": 12,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.012_Rishua"
+  },
+  {
+   "no": "013",
+   "user": "Ali Can Meydan",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.013_Ali-Can-Meydan",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/014-v1.webp",
+     "path": "ships/NO.013_Ali-Can-Meydan/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/014-v2.webp",
+     "path": "ships/NO.013_Ali-Can-Meydan/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/014-v3.webp",
+     "path": "ships/NO.013_Ali-Can-Meydan/view-3.webp"
+    }
+   ],
+   "rankNo": 13,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.013_Ali-Can-Meydan"
+  },
+  {
+   "no": "014",
+   "user": "Alex",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.014_Alex",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/015-v1.webp",
+     "path": "ships/NO.014_Alex/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/015-v2.webp",
+     "path": "ships/NO.014_Alex/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/015-v3.webp",
+     "path": "ships/NO.014_Alex/view-3.webp"
+    }
+   ],
+   "rankNo": 14,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.014_Alex"
+  },
+  {
+   "no": "015",
+   "user": "Sayuri Artsy",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.015_Sayuri-Artsy",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/016-v1.webp",
+     "path": "ships/NO.015_Sayuri-Artsy/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/016-v2.webp",
+     "path": "ships/NO.015_Sayuri-Artsy/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/016-v3.webp",
+     "path": "ships/NO.015_Sayuri-Artsy/view-3.webp"
+    }
+   ],
+   "rankNo": 15,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.015_Sayuri-Artsy"
+  },
+  {
+   "no": "016",
+   "user": "Patrick Tian",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.016_Patrick-Tian",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/017-v1.webp",
+     "path": "ships/NO.016_Patrick-Tian/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/017-v2.webp",
+     "path": "ships/NO.016_Patrick-Tian/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/017-v3.webp",
+     "path": "ships/NO.016_Patrick-Tian/view-3.webp"
+    }
+   ],
+   "rankNo": 16,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.016_Patrick-Tian"
+  },
+  {
+   "no": "017",
+   "user": "沐阳",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.017_沐阳",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/018-v1.webp",
+     "path": "ships/NO.017_沐阳/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/018-v2.webp",
+     "path": "ships/NO.017_沐阳/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/018-v3.webp",
+     "path": "ships/NO.017_沐阳/view-3.webp"
+    }
+   ],
+   "rankNo": 17,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.017_沐阳"
+  },
+  {
+   "no": "018",
+   "user": "Chong-U",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.018_Chong-U",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/019-v1.webp",
+     "path": "ships/NO.018_Chong-U/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/019-v2.webp",
+     "path": "ships/NO.018_Chong-U/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/019-v3.webp",
+     "path": "ships/NO.018_Chong-U/view-3.webp"
+    }
+   ],
+   "rankNo": 18,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.018_Chong-U"
+  },
+  {
+   "no": "019",
+   "user": "Vedant W",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.019_Vedant-W",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/020-v1.webp",
+     "path": "ships/NO.019_Vedant-W/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/020-v2.webp",
+     "path": "ships/NO.019_Vedant-W/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/020-v3.webp",
+     "path": "ships/NO.019_Vedant-W/view-3.webp"
+    }
+   ],
+   "rankNo": 19,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.019_Vedant-W"
+  },
+  {
+   "no": "020",
+   "user": "Ahmad Waqar",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.020_Ahmad-Waqar",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/021-v1.webp",
+     "path": "ships/NO.020_Ahmad-Waqar/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/021-v2.webp",
+     "path": "ships/NO.020_Ahmad-Waqar/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/021-v3.webp",
+     "path": "ships/NO.020_Ahmad-Waqar/view-3.webp"
+    }
+   ],
+   "rankNo": 20,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.020_Ahmad-Waqar"
+  },
+  {
+   "no": "021",
+   "user": "谢Bro",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.021_谢Bro",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/022-v1.webp",
+     "path": "ships/NO.021_谢Bro/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/022-v2.webp",
+     "path": "ships/NO.021_谢Bro/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/022-v3.webp",
+     "path": "ships/NO.021_谢Bro/view-3.webp"
+    }
+   ],
+   "rankNo": 21,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.021_谢Bro"
+  },
+  {
+   "no": "022",
+   "user": "Sujata",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.022_Sujata",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/023-v1.webp",
+     "path": "ships/NO.022_Sujata/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/023-v2.webp",
+     "path": "ships/NO.022_Sujata/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/023-v3.webp",
+     "path": "ships/NO.022_Sujata/view-3.webp"
+    }
+   ],
+   "rankNo": 22,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.022_Sujata"
+  },
+  {
+   "no": "023",
+   "user": "磨太太的w（秦天翼）",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.023_磨太太的w（秦天翼）",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/024-v1.webp",
+     "path": "ships/NO.023_磨太太的w（秦天翼）/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/024-v2.webp",
+     "path": "ships/NO.023_磨太太的w（秦天翼）/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/024-v3.webp",
+     "path": "ships/NO.023_磨太太的w（秦天翼）/view-3.webp"
+    }
+   ],
+   "rankNo": 23,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.023_磨太太的w（秦天翼）"
+  },
+  {
+   "no": "024",
+   "user": "george",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.024_george",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/025-v1.webp",
+     "path": "ships/NO.024_george/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/025-v2.webp",
+     "path": "ships/NO.024_george/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/025-v3.webp",
+     "path": "ships/NO.024_george/view-3.webp"
+    }
+   ],
+   "rankNo": 24,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.024_george"
+  },
+  {
+   "no": "025",
+   "user": "Albi - BigStepsMedia",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.025_Albi---BigStepsMedia",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/026-v1.webp",
+     "path": "ships/NO.025_Albi---BigStepsMedia/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/026-v2.webp",
+     "path": "ships/NO.025_Albi---BigStepsMedia/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/026-v3.webp",
+     "path": "ships/NO.025_Albi---BigStepsMedia/view-3.webp"
+    }
+   ],
+   "rankNo": 25,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.025_Albi---BigStepsMedia"
+  },
+  {
+   "no": "026",
+   "user": "lifcc",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.026_lifcc",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/027-v1.webp",
+     "path": "ships/NO.026_lifcc/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/027-v2.webp",
+     "path": "ships/NO.026_lifcc/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/027-v3.webp",
+     "path": "ships/NO.026_lifcc/view-3.webp"
+    }
+   ],
+   "rankNo": 26,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.026_lifcc"
+  },
+  {
+   "no": "027",
+   "user": "WEIJHIH CHENG",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.027_WEIJHIH-CHENG",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/028-v1.webp",
+     "path": "ships/NO.027_WEIJHIH-CHENG/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/028-v2.webp",
+     "path": "ships/NO.027_WEIJHIH-CHENG/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/028-v3.webp",
+     "path": "ships/NO.027_WEIJHIH-CHENG/view-3.webp"
+    }
+   ],
+   "rankNo": 27,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.027_WEIJHIH-CHENG"
+  },
+  {
+   "no": "028",
+   "user": "赤道逆流",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.028_赤道逆流",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/029-v1.webp",
+     "path": "ships/NO.028_赤道逆流/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/029-v2.webp",
+     "path": "ships/NO.028_赤道逆流/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/029-v3.webp",
+     "path": "ships/NO.028_赤道逆流/view-3.webp"
+    }
+   ],
+   "rankNo": 28,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.028_赤道逆流"
+  },
+  {
+   "no": "029",
+   "user": "aeonsparadise",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.029_aeonsparadise",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/030-v1.webp",
+     "path": "ships/NO.029_aeonsparadise/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/030-v2.webp",
+     "path": "ships/NO.029_aeonsparadise/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/030-v3.webp",
+     "path": "ships/NO.029_aeonsparadise/view-3.webp"
+    }
+   ],
+   "rankNo": 29,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.029_aeonsparadise"
+  },
+  {
+   "no": "030",
+   "user": "Unreal Sensei",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.030_Unreal-Sensei",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/031-v1.webp",
+     "path": "ships/NO.030_Unreal-Sensei/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/031-v2.webp",
+     "path": "ships/NO.030_Unreal-Sensei/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/031-v3.webp",
+     "path": "ships/NO.030_Unreal-Sensei/view-3.webp"
+    }
+   ],
+   "rankNo": 30,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.030_Unreal-Sensei"
+  },
+  {
+   "no": "031",
+   "user": "Andrew Perry",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.031_Andrew-Perry",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/032-v1.webp",
+     "path": "ships/NO.031_Andrew-Perry/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/032-v2.webp",
+     "path": "ships/NO.031_Andrew-Perry/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/032-v3.webp",
+     "path": "ships/NO.031_Andrew-Perry/view-3.webp"
+    }
+   ],
+   "rankNo": 31,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.031_Andrew-Perry"
+  },
+  {
+   "no": "032",
+   "user": "@chazz_gold",
+   "kind": "Tripo Ambassador",
+   "fleet": null,
+   "link": null,
+   "linkNode": null,
+   "folder": "ships/NO.032_@chazz_gold",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/033-v1.webp",
+     "path": "ships/NO.032_@chazz_gold/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/033-v2.webp",
+     "path": "ships/NO.032_@chazz_gold/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/033-v3.webp",
+     "path": "ships/NO.032_@chazz_gold/view-3.webp"
+    }
+   ],
+   "rankNo": 32,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.032_@chazz_gold"
+  },
+  {
+   "no": "033",
+   "user": "Anonymous1787920617",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/cc6e1034-bf80-4074-b5ab-eb5d9a54e289",
+   "linkNode": "cc6e1034-bf80-4074-b5ab-eb5d9a54e289",
+   "folder": "ships/NO.033_Anonymous1787920617",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/034-v1.webp",
+     "path": "ships/NO.033_Anonymous1787920617/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/034-v2.webp",
+     "path": "ships/NO.033_Anonymous1787920617/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/034-v3.webp",
+     "path": "ships/NO.033_Anonymous1787920617/view-3.webp"
+    }
+   ],
+   "rankNo": 33,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.033_Anonymous1787920617"
+  },
+  {
+   "no": "034",
+   "user": "leao",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/3d02a989-7564-4f7d-87fc-548942d6abbc",
+   "linkNode": "3d02a989-7564-4f7d-87fc-548942d6abbc",
+   "folder": "ships/NO.034_leao",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/035-v1.webp",
+     "path": "ships/NO.034_leao/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/035-v2.webp",
+     "path": "ships/NO.034_leao/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/035-v3.webp",
+     "path": "ships/NO.034_leao/view-3.webp"
+    }
+   ],
+   "rankNo": 34,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.034_leao"
+  },
+  {
+   "no": "035",
+   "user": "Anonymous1792215505",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/19eb8421-e9e7-41f5-8dd9-191e83891d08",
+   "linkNode": "19eb8421-e9e7-41f5-8dd9-191e83891d08",
+   "folder": "ships/NO.035_Anonymous1792215505",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/036-v1.webp",
+     "path": "ships/NO.035_Anonymous1792215505/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/036-v2.webp",
+     "path": "ships/NO.035_Anonymous1792215505/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/036-v3.webp",
+     "path": "ships/NO.035_Anonymous1792215505/view-3.webp"
+    }
+   ],
+   "rankNo": 35,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.035_Anonymous1792215505"
+  },
+  {
+   "no": "036",
+   "user": "riki.cahelex",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/b0c64dbb-1bea-4b2b-8d42-a5c10d36cc4c",
+   "linkNode": "b0c64dbb-1bea-4b2b-8d42-a5c10d36cc4c",
+   "folder": "ships/NO.036_riki.cahelex",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/037-v1.webp",
+     "path": "ships/NO.036_riki.cahelex/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/037-v2.webp",
+     "path": "ships/NO.036_riki.cahelex/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/037-v3.webp",
+     "path": "ships/NO.036_riki.cahelex/view-3.webp"
+    }
+   ],
+   "rankNo": 36,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.036_riki.cahelex"
+  },
+  {
+   "no": "037",
+   "user": "桜木の枝",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/83da25e9-87cb-4eb7-93a2-8736327163b2",
+   "linkNode": "83da25e9-87cb-4eb7-93a2-8736327163b2",
+   "folder": "ships/NO.037_桜木の枝",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/038-v1.webp",
+     "path": "ships/NO.037_桜木の枝/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/038-v2.webp",
+     "path": "ships/NO.037_桜木の枝/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/038-v3.webp",
+     "path": "ships/NO.037_桜木の枝/view-3.webp"
+    }
+   ],
+   "rankNo": 37,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.037_桜木の枝"
+  },
+  {
+   "no": "038",
+   "user": "foxx4ich",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/ffdd795b-a653-4b5f-be12-a06c87a664a8",
+   "linkNode": "ffdd795b-a653-4b5f-be12-a06c87a664a8",
+   "folder": "ships/NO.038_foxx4ich",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/039-v1.webp",
+     "path": "ships/NO.038_foxx4ich/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/039-v2.webp",
+     "path": "ships/NO.038_foxx4ich/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/039-v3.webp",
+     "path": "ships/NO.038_foxx4ich/view-3.webp"
+    }
+   ],
+   "rankNo": 38,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.038_foxx4ich"
+  },
+  {
+   "no": "039",
+   "user": "ozkmhsb",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/3ce2788b-f052-4dd0-ab08-355b4208c737",
+   "linkNode": "3ce2788b-f052-4dd0-ab08-355b4208c737",
+   "folder": "ships/NO.039_ozkmhsb",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/040-v1.webp",
+     "path": "ships/NO.039_ozkmhsb/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/040-v2.webp",
+     "path": "ships/NO.039_ozkmhsb/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/040-v3.webp",
+     "path": "ships/NO.039_ozkmhsb/view-3.webp"
+    }
+   ],
+   "rankNo": 39,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.039_ozkmhsb"
+  },
+  {
+   "no": "040",
+   "user": "Anonymous1795361101",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/bab2ea98-287f-43e2-b2a6-98730d27e520",
+   "linkNode": "bab2ea98-287f-43e2-b2a6-98730d27e520",
+   "folder": "ships/NO.040_Anonymous1795361101",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/041-v1.webp",
+     "path": "ships/NO.040_Anonymous1795361101/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/041-v2.webp",
+     "path": "ships/NO.040_Anonymous1795361101/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/041-v3.webp",
+     "path": "ships/NO.040_Anonymous1795361101/view-3.webp"
+    }
+   ],
+   "rankNo": 40,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.040_Anonymous1795361101"
+  },
+  {
+   "no": "041",
+   "user": "h9j544yt4f",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/b506b72d-fe1e-4f0a-8ec4-90cece3e8e8f",
+   "linkNode": "b506b72d-fe1e-4f0a-8ec4-90cece3e8e8f",
+   "folder": "ships/NO.041_h9j544yt4f",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/042-v1.webp",
+     "path": "ships/NO.041_h9j544yt4f/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/042-v2.webp",
+     "path": "ships/NO.041_h9j544yt4f/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/042-v3.webp",
+     "path": "ships/NO.041_h9j544yt4f/view-3.webp"
+    }
+   ],
+   "rankNo": 41,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.041_h9j544yt4f"
+  },
+  {
+   "no": "042",
+   "user": "Anonymous1793155488",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/2d8a0eaf-2967-44f6-b1b6-5e997d88a877",
+   "linkNode": "2d8a0eaf-2967-44f6-b1b6-5e997d88a877",
+   "folder": "ships/NO.042_Anonymous1793155488",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/043-v1.webp",
+     "path": "ships/NO.042_Anonymous1793155488/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/043-v2.webp",
+     "path": "ships/NO.042_Anonymous1793155488/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/043-v3.webp",
+     "path": "ships/NO.042_Anonymous1793155488/view-3.webp"
+    }
+   ],
+   "rankNo": 42,
+   "tier": "TOP 10",
+   "top10": true,
+   "localDir": "docs/three-body-warship/ships/NO.042_Anonymous1793155488"
+  },
+  {
+   "no": "043",
+   "user": "tumblefatboy",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/fc281ef6-df24-496d-8433-5d2c4e336d05",
+   "linkNode": "fc281ef6-df24-496d-8433-5d2c4e336d05",
+   "folder": "ships/NO.043_tumblefatboy",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/044-v1.webp",
+     "path": "ships/NO.043_tumblefatboy/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/044-v2.webp",
+     "path": "ships/NO.043_tumblefatboy/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/044-v3.webp",
+     "path": "ships/NO.043_tumblefatboy/view-3.webp"
+    }
+   ],
+   "rankNo": 43,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.043_tumblefatboy"
+  },
+  {
+   "no": "044",
+   "user": "D_Fate",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/a95cf889-be92-4ed1-946b-723d877c8d2a",
+   "linkNode": "a95cf889-be92-4ed1-946b-723d877c8d2a",
+   "folder": "ships/NO.044_D_Fate",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/045-v1.webp",
+     "path": "ships/NO.044_D_Fate/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/045-v2.webp",
+     "path": "ships/NO.044_D_Fate/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/045-v3.webp",
+     "path": "ships/NO.044_D_Fate/view-3.webp"
+    }
+   ],
+   "rankNo": 44,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.044_D_Fate"
+  },
+  {
+   "no": "045",
+   "user": "Anonymous1782979740",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/af6d9aaa-f78d-44de-830b-19f2feb84244",
+   "linkNode": "af6d9aaa-f78d-44de-830b-19f2feb84244",
+   "folder": "ships/NO.045_Anonymous1782979740",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/046-v1.webp",
+     "path": "ships/NO.045_Anonymous1782979740/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/046-v2.webp",
+     "path": "ships/NO.045_Anonymous1782979740/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/046-v3.webp",
+     "path": "ships/NO.045_Anonymous1782979740/view-3.webp"
+    }
+   ],
+   "rankNo": 45,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.045_Anonymous1782979740"
+  },
+  {
+   "no": "046",
+   "user": "Kaesar3d",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/404fa5b1-117c-44cb-890b-2b9ec8756c46",
+   "linkNode": "404fa5b1-117c-44cb-890b-2b9ec8756c46",
+   "folder": "ships/NO.046_Kaesar3d",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/047-v1.webp",
+     "path": "ships/NO.046_Kaesar3d/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/047-v2.webp",
+     "path": "ships/NO.046_Kaesar3d/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/047-v3.webp",
+     "path": "ships/NO.046_Kaesar3d/view-3.webp"
+    }
+   ],
+   "rankNo": 46,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.046_Kaesar3d"
+  },
+  {
+   "no": "047",
+   "user": "Klaus",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/efca285f-2452-4d68-bcec-6a372d6d01e4",
+   "linkNode": "efca285f-2452-4d68-bcec-6a372d6d01e4",
+   "folder": "ships/NO.047_Klaus",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/048-v1.webp",
+     "path": "ships/NO.047_Klaus/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/048-v2.webp",
+     "path": "ships/NO.047_Klaus/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/048-v3.webp",
+     "path": "ships/NO.047_Klaus/view-3.webp"
+    }
+   ],
+   "rankNo": 47,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.047_Klaus"
+  },
+  {
+   "no": "048",
+   "user": "rene78634",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/e76b8a72-4a1d-48dd-b6f8-df119284522f",
+   "linkNode": "e76b8a72-4a1d-48dd-b6f8-df119284522f",
+   "folder": "ships/NO.048_rene78634",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/049-v1.webp",
+     "path": "ships/NO.048_rene78634/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/049-v2.webp",
+     "path": "ships/NO.048_rene78634/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/049-v3.webp",
+     "path": "ships/NO.048_rene78634/view-3.webp"
+    }
+   ],
+   "rankNo": 48,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.048_rene78634"
+  },
+  {
+   "no": "049",
+   "user": "SESCA508",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/2a53d40c-fa38-4783-8c35-64f804e0100a",
+   "linkNode": "2a53d40c-fa38-4783-8c35-64f804e0100a",
+   "folder": "ships/NO.049_SESCA508",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/050-v1.webp",
+     "path": "ships/NO.049_SESCA508/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/050-v2.webp",
+     "path": "ships/NO.049_SESCA508/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/050-v3.webp",
+     "path": "ships/NO.049_SESCA508/view-3.webp"
+    }
+   ],
+   "rankNo": 49,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.049_SESCA508"
+  },
+  {
+   "no": "050",
+   "user": "Wolf_15",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/180bc7d9-5752-416e-878f-6496614fd1c2",
+   "linkNode": "180bc7d9-5752-416e-878f-6496614fd1c2",
+   "folder": "ships/NO.050_Wolf_15",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/051-v1.webp",
+     "path": "ships/NO.050_Wolf_15/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/051-v2.webp",
+     "path": "ships/NO.050_Wolf_15/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/051-v3.webp",
+     "path": "ships/NO.050_Wolf_15/view-3.webp"
+    }
+   ],
+   "rankNo": 50,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.050_Wolf_15"
+  },
+  {
+   "no": "051",
+   "user": "Anonymous1776469508",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/0c61d8c5-f0f5-44a0-b613-4e31d4536088",
+   "linkNode": "0c61d8c5-f0f5-44a0-b613-4e31d4536088",
+   "folder": "ships/NO.051_Anonymous1776469508",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/052-v1.webp",
+     "path": "ships/NO.051_Anonymous1776469508/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/052-v2.webp",
+     "path": "ships/NO.051_Anonymous1776469508/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/052-v3.webp",
+     "path": "ships/NO.051_Anonymous1776469508/view-3.webp"
+    }
+   ],
+   "rankNo": 51,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.051_Anonymous1776469508"
+  },
+  {
+   "no": "052",
+   "user": "ahmed14456",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/3b6d3914-0dbc-4c65-8da6-7bf97c4737f3",
+   "linkNode": "3b6d3914-0dbc-4c65-8da6-7bf97c4737f3",
+   "folder": "ships/NO.052_ahmed14456",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/053-v1.webp",
+     "path": "ships/NO.052_ahmed14456/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/053-v2.webp",
+     "path": "ships/NO.052_ahmed14456/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/053-v3.webp",
+     "path": "ships/NO.052_ahmed14456/view-3.webp"
+    }
+   ],
+   "rankNo": 52,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.052_ahmed14456"
+  },
+  {
+   "no": "053",
+   "user": "猪哥握龙",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/2ee7035e-9b10-43a1-a2f0-16e4ff2092d4",
+   "linkNode": "2ee7035e-9b10-43a1-a2f0-16e4ff2092d4",
+   "folder": "ships/NO.053_猪哥握龙",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/054-v1.webp",
+     "path": "ships/NO.053_猪哥握龙/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/054-v2.webp",
+     "path": "ships/NO.053_猪哥握龙/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/054-v3.webp",
+     "path": "ships/NO.053_猪哥握龙/view-3.webp"
+    }
+   ],
+   "rankNo": 53,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.053_猪哥握龙"
+  },
+  {
+   "no": "054",
+   "user": "zzzzyyyy",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/c3e97f48-0172-414d-a483-9ccce327c1c6",
+   "linkNode": "c3e97f48-0172-414d-a483-9ccce327c1c6",
+   "folder": "ships/NO.054_zzzzyyyy",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/055-v1.webp",
+     "path": "ships/NO.054_zzzzyyyy/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/055-v2.webp",
+     "path": "ships/NO.054_zzzzyyyy/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/055-v3.webp",
+     "path": "ships/NO.054_zzzzyyyy/view-3.webp"
+    }
+   ],
+   "rankNo": 54,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.054_zzzzyyyy"
+  },
+  {
+   "no": "055",
+   "user": "tahi4",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/a0aeceee-81d8-4803-817b-1c438bb2bb81",
+   "linkNode": "a0aeceee-81d8-4803-817b-1c438bb2bb81",
+   "folder": "ships/NO.055_tahi4",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/056-v1.webp",
+     "path": "ships/NO.055_tahi4/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/056-v2.webp",
+     "path": "ships/NO.055_tahi4/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/056-v3.webp",
+     "path": "ships/NO.055_tahi4/view-3.webp"
+    }
+   ],
+   "rankNo": 55,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.055_tahi4"
+  },
+  {
+   "no": "056",
+   "user": "mitchelq",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/403a3f4c-1d96-4e05-a1d4-5683aabd0468",
+   "linkNode": "403a3f4c-1d96-4e05-a1d4-5683aabd0468",
+   "folder": "ships/NO.056_mitchelq",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/057-v1.webp",
+     "path": "ships/NO.056_mitchelq/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/057-v2.webp",
+     "path": "ships/NO.056_mitchelq/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/057-v3.webp",
+     "path": "ships/NO.056_mitchelq/view-3.webp"
+    }
+   ],
+   "rankNo": 56,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.056_mitchelq"
+  },
+  {
+   "no": "057",
+   "user": "cpt.james.tiberious.kirk",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/efc27828-3e20-4f6c-9fc8-c441454e5893",
+   "linkNode": "efc27828-3e20-4f6c-9fc8-c441454e5893",
+   "folder": "ships/NO.057_cpt.james.tiberious.kirk",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/058-v1.webp",
+     "path": "ships/NO.057_cpt.james.tiberious.kirk/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/058-v2.webp",
+     "path": "ships/NO.057_cpt.james.tiberious.kirk/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/058-v3.webp",
+     "path": "ships/NO.057_cpt.james.tiberious.kirk/view-3.webp"
+    }
+   ],
+   "rankNo": 57,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.057_cpt.james.tiberious.kirk"
+  },
+  {
+   "no": "058",
+   "user": "mindatitsbig",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/a6f162cb-ef8a-42cd-a27b-5cd9f4b3d48d",
+   "linkNode": "a6f162cb-ef8a-42cd-a27b-5cd9f4b3d48d",
+   "folder": "ships/NO.058_mindatitsbig",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/059-v1.webp",
+     "path": "ships/NO.058_mindatitsbig/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/059-v2.webp",
+     "path": "ships/NO.058_mindatitsbig/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/059-v3.webp",
+     "path": "ships/NO.058_mindatitsbig/view-3.webp"
+    }
+   ],
+   "rankNo": 58,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.058_mindatitsbig"
+  },
+  {
+   "no": "059",
+   "user": "fransicfxus",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/692261d6-d387-43fb-b67d-dbe548e0938b",
+   "linkNode": "692261d6-d387-43fb-b67d-dbe548e0938b",
+   "folder": "ships/NO.059_fransicfxus",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/060-v1.webp",
+     "path": "ships/NO.059_fransicfxus/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/060-v2.webp",
+     "path": "ships/NO.059_fransicfxus/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/060-v3.webp",
+     "path": "ships/NO.059_fransicfxus/view-3.webp"
+    }
+   ],
+   "rankNo": 59,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.059_fransicfxus"
+  },
+  {
+   "no": "060",
+   "user": "Zeedney",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/fed9c935-7e73-4029-b661-61507bdade2a",
+   "linkNode": "fed9c935-7e73-4029-b661-61507bdade2a",
+   "folder": "ships/NO.060_Zeedney",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/061-v1.webp",
+     "path": "ships/NO.060_Zeedney/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/061-v2.webp",
+     "path": "ships/NO.060_Zeedney/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/061-v3.webp",
+     "path": "ships/NO.060_Zeedney/view-3.webp"
+    }
+   ],
+   "rankNo": 60,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.060_Zeedney"
+  },
+  {
+   "no": "061",
+   "user": "ICE",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/16481580-d2ce-4aa8-9e29-8673d7d6b35a",
+   "linkNode": "16481580-d2ce-4aa8-9e29-8673d7d6b35a",
+   "folder": "ships/NO.061_ICE",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/062-v1.webp",
+     "path": "ships/NO.061_ICE/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/062-v2.webp",
+     "path": "ships/NO.061_ICE/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/062-v3.webp",
+     "path": "ships/NO.061_ICE/view-3.webp"
+    }
+   ],
+   "rankNo": 61,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.061_ICE"
+  },
+  {
+   "no": "062",
+   "user": "steve.idealcs",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/563e3b1e-a5ff-44ba-95e7-4405cc1f1b58",
+   "linkNode": "563e3b1e-a5ff-44ba-95e7-4405cc1f1b58",
+   "folder": "ships/NO.062_steve.idealcs",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/063-v1.webp",
+     "path": "ships/NO.062_steve.idealcs/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/063-v2.webp",
+     "path": "ships/NO.062_steve.idealcs/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/063-v3.webp",
+     "path": "ships/NO.062_steve.idealcs/view-3.webp"
+    }
+   ],
+   "rankNo": 62,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.062_steve.idealcs"
+  },
+  {
+   "no": "063",
+   "user": "benji.mcdaniel",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/2e16a94b-0f09-4862-87f7-0694775671e0",
+   "linkNode": "2e16a94b-0f09-4862-87f7-0694775671e0",
+   "folder": "ships/NO.063_benji.mcdaniel",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/064-v1.webp",
+     "path": "ships/NO.063_benji.mcdaniel/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/064-v2.webp",
+     "path": "ships/NO.063_benji.mcdaniel/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/064-v3.webp",
+     "path": "ships/NO.063_benji.mcdaniel/view-3.webp"
+    }
+   ],
+   "rankNo": 63,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.063_benji.mcdaniel"
+  },
+  {
+   "no": "064",
+   "user": "Anonymous1789958911",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/ab28fb79-db49-418d-9315-15bbb2dd9006",
+   "linkNode": "ab28fb79-db49-418d-9315-15bbb2dd9006",
+   "folder": "ships/NO.064_Anonymous1789958911",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/065-v1.webp",
+     "path": "ships/NO.064_Anonymous1789958911/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/065-v2.webp",
+     "path": "ships/NO.064_Anonymous1789958911/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/065-v3.webp",
+     "path": "ships/NO.064_Anonymous1789958911/view-3.webp"
+    }
+   ],
+   "rankNo": 64,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.064_Anonymous1789958911"
+  },
+  {
+   "no": "065",
+   "user": "RMG143",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/cc0ddf7a-5644-49e4-9a7e-5f1b06379d4f",
+   "linkNode": "cc0ddf7a-5644-49e4-9a7e-5f1b06379d4f",
+   "folder": "ships/NO.065_RMG143",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/066-v1.webp",
+     "path": "ships/NO.065_RMG143/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/066-v2.webp",
+     "path": "ships/NO.065_RMG143/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/066-v3.webp",
+     "path": "ships/NO.065_RMG143/view-3.webp"
+    }
+   ],
+   "rankNo": 65,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.065_RMG143"
+  },
+  {
+   "no": "066",
+   "user": "Anonymous1775101504",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.com/3d-model/222396b1-e171-4956-b57b-c73b92b9fb4c",
+   "linkNode": "222396b1-e171-4956-b57b-c73b92b9fb4c",
+   "folder": "ships/NO.066_Anonymous1775101504",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/067-v1.webp",
+     "path": "ships/NO.066_Anonymous1775101504/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/067-v2.webp",
+     "path": "ships/NO.066_Anonymous1775101504/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/067-v3.webp",
+     "path": "ships/NO.066_Anonymous1775101504/view-3.webp"
+    }
+   ],
+   "rankNo": 66,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.066_Anonymous1775101504"
+  },
+  {
+   "no": "067",
+   "user": "Dopersurf",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/c98352de-68e0-4da1-bb3c-3d631555cf0f",
+   "linkNode": "c98352de-68e0-4da1-bb3c-3d631555cf0f",
+   "folder": "ships/NO.067_Dopersurf",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/068-v1.webp",
+     "path": "ships/NO.067_Dopersurf/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/068-v2.webp",
+     "path": "ships/NO.067_Dopersurf/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/068-v3.webp",
+     "path": "ships/NO.067_Dopersurf/view-3.webp"
+    }
+   ],
+   "rankNo": 67,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.067_Dopersurf"
+  },
+  {
+   "no": "068",
+   "user": "Anonymous1776669678",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/c3774d20-7439-4eb0-b671-7e6353ca999d",
+   "linkNode": "c3774d20-7439-4eb0-b671-7e6353ca999d",
+   "folder": "ships/NO.068_Anonymous1776669678",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/069-v1.webp",
+     "path": "ships/NO.068_Anonymous1776669678/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/069-v2.webp",
+     "path": "ships/NO.068_Anonymous1776669678/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/069-v3.webp",
+     "path": "ships/NO.068_Anonymous1776669678/view-3.webp"
+    }
+   ],
+   "rankNo": 68,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.068_Anonymous1776669678"
+  },
+  {
+   "no": "069",
+   "user": "チビクロ",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/6de752a8-b92f-4501-89cb-9e4688f1c0ec",
+   "linkNode": "6de752a8-b92f-4501-89cb-9e4688f1c0ec",
+   "folder": "ships/NO.069_チビクロ",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/070-v1.webp",
+     "path": "ships/NO.069_チビクロ/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/070-v2.webp",
+     "path": "ships/NO.069_チビクロ/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/070-v3.webp",
+     "path": "ships/NO.069_チビクロ/view-3.webp"
+    }
+   ],
+   "rankNo": 69,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.069_チビクロ"
+  },
+  {
+   "no": "070",
+   "user": "ohhhhhhh",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/e0e776da-b037-46a6-ac72-30b41667c139",
+   "linkNode": "e0e776da-b037-46a6-ac72-30b41667c139",
+   "folder": "ships/NO.070_ohhhhhhh",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/071-v1.webp",
+     "path": "ships/NO.070_ohhhhhhh/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/071-v2.webp",
+     "path": "ships/NO.070_ohhhhhhh/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/071-v3.webp",
+     "path": "ships/NO.070_ohhhhhhh/view-3.webp"
+    }
+   ],
+   "rankNo": 70,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.070_ohhhhhhh"
+  },
+  {
+   "no": "071",
+   "user": "Cadavrex",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/6296de7b-bbba-40cc-8f18-44938e9196de",
+   "linkNode": "6296de7b-bbba-40cc-8f18-44938e9196de",
+   "folder": "ships/NO.071_Cadavrex",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/072-v1.webp",
+     "path": "ships/NO.071_Cadavrex/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/072-v2.webp",
+     "path": "ships/NO.071_Cadavrex/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/072-v3.webp",
+     "path": "ships/NO.071_Cadavrex/view-3.webp"
+    }
+   ],
+   "rankNo": 71,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.071_Cadavrex"
+  },
+  {
+   "no": "072",
+   "user": "Khitan.",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/75ad9e92-72f9-4817-a9b6-bdb6b3fc6f87",
+   "linkNode": "75ad9e92-72f9-4817-a9b6-bdb6b3fc6f87",
+   "folder": "ships/NO.072_Khitan.",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/073-v1.webp",
+     "path": "ships/NO.072_Khitan./view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/073-v2.webp",
+     "path": "ships/NO.072_Khitan./view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/073-v3.webp",
+     "path": "ships/NO.072_Khitan./view-3.webp"
+    }
+   ],
+   "rankNo": 72,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.072_Khitan."
+  },
+  {
+   "no": "073",
+   "user": "Anonymous1785489695",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/a3b25c1e-bddc-4a3f-8366-42b5c109ec1c",
+   "linkNode": "a3b25c1e-bddc-4a3f-8366-42b5c109ec1c",
+   "folder": "ships/NO.073_Anonymous1785489695",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/074-v1.webp",
+     "path": "ships/NO.073_Anonymous1785489695/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/074-v2.webp",
+     "path": "ships/NO.073_Anonymous1785489695/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/074-v3.webp",
+     "path": "ships/NO.073_Anonymous1785489695/view-3.webp"
+    }
+   ],
+   "rankNo": 73,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.073_Anonymous1785489695"
+  },
+  {
+   "no": "074",
+   "user": "oaklandstudios4fun",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/b130796c-a7d8-4a37-a977-29d0d852d384",
+   "linkNode": "b130796c-a7d8-4a37-a977-29d0d852d384",
+   "folder": "ships/NO.074_oaklandstudios4fun",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/075-v1.webp",
+     "path": "ships/NO.074_oaklandstudios4fun/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/075-v2.webp",
+     "path": "ships/NO.074_oaklandstudios4fun/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/075-v3.webp",
+     "path": "ships/NO.074_oaklandstudios4fun/view-3.webp"
+    }
+   ],
+   "rankNo": 74,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.074_oaklandstudios4fun"
+  },
+  {
+   "no": "075",
+   "user": "MONOxID",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/e220677c-c96d-4543-99d3-919d2dca3fb4",
+   "linkNode": "e220677c-c96d-4543-99d3-919d2dca3fb4",
+   "folder": "ships/NO.075_MONOxID",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/076-v1.webp",
+     "path": "ships/NO.075_MONOxID/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/076-v2.webp",
+     "path": "ships/NO.075_MONOxID/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/076-v3.webp",
+     "path": "ships/NO.075_MONOxID/view-3.webp"
+    }
+   ],
+   "rankNo": 75,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.075_MONOxID"
+  },
+  {
+   "no": "076",
+   "user": "Saiya_Saiya",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/e7a41f4e-800e-4a11-97fb-6c708881ca61",
+   "linkNode": "e7a41f4e-800e-4a11-97fb-6c708881ca61",
+   "folder": "ships/NO.076_Saiya_Saiya",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/077-v1.webp",
+     "path": "ships/NO.076_Saiya_Saiya/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/077-v2.webp",
+     "path": "ships/NO.076_Saiya_Saiya/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/077-v3.webp",
+     "path": "ships/NO.076_Saiya_Saiya/view-3.webp"
+    }
+   ],
+   "rankNo": 76,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.076_Saiya_Saiya"
+  },
+  {
+   "no": "077",
+   "user": "疯狂的制帽匠",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.com/3d-model/96e83333-9909-459b-831c-b1b675cc995e",
+   "linkNode": "96e83333-9909-459b-831c-b1b675cc995e",
+   "folder": "ships/NO.077_疯狂的制帽匠",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/078-v1.webp",
+     "path": "ships/NO.077_疯狂的制帽匠/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/078-v2.webp",
+     "path": "ships/NO.077_疯狂的制帽匠/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/078-v3.webp",
+     "path": "ships/NO.077_疯狂的制帽匠/view-3.webp"
+    }
+   ],
+   "rankNo": 77,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.077_疯狂的制帽匠"
+  },
+  {
+   "no": "078",
+   "user": "夜染苒",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/ec59365c-62d6-42f9-af06-6e10a636275d",
+   "linkNode": "ec59365c-62d6-42f9-af06-6e10a636275d",
+   "folder": "ships/NO.078_夜染苒",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/079-v1.webp",
+     "path": "ships/NO.078_夜染苒/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/079-v2.webp",
+     "path": "ships/NO.078_夜染苒/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/079-v3.webp",
+     "path": "ships/NO.078_夜染苒/view-3.webp"
+    }
+   ],
+   "rankNo": 78,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.078_夜染苒"
+  },
+  {
+   "no": "079",
+   "user": "Anonymous1795339820",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.com/3d-model/7c9da1e8-7b96-4d05-9b0b-c8c1c6a473c7",
+   "linkNode": "7c9da1e8-7b96-4d05-9b0b-c8c1c6a473c7",
+   "folder": "ships/NO.079_Anonymous1795339820",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/080-v1.webp",
+     "path": "ships/NO.079_Anonymous1795339820/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/080-v2.webp",
+     "path": "ships/NO.079_Anonymous1795339820/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/080-v3.webp",
+     "path": "ships/NO.079_Anonymous1795339820/view-3.webp"
+    }
+   ],
+   "rankNo": 79,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.079_Anonymous1795339820"
+  },
+  {
+   "no": "080",
+   "user": "Anonymous1787925389",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/2f8a46e0-f7be-47ce-b83f-e6512982015f",
+   "linkNode": "2f8a46e0-f7be-47ce-b83f-e6512982015f",
+   "folder": "ships/NO.080_Anonymous1787925389",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/081-v1.webp",
+     "path": "ships/NO.080_Anonymous1787925389/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/081-v2.webp",
+     "path": "ships/NO.080_Anonymous1787925389/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/081-v3.webp",
+     "path": "ships/NO.080_Anonymous1787925389/view-3.webp"
+    }
+   ],
+   "rankNo": 80,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.080_Anonymous1787925389"
+  },
+  {
+   "no": "081",
+   "user": "Anonymous1794639119",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/9b586557-1515-4568-8b87-01b1aaad4aee",
+   "linkNode": "9b586557-1515-4568-8b87-01b1aaad4aee",
+   "folder": "ships/NO.081_Anonymous1794639119",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/082-v1.webp",
+     "path": "ships/NO.081_Anonymous1794639119/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/082-v2.webp",
+     "path": "ships/NO.081_Anonymous1794639119/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/082-v3.webp",
+     "path": "ships/NO.081_Anonymous1794639119/view-3.webp"
+    }
+   ],
+   "rankNo": 81,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.081_Anonymous1794639119"
+  },
+  {
+   "no": "082",
+   "user": "cgicalligraphy",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/72a54cfa-ad54-4164-95fe-116c82b790f5",
+   "linkNode": "72a54cfa-ad54-4164-95fe-116c82b790f5",
+   "folder": "ships/NO.082_cgicalligraphy",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/083-v1.webp",
+     "path": "ships/NO.082_cgicalligraphy/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/083-v2.webp",
+     "path": "ships/NO.082_cgicalligraphy/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/083-v3.webp",
+     "path": "ships/NO.082_cgicalligraphy/view-3.webp"
+    }
+   ],
+   "rankNo": 82,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.082_cgicalligraphy"
+  },
+  {
+   "no": "083",
+   "user": "macrodose.ai",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/bca2a347-ac86-4c08-b3fb-6ec5c1edcbd4",
+   "linkNode": "bca2a347-ac86-4c08-b3fb-6ec5c1edcbd4",
+   "folder": "ships/NO.083_macrodose.ai",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/084-v1.webp",
+     "path": "ships/NO.083_macrodose.ai/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/084-v2.webp",
+     "path": "ships/NO.083_macrodose.ai/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/084-v3.webp",
+     "path": "ships/NO.083_macrodose.ai/view-3.webp"
+    }
+   ],
+   "rankNo": 83,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.083_macrodose.ai"
+  },
+  {
+   "no": "084",
+   "user": "Nekrishi",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/0ef7f3dd-49be-4f92-81ef-e7086bbd9a49",
+   "linkNode": "0ef7f3dd-49be-4f92-81ef-e7086bbd9a49",
+   "folder": "ships/NO.084_Nekrishi",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/085-v1.webp",
+     "path": "ships/NO.084_Nekrishi/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/085-v2.webp",
+     "path": "ships/NO.084_Nekrishi/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/085-v3.webp",
+     "path": "ships/NO.084_Nekrishi/view-3.webp"
+    }
+   ],
+   "rankNo": 84,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.084_Nekrishi"
+  },
+  {
+   "no": "085",
+   "user": "josh.jstm",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/1ff7ed61-6781-47e5-bd98-ef31f4263821",
+   "linkNode": "1ff7ed61-6781-47e5-bd98-ef31f4263821",
+   "folder": "ships/NO.085_josh.jstm",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/086-v1.webp",
+     "path": "ships/NO.085_josh.jstm/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/086-v2.webp",
+     "path": "ships/NO.085_josh.jstm/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/086-v3.webp",
+     "path": "ships/NO.085_josh.jstm/view-3.webp"
+    }
+   ],
+   "rankNo": 85,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.085_josh.jstm"
+  },
+  {
+   "no": "086",
+   "user": "madhatter8108",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/845d31f9-3bfd-48cc-9841-b7d803073922",
+   "linkNode": "845d31f9-3bfd-48cc-9841-b7d803073922",
+   "folder": "ships/NO.086_madhatter8108",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/087-v1.webp",
+     "path": "ships/NO.086_madhatter8108/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/087-v2.webp",
+     "path": "ships/NO.086_madhatter8108/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/087-v3.webp",
+     "path": "ships/NO.086_madhatter8108/view-3.webp"
+    }
+   ],
+   "rankNo": 86,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.086_madhatter8108"
+  },
+  {
+   "no": "087",
+   "user": "MONSTER MAKER",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/64910e14-c092-47dc-9e14-9550f90317fc",
+   "linkNode": "64910e14-c092-47dc-9e14-9550f90317fc",
+   "folder": "ships/NO.087_MONSTER-MAKER",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/088-v1.webp",
+     "path": "ships/NO.087_MONSTER-MAKER/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/088-v2.webp",
+     "path": "ships/NO.087_MONSTER-MAKER/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/088-v3.webp",
+     "path": "ships/NO.087_MONSTER-MAKER/view-3.webp"
+    }
+   ],
+   "rankNo": 87,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.087_MONSTER-MAKER"
+  },
+  {
+   "no": "088",
+   "user": "Anonymous1794036659",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/9da5148c-0af5-4ca6-8bca-011526a4a6bf",
+   "linkNode": "9da5148c-0af5-4ca6-8bca-011526a4a6bf",
+   "folder": "ships/NO.088_Anonymous1794036659",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/089-v1.webp",
+     "path": "ships/NO.088_Anonymous1794036659/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/089-v2.webp",
+     "path": "ships/NO.088_Anonymous1794036659/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/089-v3.webp",
+     "path": "ships/NO.088_Anonymous1794036659/view-3.webp"
+    }
+   ],
+   "rankNo": 88,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.088_Anonymous1794036659"
+  },
+  {
+   "no": "089",
+   "user": "Dxtech909",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/dc1161d0-88c9-4599-a000-e4ed04419952",
+   "linkNode": "dc1161d0-88c9-4599-a000-e4ed04419952",
+   "folder": "ships/NO.089_Dxtech909",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/090-v1.webp",
+     "path": "ships/NO.089_Dxtech909/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/090-v2.webp",
+     "path": "ships/NO.089_Dxtech909/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/090-v3.webp",
+     "path": "ships/NO.089_Dxtech909/view-3.webp"
+    }
+   ],
+   "rankNo": 89,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.089_Dxtech909"
+  },
+  {
+   "no": "090",
+   "user": "Happy Accident",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/cf56a973-ba0d-48ca-953f-b36698a03b1f",
+   "linkNode": "cf56a973-ba0d-48ca-953f-b36698a03b1f",
+   "folder": "ships/NO.090_Happy-Accident",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/091-v1.webp",
+     "path": "ships/NO.090_Happy-Accident/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/091-v2.webp",
+     "path": "ships/NO.090_Happy-Accident/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/091-v3.webp",
+     "path": "ships/NO.090_Happy-Accident/view-3.webp"
+    }
+   ],
+   "rankNo": 90,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.090_Happy-Accident"
+  },
+  {
+   "no": "091",
+   "user": "Banana",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/4cd5b274-f24d-4245-98ee-48ca96f40683",
+   "linkNode": "4cd5b274-f24d-4245-98ee-48ca96f40683",
+   "folder": "ships/NO.091_Banana",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/092-v1.webp",
+     "path": "ships/NO.091_Banana/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/092-v2.webp",
+     "path": "ships/NO.091_Banana/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/092-v3.webp",
+     "path": "ships/NO.091_Banana/view-3.webp"
+    }
+   ],
+   "rankNo": 91,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.091_Banana"
+  },
+  {
+   "no": "092",
+   "user": "njosi82",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/6bd9ba10-c5bc-460d-bf77-6417efd2dc4b",
+   "linkNode": "6bd9ba10-c5bc-460d-bf77-6417efd2dc4b",
+   "folder": "ships/NO.092_njosi82",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/093-v1.webp",
+     "path": "ships/NO.092_njosi82/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/093-v2.webp",
+     "path": "ships/NO.092_njosi82/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/093-v3.webp",
+     "path": "ships/NO.092_njosi82/view-3.webp"
+    }
+   ],
+   "rankNo": 92,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.092_njosi82"
+  },
+  {
+   "no": "093",
+   "user": "Nicnameという者",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/8ea59580-53a1-40db-be5c-a4c1de3b8246",
+   "linkNode": "8ea59580-53a1-40db-be5c-a4c1de3b8246",
+   "folder": "ships/NO.093_Nicnameという者",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/094-v1.webp",
+     "path": "ships/NO.093_Nicnameという者/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/094-v2.webp",
+     "path": "ships/NO.093_Nicnameという者/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/094-v3.webp",
+     "path": "ships/NO.093_Nicnameという者/view-3.webp"
+    }
+   ],
+   "rankNo": 93,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.093_Nicnameという者"
+  },
+  {
+   "no": "094",
+   "user": "空猫猫",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/ca95e7b1-233d-4a3f-a0d8-9e374b81e71c",
+   "linkNode": "ca95e7b1-233d-4a3f-a0d8-9e374b81e71c",
+   "folder": "ships/NO.094_空猫猫",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/095-v1.webp",
+     "path": "ships/NO.094_空猫猫/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/095-v2.webp",
+     "path": "ships/NO.094_空猫猫/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/095-v3.webp",
+     "path": "ships/NO.094_空猫猫/view-3.webp"
+    }
+   ],
+   "rankNo": 94,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.094_空猫猫"
+  },
+  {
+   "no": "095",
+   "user": "김김김",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/36338c01-8c37-4625-8c13-7ad949cc5fa6",
+   "linkNode": "36338c01-8c37-4625-8c13-7ad949cc5fa6",
+   "folder": "ships/NO.095_김김김",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/096-v1.webp",
+     "path": "ships/NO.095_김김김/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/096-v2.webp",
+     "path": "ships/NO.095_김김김/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/096-v3.webp",
+     "path": "ships/NO.095_김김김/view-3.webp"
+    }
+   ],
+   "rankNo": 95,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.095_김김김"
+  },
+  {
+   "no": "096",
+   "user": "courtdad04",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/f512dab1-e14c-438e-bc4e-fd259a9cd3be",
+   "linkNode": "f512dab1-e14c-438e-bc4e-fd259a9cd3be",
+   "folder": "ships/NO.096_courtdad04",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/097-v1.webp",
+     "path": "ships/NO.096_courtdad04/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/097-v2.webp",
+     "path": "ships/NO.096_courtdad04/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/097-v3.webp",
+     "path": "ships/NO.096_courtdad04/view-3.webp"
+    }
+   ],
+   "rankNo": 96,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.096_courtdad04"
+  },
+  {
+   "no": "097",
+   "user": "Sr_Unreal_Studio",
+   "kind": "创作者优质投稿",
+   "fleet": "欧洲舰队",
+   "link": "https://studio.tripo3d.ai/3d-model/42b2ecd1-3a11-405e-a2a9-27a9bfa8d690",
+   "linkNode": "42b2ecd1-3a11-405e-a2a9-27a9bfa8d690",
+   "folder": "ships/NO.097_Sr_Unreal_Studio",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/098-v1.webp",
+     "path": "ships/NO.097_Sr_Unreal_Studio/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/098-v2.webp",
+     "path": "ships/NO.097_Sr_Unreal_Studio/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/098-v3.webp",
+     "path": "ships/NO.097_Sr_Unreal_Studio/view-3.webp"
+    }
+   ],
+   "rankNo": 97,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.097_Sr_Unreal_Studio"
+  },
+  {
+   "no": "098",
+   "user": "DnD",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/f2729ad7-d3f6-4936-8b05-014879c5e50d",
+   "linkNode": "f2729ad7-d3f6-4936-8b05-014879c5e50d",
+   "folder": "ships/NO.098_DnD",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/099-v1.webp",
+     "path": "ships/NO.098_DnD/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/099-v2.webp",
+     "path": "ships/NO.098_DnD/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/099-v3.webp",
+     "path": "ships/NO.098_DnD/view-3.webp"
+    }
+   ],
+   "rankNo": 98,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.098_DnD"
+  },
+  {
+   "no": "099",
+   "user": "Anonymous1793033702",
+   "kind": "创作者优质投稿",
+   "fleet": "亚洲舰队",
+   "link": "https://studio.tripo3d.com/3d-model/9139bfae-252f-4405-b1e1-e327b50f861e",
+   "linkNode": "9139bfae-252f-4405-b1e1-e327b50f861e",
+   "folder": "ships/NO.099_Anonymous1793033702",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/100-v1.webp",
+     "path": "ships/NO.099_Anonymous1793033702/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/100-v2.webp",
+     "path": "ships/NO.099_Anonymous1793033702/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/100-v3.webp",
+     "path": "ships/NO.099_Anonymous1793033702/view-3.webp"
+    }
+   ],
+   "rankNo": 99,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.099_Anonymous1793033702"
+  },
+  {
+   "no": "100",
+   "user": "Anonymous1792991030",
+   "kind": "创作者优质投稿",
+   "fleet": "北美舰队",
+   "link": "https://studio.tripo3d.com/3d-model/cc70a6c3-8512-4349-819f-f2b249dca7eb",
+   "linkNode": "cc70a6c3-8512-4349-819f-f2b249dca7eb",
+   "folder": "ships/NO.100_Anonymous1792991030",
+   "views": [
+    {
+     "file": "view-1.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/101-v1.webp",
+     "path": "ships/NO.100_Anonymous1792991030/view-1.webp"
+    },
+    {
+     "file": "view-2.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/101-v2.webp",
+     "path": "ships/NO.100_Anonymous1792991030/view-2.webp"
+    },
+    {
+     "file": "view-3.webp",
+     "source": "https://tripo-prod-static-pages.cdn.tripo3d.com/sitehost/published/3852a632-34b4-4693-92f2-9e21df052a1b/assets/models/101-v3.webp",
+     "path": "ships/NO.100_Anonymous1792991030/view-3.webp"
+    }
+   ],
+   "rankNo": 100,
+   "tier": "TOP 11-100",
+   "top10": false,
+   "localDir": "docs/three-body-warship/ships/NO.100_Anonymous1792991030"
+  }
+ ],
+ "top10": [
+  "NO.033 Anonymous1787920617",
+  "NO.034 leao",
+  "NO.035 Anonymous1792215505",
+  "NO.036 riki.cahelex",
+  "NO.037 桜木の枝",
+  "NO.038 foxx4ich",
+  "NO.039 ozkmhsb",
+  "NO.040 Anonymous1795361101",
+  "NO.041 h9j544yt4f",
+  "NO.042 Anonymous1793155488"
+ ],
+ "notes": {
+  "sourceRoster": "https://studio.tripo3d.ai/sitehost-event/three-body-winner",
+  "sourceRosterMirror": "https://studio.tripo3d.com/sitehost-event/three-body-winner",
+  "top10Source": "官方获奖海报 event/winner-list-top100.png（TOP 10 栏）",
+  "imagesForReferenceOnly": "素材版权归各创作者与三体宇宙/Tripo；仅作本地资料，不要直接发布到线上站点。"
+ },
+ "ranking": {
+  "order": "NO.001–NO.100（官方名册编号顺序；TOP 10 = NO.033–NO.042，海报 TOP 10 栏为字母序，无 1–10 内部名次）",
+  "tiers": {
+   "TOP 10": [
+    "NO.033 Anonymous1787920617",
+    "NO.034 leao",
+    "NO.035 Anonymous1792215505",
+    "NO.036 riki.cahelex",
+    "NO.037 桜木の枝",
+    "NO.038 foxx4ich",
+    "NO.039 ozkmhsb",
+    "NO.040 Anonymous1795361101",
+    "NO.041 h9j544yt4f",
+    "NO.042 Anonymous1793155488"
+   ],
+   "TOP 11-100": "90 件"
+  },
+  "fleets": {
+   "亚洲舰队": 38,
+   "北美舰队": 15,
+   "欧洲舰队": 15,
+   "Tripo Ambassador（未标舰队）": 32
+  }
+ },
+ "updatedAt": "2026-12-25"
+}

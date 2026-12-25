@@ -91,6 +91,8 @@ CHROME=/tmp/museum-chrome/chrome.sh node shared/shoot.mjs exhibits/<slug> /tmp/<
 - **首页**：LineSpiral 螺旋光带背景 + `shared/line-spiral.js` 移植；导航精简为 4 项；首屏径向暗幕保证文字可读。
 - **本轮（SEO/布局/图标）**：首页与两个剧情页 SEO meta + JSON-LD + OG/Twitter；`robots.txt`、`sitemap.xml`（40 条）；水滴 favicon（svg/ico/180）；`og-cover.png`；展厅/外部链接标题居中；`deploy.sh` 已含新根目录文件。线上部署后均 200。
 - 最近提交：`2392cc7`（首页 LineSpiral）、本轮 SEO 提交见 `git log`。
+- **2026-12-25 新增**：`warships/index.html`「百大战舰 · 3D 共创图鉴」——按调研方案 A 做的官方外链索引：100 张卡片（编号/作者/身份/舰队/TOP 10），68 位创作者外链 Tripo 官方 3D 模型页、32 位 Ambassador 外链官方名册页，文字索引不展示图片；支持舰队/身份筛选（100/38/15/15/32）、作者搜索、纯数字编号精确搜索、仅看 TOP 10（NO.033–042）、URL 查询参数同步、键盘切换。首页宽屏导航与 `#links` 卡片加入口；`sitemap.xml` 41 条；`deploy.sh` 的 `ASSETS` 已加 `warships`。素材归档与版权/技术调研在 `docs/three-body-warship/`（`docs/` 不随 deploy 发布）。
+- **2026-12-25 新增·三视图图册**：`warships/gallery/index.html` + `warships/gallery/ships/`（100 作品 × 3 视角 = 300 张官方公开名册三视图，约 10.2 MB），按 NO.001–100 绑定编号/创作者/舰队/TOP 10 与官方模型页或名册外链；首屏含「来源与免责声明（非商业同人展示）」四段（不商用、不打包下载、不二次创作/裁切改绘、版权归创作者与三体宇宙 / Tripo、无隶属、经 GitHub Issues 可联系下架或更正）；68 模型外链 + 32 名册外链；筛选（含 TOP 10 10 件）、编号精确搜索、点图切三视图；`warships/index.html` 导航与提示加入口并改为「文字索引 + 图册」口径；`sitemap.xml` 42 条；`docs/three-body-warship/{ships,fleets,event}` 已 gitignore（版权素材只留本地）。OpenSpec 变更 `add-warship-gallery` 已归档（新规格 `warship-gallery` 4 条 + `warship-index` 1 条修改）。**A 方案与图册均尚未提交/推送/部署。**
 
 ## 七、待办与可继续方向
 
